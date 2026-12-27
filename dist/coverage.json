@@ -1,0 +1,87 @@
+{
+  "projects": {
+    "rows": 259,
+    "projects": 259
+  },
+  "design": {
+    "rows": 298,
+    "projects": 166
+  },
+  "governance": {
+    "rows": 453,
+    "projects": 232
+  },
+  "facilities": {
+    "rows": 412,
+    "projects": 166
+  },
+  "operations": {
+    "rows": 328,
+    "projects": 86
+  },
+  "media": {
+    "rows": 1301,
+    "projects": 124
+  },
+  "sources": {
+    "rows": 702,
+    "projects": 259
+  },
+  "codes": 197,
+  "media_types": {
+    "photo": 743,
+    "render": 15,
+    "plan": 146,
+    "elevation": 34,
+    "section": 53,
+    "gallery": 181,
+    "diagram": 54,
+    "site_plan": 27,
+    "detail": 13,
+    "model": 2,
+    "drawing": 31,
+    "equipment_layout": 2
+  },
+  "link_checks": {
+    "ok": 566,
+    "unconfirmed": 66,
+    "http_500": 1,
+    "http_429": 6,
+    "review": 12,
+    "http_403": 49,
+    "http_503": 1,
+    "http_504": 1
+  },
+  "columns": {
+    "architect_firm": 159,
+    "year": 250,
+    "beds": 179,
+    "floor_area_m2": 156
+  },
+  "geography": {
+    "Africa": {
+      "projects": 60,
+      "codes": 54
+    },
+    "Asia": {
+      "projects": 73,
+      "codes": 51
+    },
+    "Europe": {
+      "projects": 50,
+      "codes": 43
+    },
+    "North America": {
+      "projects": 37,
+      "codes": 23
+    },
+    "Oceania": {
+      "projects": 21,
+      "codes": 14
+    },
+    "South America": {
+      "projects": 18,
+      "codes": 12
+    }
+  }
+}

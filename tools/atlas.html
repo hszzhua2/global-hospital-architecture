@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>全球综合医院建筑档案</title>
+<style>
+:root {
+  --paper:#faf9f3; --white:#fffefa; --ink:#153d3c; --green:#10544e;
+  --dim:#546c67; --rule:#d7dfd8; --soft:#e9f1eb; --lime:#d3e9ac; --red:#ad552c;
+  --mono:Consolas,"SFMono-Regular","Liberation Mono",monospace;
+  --serif:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Inter","Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+}
+*{box-sizing:border-box}
+body,h1,h2,p,dl,dd{margin:0}
+body{background:var(--paper);color:var(--ink);font:14px/1.55 var(--sans);font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit}
+button,select,a,label:has(input[type=checkbox]){cursor:pointer}
+button{padding:0;border:0;background:transparent}
+button:disabled{cursor:default;opacity:.5}
+a{color:var(--green);text-underline-offset:3px;text-decoration-color:#9cb6ad;overflow-wrap:anywhere}
+a:hover{color:#97451f;text-decoration-color:currentColor}
+:focus-visible{outline:3px solid #cc8039;outline-offset:2px}
+[hidden]{display:none!important}
+::selection{background:#d2e9bb;color:#0e3937}
+svg{display:block;flex:none}
+.frame{max-width:1800px;margin:auto;height:100vh;height:100dvh;display:flex;flex-direction:column}
+.mast{display:flex;align-items:center;gap:24px;color:#fffef4;background:#103e3b;padding:18px clamp(18px,2.2vw,42px);flex:none}
+.brand,.stats,.export,.line,.toolbar,.search,.nav,.tagline,.row-head,.metric,.facet,.check,.index-head,.switch,.foot,.eyebrow{display:flex;align-items:center}
+.brand{gap:13px;margin-right:auto}
+.brand svg{width:45px;height:45px}
+h1{font-size:clamp(19px,1.5vw,26px);font-weight:650;letter-spacing:.06em;line-height:1.4}
+.overline{font:10px/1.6 var(--mono);color:#afcbc3;letter-spacing:.14em}
+.stats{gap:25px}
+.stats div{display:flex;gap:8px;align-items:baseline;white-space:nowrap}
+.stats b{font:500 23px var(--mono);color:#f5faee}
+.stats small{font-size:12px;color:#c1d6cf}
+.export{gap:8px;background:var(--lime);color:#123e37;padding:10px 16px;border-radius:4px;font-size:13px;font-weight:650;white-space:nowrap}
+.export:hover:not(:disabled){background:#e6f5cc}
+.toolbar{padding:16px clamp(18px,2.2vw,42px);gap:11px;flex-wrap:wrap;border-bottom:1px solid #cbd5cc;flex:none;background:#f6f6ef}
+.search,select,.check{height:39px;border:1px solid #cbd5cc;border-radius:4px;background:var(--white)}
+.search{gap:9px;padding:0 12px;flex:1 1 230px;min-width:190px}
+.search:focus-within{border-color:var(--green);box-shadow:0 0 0 2px #10544e1b}
+.search input{min-width:0;width:100%;padding:0;outline:none;border:none;background:none;font-size:13px}
+input::placeholder{color:#6e7d76}
+select{padding:0 30px 0 11px;min-width:0;max-width:100%;font-size:13px;appearance:none;background-image:linear-gradient(45deg,transparent 48%,#456c61 51%,#456c61 66%,transparent 69%),linear-gradient(135deg,transparent 34%,#456c61 36%,#456c61 51%,transparent 54%);background-size:6px 6px,6px 6px;background-position:calc(100% - 16px) 52%,calc(100% - 11px) 52%;background-repeat:no-repeat}
+#country{max-width:200px}
+.facet{gap:7px}
+.check{font-size:13px;gap:7px;padding:0 11px;white-space:nowrap;user-select:none}
+.check input{accent-color:var(--green);width:14px;height:14px;margin:0}
+.check:has(:checked){background:#e1eee1;color:var(--green);border-color:#6c9885}
+.check:hover,select:hover{border-color:#72998d}
+.reset{font-size:13px;color:var(--dim);text-decoration:underline;text-underline-offset:3px;padding:7px;white-space:nowrap}
+.reset:hover{color:var(--green)}
+.switch{display:none}
+main{display:grid;grid-template-columns:minmax(320px,30%) minmax(0,1fr);flex:1;min-height:0}
+.index{border-right:1px solid #cbd5cc;background:#f6f6ef;min-height:0;display:flex;flex-direction:column}
+.index-head,.foot{justify-content:space-between;gap:12px;padding:0 22px}
+.index-head{height:56px;flex:none;border-bottom:1px solid var(--rule);font-size:14px;font-weight:650;flex-wrap:wrap}
+.index-head strong{font:14px var(--mono);margin-left:8px;color:var(--green)}
+.lite{height:31px;padding-left:5px;padding-right:24px;background-color:transparent;border-color:transparent;font-size:12px;color:var(--dim);font-weight:400}
+.scroll{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#b6c9be transparent}
+#results{flex:1}
+.item{width:100%;position:relative;padding:16px 22px;text-align:left;display:block;border-bottom:1px solid var(--rule);background:transparent;transition:background-color .14s}
+.item:hover{background:#e9eee5}
+.row-head{justify-content:space-between;gap:10px;color:var(--dim);font-size:12px;line-height:1.4}
+.row-head>span{display:flex;gap:8px;align-items:center;min-width:0}
+.row-head .loc{display:block;text-overflow:ellipsis;white-space:nowrap;overflow:hidden;min-width:0}
+.code{font:600 11px var(--mono);background:#e1e8df;padding:3px 5px;border-radius:2px;color:#386258;letter-spacing:.05em}
+.date{font:13px var(--mono)}
+.item-title{font-size:15px;line-height:1.55;display:block;font-weight:650;margin:6px 0;overflow-wrap:anywhere}
+.sizes{font-size:12px;color:var(--dim);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sizes>span+span{border-left:1px solid #b4c5ba;padding-left:12px;line-height:1.05}
+.item[aria-current=true]{background:#174f49;color:#fffef6;box-shadow:inset 4px 0 #bbd985}
+.item[aria-current=true] .sizes,.item[aria-current=true] .row-head{color:#cee1d8}
+.item[aria-current=true] .code{background:#d5ebb7;color:#133f38}
+.foot{flex:none;min-height:38px;color:var(--dim);font-size:11px;border-top:1px solid var(--rule)}
+.foot b{font:11px var(--mono)}
+.detail{background:var(--white);min-width:0;position:relative}
+.document{max-width:1220px;margin:auto;--g:clamp(24px,3vw,56px)}
+.intro{padding:26px var(--g) 21px}
+.line{justify-content:space-between;gap:8px;flex-wrap:wrap}
+.eyebrow{gap:9px;font-size:13px;flex-wrap:wrap}
+.eyebrow .slash{color:#91aaa0}
+.dot{height:8px;width:8px;display:inline-block;flex:none;background:#b9683d;margin-right:1px}
+.id{color:var(--dim);font:12px var(--mono);letter-spacing:.06em}
+.caption{display:flex;align-items:baseline;gap:14px;justify-content:space-between}
+.intro h2{font:700 clamp(24px,2vw,35px)/1.45 var(--serif);letter-spacing:.025em;color:#102f2f;margin:14px 0 3px;overflow-wrap:anywhere}
+.original{font-size:14px;color:var(--dim);letter-spacing:.012em;overflow-wrap:anywhere}
+.scope{font:12px var(--sans);padding:5px 9px;border-radius:2px;color:#78502b;background:#f4e8d5;white-space:nowrap;align-self:flex-start;margin-top:18px}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1.45fr;gap:0;margin:19px 0;background:var(--soft);border-block:1px solid #d2e3d8;padding:15px 0}
+.metric{align-items:flex-start;justify-content:center;flex-direction:column;padding:0 clamp(16px,2vw,34px);border-right:1px solid #cadaCF}
+.metric:last-child{border-right:0}
+.metric dt{font-size:12px;color:var(--dim);letter-spacing:.04em;margin-bottom:6px}
+.metric dd{font:500 clamp(21px,2.1vw,32px)/1.12 var(--mono);letter-spacing:-.045em;white-space:nowrap}
+.metric small{font:13px var(--sans);letter-spacing:0;color:var(--dim);margin-left:6px}
+.metadata{display:grid;grid-template-columns:69px minmax(0,1fr);gap:9px 16px;line-height:1.72;overflow-wrap:anywhere}
+.metadata dt{font-size:13px;color:var(--dim);padding-top:1px}
+.metadata dd{font-size:14px}
+.metadata .notes{font-size:13px;color:var(--dim)}
+.tagline{gap:6px;flex-wrap:wrap}
+.tag{font:12px/1.4 var(--sans);color:var(--green);padding:3px 8px;border:1px solid #c9d9cf;border-radius:3px;background:#fbfcf7}
+.tag:hover{background:var(--soft);border-color:var(--green)}
+.nav{padding:0 var(--g);gap:clamp(14px,1.7vw,32px);border-top:1px solid var(--rule);border-bottom:1px solid #ccd9d0;overflow-x:auto;scrollbar-width:thin;position:sticky;top:0;background:#fbfcf6;z-index:1}
+.nav button{position:relative;white-space:nowrap;font-size:14px;padding:13px 0;color:var(--dim)}
+.nav sup{font:11px var(--mono);color:#61776d;margin-left:5px;vertical-align:2px}
+.nav button[aria-pressed=true]{font-weight:700;color:var(--green)}
+.nav button[aria-pressed=true]::after{content:"";position:absolute;bottom:0;inset-inline:0;height:3px;background:var(--green)}
+.nav button:hover{color:var(--green)}
+#records{padding:17px var(--g) 28px}
+.record{display:grid;grid-template-columns:minmax(115px,25%) minmax(100px,1fr) minmax(64px,12%) 58px;gap:5px 18px;align-items:baseline;border-bottom:1px solid #e3e7df;padding:13px 0}
+.record>*{min-width:0;overflow-wrap:anywhere}
+.record .label{color:var(--dim);font-size:13px}
+.record .unit{margin-left:5px;font-size:12px;color:var(--dim)}
+.record .value{font-weight:600}
+.record .period{color:var(--dim);font-size:12px}
+.record .evidence{font-size:12px;text-align:right}
+.record .memo{grid-column:2/-1;font-size:12px;color:var(--dim)}
+.record.head{font-size:12px;color:#526e65;padding:2px 0 10px;letter-spacing:.04em}
+.head span:last-child{text-align:right}
+.subnav{display:flex;gap:7px;flex-wrap:wrap;padding:0 0 10px}
+.subnav button{font-size:12px;border:1px solid var(--rule);padding:4px 9px;border-radius:3px}
+.subnav button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.reference{display:flex;justify-content:space-between;align-items:flex-start;gap:13px;border-bottom:1px solid var(--rule);padding:13px 0}
+.reference>div:first-child{min-width:0;overflow-wrap:anywhere}
+.reference a{font-size:13px;font-weight:600}
+.hint,.small,.empty p{color:var(--dim);font-size:12px;line-height:1.7}
+.hint{padding-top:15px}
+.small{display:block;margin-top:4px}
+.status{font-size:11px;white-space:nowrap;border-radius:2px;background:#f5ebdf;color:#7b502b;padding:4px 8px;flex:none}
+.status.ok{background:var(--soft);color:var(--green)}
+.empty{min-height:180px;display:grid;align-content:center;justify-items:center;text-align:center;gap:6px;padding:28px}
+.error-index{padding:26px 22px;text-align:left}
+.empty strong{font-size:16px}
+.empty .reset{color:var(--green)}
+.muted{color:#687e76}
+@media (max-width:1190px){
+  .mast{gap:18px}
+  .stats{gap:15px}
+  .toolbar{gap:7px;padding:12px 17px}
+  .search{flex:1 1 180px;min-width:160px}
+  #country{max-width:148px}
+  .check{padding:0 8px}
+  .document{--g:25px}
+  .nav{gap:18px}
+  .nav button{font-size:13px}
+  .record{gap:5px 12px}
+}
+@media (max-width:1010px){
+  .stats div:last-child{display:none}
+  .toolbar{display:grid;grid-template-columns:minmax(200px,1fr) 110px minmax(130px,185px) 125px;gap:8px}
+  #country{max-width:none}
+  .facet{grid-column:1/4}
+  .check{height:31px}
+  .toolbar>.reset{justify-self:end}
+  main{grid-template-columns:295px minmax(0,1fr)}
+  .item,.index-head,.foot{padding-inline:16px}
+  .document{--g:20px}
+  .metric dd{font-size:20px}
+  .metric{padding-inline:12px}
+}
+@media (max-width:780px){
+  body{font-size:13px}
+  .mast{padding:13px 15px;gap:9px}
+  .brand{gap:10px}
+  .brand svg{width:34px;height:34px}
+  .overline{font-size:8px;letter-spacing:.08em}
+  h1{font-size:17px;letter-spacing:.025em}
+  .stats{display:none}
+  .export{padding:8px 10px;font-size:12px}
+  .export svg{width:15px}
+  .toolbar{display:grid;grid-template-columns:.84fr 1.2fr 1fr;padding:10px 13px;gap:7px}
+  .search{grid-column:1/3;height:35px}
+  .toolbar>.reset{grid-column:3;grid-row:1/2;width:100%;height:35px;border:1px solid var(--rule);border-radius:4px;text-decoration:none}
+  select{padding-left:9px;height:33px;font-size:12px}
+  .facet{display:grid;grid-template-columns:1fr 1fr 1fr}
+  .check{font-size:12px;justify-content:center}
+  .switch{display:flex;gap:0;flex:none;padding-inline:14px;background:#f6f6ef;border-bottom:1px solid var(--rule)}
+  .switch button{padding:10px 12px;font-size:13px;min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;border-bottom:2px solid transparent}
+  .switch button:first-child{flex:none}
+  .switch button[aria-pressed=true]{border-color:var(--green);font-weight:650}
+  main{grid-template-columns:minmax(0,1fr)}
+  .index{border-right:0}
+  .index-head{height:43px}
+  main[data-mode=detail] .index,main[data-mode=index] .detail{display:none}
+  .intro{padding-block:18px 16px}
+  .document{--g:16px}
+  .intro h2{font-size:22px;margin-top:11px}
+  .original{font-size:12px}
+  .scope{font-size:11px;padding:3px 6px;margin-top:14px}
+  .line{font-size:11px}
+  .eyebrow{font-size:12px;gap:6px}
+  .id{font-size:11px}
+  .metrics{margin:14px 0;padding-block:12px;grid-template-columns:.85fr .9fr 1.5fr}
+  .metric{padding-inline:9px}
+  .metric dd{font-size:clamp(16px,4.6vw,22px)}
+  .metric small{font-size:11px;margin-left:3px}
+  .metric dt{font-size:11px;margin-bottom:4px}
+  .metadata{gap:7px 8px;grid-template-columns:57px 1fr}
+  .metadata dt,.metadata .notes{font-size:12px}
+  .metadata dd{font-size:13px}
+  .record{grid-template-columns:minmax(74px,1.05fr) minmax(76px,1.8fr) minmax(36px,auto) 45px;gap:4px 8px}
+  .record .memo{grid-column:1/-1}
+  .record .period{font-size:11px}
+  .record .label{font-size:12px}
+  .nav{gap:17px}
+  .nav button{padding:11px 0}
+  .export .full{display:none}
+}
+@media(max-width:365px){
+  h1{font-size:15px}
+  .overline{letter-spacing:0}
+  .brand svg{width:29px}
+  .export{padding-inline:7px}
+  .export svg{display:none}
+  .check{padding-inline:2px;gap:4px}
+  .metric{padding-inline:6px}
+  .id{display:none}
+}
+@media(max-height:550px) and (max-width:1010px){
+  .frame{height:auto;min-height:100dvh}
+  main{min-height:450px}
+  .index,.detail{max-height:max(95vh,470px)}
+}
+</style>
+</head>
+<body>
+<div class="frame">
+  <header class="mast">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M2 2h14v14H2zM32 2h14v14H32zM2 32h14v14H2zM32 32h14v14H32z" stroke="#def2d8" stroke-width="1.4"/>
+        <path d="M20 2h8v18h18v8H28v18h-8V28H2v-8h18z" fill="#cee6ab"/>
+        <path d="M6 6v6h6M36 36v6h6M36 12V6h6M6 36v6h6" stroke="#9bbfb5" stroke-width="1.5"/>
+      </svg>
+      <div><h1>全球综合医院建筑档案</h1><div class="overline" lang="en">HOSPITAL ARCHITECTURE ATLAS</div></div>
+    </div>
+    <div class="stats" aria-label="收录范围">
+      <div><b id="nProjects">–</b><small>个项目</small></div>
+      <div><b id="nCountries">–</b><small>个国家和地区</small></div>
+      <div><b id="nRegions">–</b><small>大洲</small></div>
+    </div>
+    <button class="export" id="export" title="导出当前筛选结果的项目主表" type="button">
+      <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 2v11M5 8l5 5 5-5M3 13v4h14v-4"/></svg>
+      <span>导出<span class="full">筛选结果</span> CSV</span>
+    </button>
+  </header>
+  <form class="toolbar" id="filters" aria-label="筛选案例">
+    <label class="search">
+      <svg width="17" height="17" viewBox="0 0 20 20" stroke="#41695e" stroke-width="1.7" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5L18 18"/></svg>
+      <input type="search" id="search" aria-label="搜索医院、地点、设计方或关键词" placeholder="搜索医院、地点、设计方或关键词" autocomplete="off">
+    </label>
+    <select id="region" aria-label="所属大洲"></select>
+    <select id="country" aria-label="国家或地区"></select>
+    <select id="scope" aria-label="项目范围">
+      <option value="">全部范围</option><option value="hospital">整院或院区</option><option value="phase">单体或分期</option>
+    </select>
+    <div class="facet">
+      <label class="check" title="总平面、平面、剖面、立面、设备布置、详图等"><input type="checkbox" id="drawing">有图纸</label>
+      <label class="check" title="含器械、影像设备等记录，具体以条目口径为准"><input type="checkbox" id="equipment">有设备资料</label>
+      <label class="check" title="收录运营数据或统计指标"><input type="checkbox" id="running">有运营数据</label>
+    </div>
+    <button type="button" class="reset" id="resetButton">重置筛选</button>
+  </form>
+  <div class="switch" aria-label="浏览视图">
+    <button id="showList" aria-pressed="false">项目列表</button>
+    <button id="showDetail" aria-pressed="true">项目详情</button>
+  </div>
+  <main id="main" data-mode="detail">
+    <aside class="index" aria-label="项目索引">
+      <div class="index-head">
+        <span>项目索引<strong id="count" role="status"></strong></span>
+        <select id="order" class="lite" aria-label="项目排序">
+          <option value="">浏览顺序</option><option value="year">年份从新到旧</option>
+          <option value="beds">床位从多到少</option><option value="floor_area_m2">面积从大到小</option>
+          <option value="country">按国家或地区</option><option value="name">按中文名称</option>
+        </select>
+      </div>
+      <div id="results" class="scroll"></div>
+      <div class="foot"><span id="coverage"></span><b id="version"></b></div>
+    </aside>
+    <article id="detail" class="scroll detail" aria-label="项目详情" tabindex="-1">
+      <div class="document" id="document">
+        <div class="intro" id="intro"></div>
+        <nav class="nav" id="tabs" aria-label="项目资料"></nav>
+        <section id="records" aria-label="详细记录"></section>
+      </div>
+      <div id="empty" class="empty" hidden>
+        <strong>没有符合条件的案例</strong><p>可减少筛选条件，或尝试医院原名与地名。</p>
+        <button id="clear" class="reset">显示全部项目</button>
+      </div>
+    </article>
+  </main>
+</div>
+<script>
+'use strict';
+const db=__ATLAS_DATA__;
+const $=id=>document.getElementById(id);
+const el=(tag,klass,text)=>{
+  const n=document.createElement(tag);
+  if(klass)n.className=klass;
+  if(text!==undefined)n.textContent=text;
+  return n;
+};
+const fmt=n=>typeof n==='number'?n.toLocaleString('zh-CN',{maximumFractionDigits:5}):String(n??'—');
+const label=k=>db.labels?.[k]||k;
+const regions={'Africa':'非洲','Asia':'亚洲','Europe':'欧洲','North America':'北美洲','South America':'南美洲','Oceania':'大洋洲'};
+const years={completed:'竣工年份',opened:'启用年份',project_year:'项目标年',established:'机构成立年份'};
+const titles={design:'建筑设计',governance:'归属与交付',facilities:'设施设备',operations:'运营指标',media:'图纸影像',sources:'来源'};
+const roles={primary:'主要来源',secondary:'补充来源',additional:'扩展来源'};
+const drawings=new Set(['site_plan','plan','section','elevation','drawing','detail','equipment_layout']);
+const device=/equipment|medical_devices|scanners|incubators|phototherapy_lamps|warming_lamps|dialysis_machines|dialysis_chairs|planned_(ultrasound|xray|mobile_xray|autoclaves|operating_lights|operating_tables|anesthesia_machines|bedside_monitors)/;
+const dictionary={
+  courtyard:'庭院',flexibility:'灵活布局',wayfinding:'导向系统',daylight:'自然采光',teaching:'教学',zoning:'功能分区',
+  vertical_zoning:'竖向分区',vertical_hospital:'垂直医院',circulation:'流线组织',clinical_adjacency:'科室邻接',
+  emergency:'急诊',landscape:'景观',surgery:'手术',pavilion:'分栋布局',pavilions:'分栋布局',facade:'立面',
+  staff_housing:'员工宿舍',natural_ventilation:'自然通风',shading:'遮阳',phasing:'分期建设',adaptive_reuse:'改造再利用',
+  campus:'院区规划',modularity:'模块化',functional_zoning:'功能分区',single_rooms:'单人病房',hospital_street:'医疗街',
+  outpatient:'门诊',logistics:'后勤物流',healing_garden:'康复花园',expansion:'扩建',diagnostics:'诊断',atrium:'中庭',
+  podium_tower:'裙房与塔楼',private_rooms:'独立病房',green_roof:'绿色屋顶',connectivity:'空间连接',covered_walkways:'有盖连廊',
+  imaging:'影像',seismic_resilience:'抗震',automation:'自动化',separate_flows:'分流',critical_care:'重症监护',ward_layout:'病区布局',
+  prefabrication:'预制装配',shared_services:'共享服务',flow_separation:'流线分离',inpatient:'住院',phased_construction:'分期施工',
+  terrace:'露台',passive_design:'被动式设计',views:'景观视野',resilience:'韧性设计',isolation:'隔离',gardens:'花园',
+  central_plant:'能源中心',urban_context:'城市环境',solar_energy:'太阳能',low_rise:'低层建筑',nursing_layout:'护理布局',
+  intensive_care:'重症监护',wastewater:'污水处理',standardization:'标准化',accessibility:'无障碍',ventilation:'通风'
+};
+const tagName=k=>dictionary[k]||k.replaceAll('_',' ');
+const clean=s=>String(s??'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const tags=p=>String(p.design_tags||'').split(',').map(x=>x.trim()).filter(Boolean);
+const cnSort=(a,b)=>a.localeCompare(b,'zh-CN');
+const U=(v)=>{
+  try{const u=new URL(v);return ['https:','http:'].includes(u.protocol)?u:null}catch{return null}
+};
+function link(url,text,klass=''){
+  const u=U(url);
+  if(!u)return el('span','muted','—');
+  const a=el('a',klass,text+' ↗');
+  a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';a.title=u.href;
+  a.setAttribute('aria-label',text+'，在新窗口打开 '+u.hostname);
+  return a;
+}
+const projects=db.projects;
+const keys=Object.keys(titles);
+const extra=new Map(projects.map(p=>[p.project_id,Object.fromEntries(keys.map(k=>[k,[]]))]));
+for(const k of keys)for(const row of db[k])extra.get(row.project_id)?.[k].push(row);
+const info=p=>extra.get(p.project_id);
+const searchIndex=new Map();
+const unique=x=>[...new Set(x)];
+for(const p of projects){
+  const a=info(p);
+  const ix=[p.project_id,p.project_name_zh,p.project_name,p.hospital_name_zh,p.component_zh,p.country_zh,p.country_en,p.city,p.iso2,p.architect_firm,p.design_tags,p.year,
+    p.design_summary_zh,p.notes_zh,p.continent,regions[p.continent],...tags(p).map(tagName)];
+  for(const k of keys)for(const row of a[k])ix.push(row.field&&label(row.field),row.field,row.value,row.notes_zh,row.domain,row.media_type&&label(row.media_type),row.label);
+  searchIndex.set(p.project_id,clean(ix.join(' ')));
+}
+const regionsSeen=unique(projects.map(p=>p.continent));
+const countries=new Map(projects.map(p=>[p.iso2,p.country_zh]));
+const count=n=>n.toLocaleString('zh-CN');
+$('nProjects').textContent=count(projects.length);
+$('nCountries').textContent=count(countries.size);
+$('nRegions').textContent=count(regionsSeen.length);
+$('version').textContent=db.sources.map(x=>x.checked_on).filter(Boolean).sort().at(-1)||'';
+function options(n,all,choices){
+  n.replaceChildren(new Option(all,''));
+  for(const [v,txt] of choices)n.add(new Option(txt,v));
+}
+options($('region'),'全部大洲',regionsSeen.map(r=>[r,regions[r]||r]));
+function updateCountries(){
+  const region=$('region').value;
+  const codes=unique(projects.filter(p=>!region||p.continent===region).map(p=>p.iso2));
+  options($('country'),'全部国家和地区',codes.map(c=>[c,countries.get(c)]).sort((a,b)=>cnSort(a[1],b[1])));
+}
+updateCountries();
+let selected=null,active='design',matches=[],chosen='detail',mediaType='';
+const featured=['Kobe City Medical Center','Peking Union Medical College Hospital','Rush University Medical Center','Aarhus University Hospital','Butaro District Hospital','Fundación Santa Fe de Bogotá','Royal Adelaide Hospital'];
+const first=featured.map(prefix=>projects.find(p=>p.project_name.startsWith(prefix))).filter(Boolean);
+const sequence=unique([...first,...projects]);
+const mobile=matchMedia('(max-width:780px)');
+function switchPane(mode){
+  chosen=mode;
+  $('main').dataset.mode=mode;
+  $('showList').setAttribute('aria-pressed',String(mode==='index'));
+  $('showDetail').setAttribute('aria-pressed',String(mode==='detail'));
+}
+function item(p){
+  const btn=el('button','item');
+  btn.type='button';
+  btn.setAttribute('aria-current',String(p===selected));
+  const top=el('span','row-head');
+  const loc=el('span');
+  loc.append(el('span','code',p.iso2),el('span','loc',[p.country_zh,p.city].filter(Boolean).join(' · ')));
+  top.append(loc,el('span','date',p.year??'—'));
+  const sizes=el('span','sizes');
+  sizes.append(el('span','',p.scope==='phase'?'单体或分期':'整院或院区'));
+  if(p.beds!=null)sizes.append(el('span','',fmt(p.beds)+' 床'));
+  if(p.floor_area_m2!=null)sizes.append(el('span','',fmt(p.floor_area_m2)+' m²'));
+  btn.append(top,el('span','item-title',p.project_name_zh||p.project_name),sizes);
+  btn.addEventListener('click',()=>{
+    $('results').querySelector('[aria-current=true]')?.setAttribute('aria-current','false');
+    btn.setAttribute('aria-current','true');
+    selected=p;switchPane('detail');display();
+    if(mobile.matches)$('detail').focus({preventScroll:true});
+  });
+  return btn;
+}
+function apply(){
+  const expr=clean($('search').value.trim()).split(/\s+/).filter(Boolean);
+  const selectedRegion=$('region').value,cc=$('country').value,scope=$('scope').value;
+  const drawingsOnly=$('drawing').checked,equip=$('equipment').checked,ops=$('running').checked;
+  matches=sequence.filter(p=>{
+    if((selectedRegion&&selectedRegion!==p.continent)||(cc&&cc!==p.iso2)||(scope&&p.scope!==scope))return false;
+    const a=info(p);
+    if(drawingsOnly&&!a.media.some(m=>drawings.has(m.media_type)))return false;
+    if(equip&&!a.facilities.some(f=>device.test(f.field)))return false;
+    if(ops&&!a.operations.length)return false;
+    return expr.every(t=>searchIndex.get(p.project_id).includes(t));
+  });
+  const order=$('order').value;
+  if(order==='country')matches.sort((a,b)=>cnSort(a.country_zh,b.country_zh));
+  else if(order==='name')matches.sort((a,b)=>cnSort(a.project_name_zh||a.project_name,b.project_name_zh||b.project_name));
+  else if(order)matches.sort((a,b)=>(b[order]??-1)-(a[order]??-1));
+  selected=matches[0]||null;
+  $('count').textContent=count(matches.length)+' / '+count(projects.length);
+  $('showList').textContent='项目列表 · '+count(matches.length);
+  $('showDetail').textContent='项目详情';
+  $('coverage').textContent=unique(matches.map(x=>x.iso2)).length+' 个国家和地区';
+  $('export').disabled=!matches.length;
+  $('results').replaceChildren(...matches.map(item));$('results').scrollTop=0;
+  if(!selected)$('results').append(el('div','error-index','没有符合条件的项目'));
+  display();
+}
+function entry(dl,key,value,cls=''){
+  const dd=el('dd',cls);
+  dd.append(value??'—');
+  dl.append(el('dt','',key),dd);
+}
+function display(){
+  const p=selected;
+  $('document').hidden=!p;$('empty').hidden=!!p;
+  $('detail').scrollTop=0;
+  if(!p)return;
+  const top=el('div','line'),loc=el('div','eyebrow');
+  loc.append(el('span','dot'));
+  [regions[p.continent]||p.continent,p.country_zh,p.city].filter(Boolean).forEach((s,i)=>{
+    if(i)loc.append(el('span','slash','/'));
+    loc.append(el('span','',s));
+  });
+  top.append(loc,el('span','id',p.project_id));
+  const name=el('div','caption');
+  name.append(el('h2','',p.project_name_zh||p.project_name),el('span','scope',p.scope==='phase'?'单体或分期':'整院或院区'));
+  const metrics=el('dl','metrics');
+  for(const [k,v,u] of [[years[p.year_type]||'年份',p.year,''],['床位规模',p.beds,'张'],['建筑面积',p.floor_area_m2,'m²']]){
+    const cell=el('div','metric'),dd=el('dd','',k.includes('年')?v??'—':fmt(v));
+    if(v!=null&&u)dd.append(el('small','',u));
+    cell.append(el('dt','',k),dd);metrics.append(cell);
+  }
+  const meta=el('dl','metadata');
+  entry(meta,'建筑设计',p.architect_firm||'未收录');
+  if(p.component_zh)entry(meta,'建设范围',p.hospital_name_zh+' · '+p.component_zh);
+  entry(meta,'设计要点',p.design_summary_zh);
+  if(p.notes_zh)entry(meta,'数据口径',p.notes_zh,'notes');
+  const tagsBox=el('div','tagline');
+  for(const key of tags(p)){
+    const b=el('button','tag',tagName(key));
+    b.title='搜索设计标签 '+key;
+    b.addEventListener('click',()=>{$('search').value=key;switchPane('index');apply()});
+    tagsBox.append(b);
+  }
+  if(tagsBox.childNodes.length)entry(meta,'设计标签',tagsBox);
+  const links=el('div','tagline');
+  links.append(link(p.source_url,'项目来源'));
+  if(p.secondary_url)links.append(link(p.secondary_url,'补充资料'));
+  entry(meta,'原始资料',links,'notes');
+  $('intro').replaceChildren(top,name,el('p','original',p.project_name),metrics,meta);
+  const a=info(p);
+  mediaType='';
+  if(!a[active].length)active=keys.find(k=>a[k].length)||'sources';
+  $('tabs').replaceChildren();
+  for(const k of keys){
+    const t=el('button','',titles[k]);
+    t.dataset.table=k;
+    t.append(el('sup','',a[k].length));
+    t.setAttribute('aria-pressed',String(active===k));
+    t.addEventListener('click',()=>{
+      active=k;mediaType='';
+      for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(k===b.dataset.table));
+      const old=$('detail').scrollTop;
+      records();
+      $('detail').scrollTop=Math.min(old,$('intro').offsetHeight);
+      if(t.offsetLeft<$('tabs').scrollLeft||t.offsetLeft+t.offsetWidth>$('tabs').scrollLeft+$('tabs').clientWidth)
+        $('tabs').scrollLeft=t.offsetLeft-18;
+    });
+    $('tabs').append(t);
+  }
+  const tab=$('tabs').querySelector('[aria-pressed=true]');
+  $('tabs').scrollLeft=Math.max(0,tab.offsetLeft+tab.offsetWidth-$('tabs').clientWidth+20);
+  records();
+}
+function head(terms){
+  const h=el('div','record head');
+  for(const t of terms)h.append(el('span','',t));
+  return h;
+}
+function records(){
+  const a=info(selected)[active],panel=$('records');
+  panel.replaceChildren();
+  if(!a.length){
+    panel.append(el('div','empty','此项目暂无'+titles[active]+'记录。'));
+    return;
+  }
+  if(active==='sources'){
+    for(const row of a){
+      const line=el('div','reference'),ref=el('div');
+      ref.append(link(row.source_url,row.domain||'原始资料'));
+      ref.append(el('span','small',[roles[row.source_role]||row.source_role,row.checked_on].filter(Boolean).join(' · ')));
+      ref.append(el('span','small',row.source_url));
+      const status=row.link_check||'unconfirmed';
+      const text=status==='ok'?'可访问':status.startsWith('http_')?status.replace('_',' ').toUpperCase():'未确认';
+      line.append(ref,el('span','status'+(status==='ok'?' ok':''),text));
+      panel.append(line);
+    }
+    panel.append(el('p','hint','链接状态来自数据整理时的自动检查。部分机构会限制自动请求。'));
+    return;
+  }
+  if(active==='media'){
+    const actions=el('div','subnav');
+    for(const k of ['',...unique(a.map(r=>r.media_type))]){
+      const b=el('button','',(k?label(k):'全部')+' '+(k?a.filter(r=>r.media_type===k).length:a.length));
+      b.setAttribute('aria-pressed',String(k===mediaType));
+      b.addEventListener('click',()=>{mediaType=k;records()});
+      actions.append(b);
+    }
+    panel.append(actions);
+    for(const row of a.filter(r=>!mediaType||r.media_type===mediaType)){
+      const line=el('div','reference'),ref=el('div');
+      const url=row.media_url||row.source_url;
+      ref.append(link(url,row.label||label(row.media_type)));
+      ref.append(el('span','small',[label(row.media_type),row.period,row.basis==='url_metadata'?'按链接或文件名分类':null,row.notes_zh].filter(Boolean).join(' · ')));
+      const target=row.locator==='gallery_item'?'单图页':row.locator==='document'?'文档':'项目页';
+      const right=el('div','status ok',target);
+      if(url!==row.source_url&&row.source_url)right.append(el('br'),link(row.source_url,'原页'));
+      line.append(ref,right);panel.append(line);
+    }
+    panel.append(el('p','hint','仅提供图纸及影像的原站入口。打开链接需联网，使用原图前请核对授权。'));
+    return;
+  }
+  panel.append(head(['字段','记录值','时期','出处']));
+  for(const row of a){
+    const r=el('div','record'),key=el('span','label',label(row.field)),value=el('span','value',fmt(row.value));
+    key.title=row.field;
+    if(row.unit)value.append(el('span','unit',row.unit));
+    r.append(key,value,el('span','period',row.period??'—'),link(row.source_url,'原文','evidence'));
+    if(row.notes_zh)r.append(el('span','memo',row.notes_zh));
+    panel.append(r);
+  }
+  panel.append(el('p','hint','“—”表示未收录。项目、分期与全院的统计范围可能不同，请结合各条记录的口径和时期使用。'));
+}
+function reset(){
+  $('filters').reset();$('order').value='';updateCountries();active='design';apply();
+}
+function exportCSV(){
+  if(!matches.length)return;
+  const csv=v=>{
+    let s=String(v??'');
+    if(typeof v==='string'&&/^[\s\u0000-\u001f]*[=+@-]/u.test(s))s="'"+s;
+    return '"'+s.replace(/"/g,'""')+'"';
+  };
+  const cols=Object.keys(projects[0]);
+  const rows=[cols,...matches.map(p=>cols.map(k=>p[k]))];
+  const blob=new Blob(['\uFEFF',rows.map(r=>r.map(csv).join(',')).join('\r\n'),'\r\n'],{type:'text/csv;charset=utf-8'});
+  const url=URL.createObjectURL(blob),a=el('a');
+  a.href=url;a.download='hospital-projects-'+matches.length+'.csv';document.body.append(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+$('filters').addEventListener('submit',e=>{e.preventDefault();switchPane('index')});
+$('search').addEventListener('input',()=>{switchPane('index');apply()});
+$('region').addEventListener('change',updateCountries);
+for(const id of ['region','country','scope','drawing','equipment','running','order'])
+  $(id).addEventListener('change',()=>{switchPane('index');apply()});
+$('resetButton').addEventListener('click',()=>{switchPane('index');reset()});
+$('clear').addEventListener('click',()=>{switchPane('detail');reset()});
+$('showList').addEventListener('click',()=>switchPane('index'));
+$('showDetail').addEventListener('click',()=>switchPane('detail'));
+$('export').addEventListener('click',exportCSV);
+apply();
+</script>
+</body>
+</html>
+

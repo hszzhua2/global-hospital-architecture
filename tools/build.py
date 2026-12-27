@@ -1,0 +1,126 @@
+"""Validate the linked CSV tables and rebuild the offline editions. Python >= 3.10."""
+from collections import Counter
+import csv
+from pathlib import Path
+import re
+import json
+import sqlite3
+from urllib.parse import urlsplit
+
+BASE = Path(__file__).resolve().parents[1]
+OUT = BASE / 'dist'
+DATA = BASE / 'data'
+NAMES = ('projects', 'design', 'governance', 'facilities', 'operations', 'media', 'sources')
+INT = ('year', 'beds')
+VALID = {'Africa','Asia','Europe','North America','South America','Oceania'}
+
+def read(name):
+    with (DATA / (name+'.csv')).open(encoding='utf-8-sig',newline='') as f:
+        rows = list(csv.DictReader(f))
+    assert rows, name
+    for i, row in enumerate(rows, 2):
+        assert None not in row and None not in row.values(), (name,i)
+        for col, v in row.items():
+            if v == '':
+                row[col] = None
+            elif col.endswith('_url'):
+                u = urlsplit(v)
+                assert u.scheme in ('http','https') and u.hostname and not u.username, (name,i,col)
+            elif col in INT:
+                row[col] = int(v)
+                assert row[col] > 0
+            elif col in ('value','floor_area_m2') and re.fullmatch(r'\d+(?:\.\d+)?', v):
+                row[col] = float(v) if '.' in v else int(v)
+            else:
+                assert not re.match(r'^[=+@\t\r]',v), (name,i,col,v)
+    return rows
+
+def validate(db):
+    projects=db['projects']
+    ids={p['project_id'] for p in projects}
+    assert len(ids)==len(projects)
+    assert len({(p['iso2'],p['city'],p['project_name']) for p in projects})==len(ids)
+    groups={}
+    for p in projects:
+        key=p['project_id']
+        assert re.fullmatch('[A-Z]{2}-[A-F0-9]{8}',key) and key[:2]==p['iso2']
+        assert p['continent'] in VALID and p['scope'] in ('hospital','phase'),key
+        assert groups.setdefault(p['iso2'],p['continent'])==p['continent']
+        assert p['year_type'] in (None,'completed','opened','project_year','established')
+        assert bool(p['year'])==bool(p['year_type'])
+        assert not p['year'] or 1500<=p['year']<=2100
+        assert p['floor_area_m2'] is None or p['floor_area_m2']>0
+        assert all(p[x] for x in ('project_name','project_name_zh','city','source_url','design_summary_zh'))
+    links={(s['project_id'],s['source_url']) for s in db['sources']}
+    assert len(links)==len(db['sources'])
+    for p in projects:
+        for col in ('source_url','secondary_url'):
+            if p[col]:
+                assert (p['project_id'],p[col]) in links
+    for name,rows in db.items():
+        assert len({tuple(r.values()) for r in rows})==len(rows), name
+        for row in rows:
+            pid=row['project_id']
+            assert pid in ids and (pid,row['source_url']) in links, (name,pid)
+            if 'value' in row:
+                assert row['field'] in labels and row['value'] is not None,(name,pid)
+            if name=='media':
+                assert row['media_url'] and row['media_type'] in labels
+                assert row['basis'] in ('editorial','url_metadata')
+    print('Validated',len(ids),'projects in',len(groups),'country/area codes')
+
+def to_sqlite(db):
+    file=OUT/'hospitals.sqlite'
+    if file.exists():
+        file.unlink()
+    con=sqlite3.connect(file)
+    con.execute('PRAGMA foreign_keys=ON')
+    for name,rows in db.items():
+        cols=list(rows[0])
+        sql=[]
+        for c in cols:
+            typ='INTEGER' if c in INT else 'REAL' if c=='floor_area_m2' else 'BLOB' if c=='value' else 'TEXT'
+            if c=='project_id':
+                typ += ' PRIMARY KEY' if name=='projects' else ' NOT NULL REFERENCES projects(project_id)'
+            sql.append(f'"{c}" {typ}')
+        con.execute('CREATE TABLE '+name+' ('+', '.join(sql)+')')
+        con.executemany('INSERT INTO '+name+' VALUES ('+','.join('?' for _ in cols)+')',
+                        [list(r.values()) for r in rows])
+        if name!='projects':
+            con.execute(f'CREATE INDEX idx_{name}_project ON {name}(project_id)')
+    con.execute('CREATE TABLE labels (field TEXT PRIMARY KEY, name_zh TEXT)')
+    con.executemany('INSERT INTO labels VALUES (?,?)',labels.items())
+    assert not con.execute('PRAGMA foreign_key_check').fetchall()
+    assert con.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
+    con.commit()
+    con.close()
+
+def export(db):
+    OUT.mkdir(exist_ok=True)
+    by_id={r['project_id']:dict(r,**{n:[] for n in NAMES[1:]}) for r in db['projects']}
+    for n in NAMES[1:]:
+        for row in db[n]:
+            by_id[row['project_id']][n].append({k:v for k,v in row.items() if k!='project_id'})
+    with (OUT/'hospitals.jsonl').open('w',encoding='utf8',newline='\n') as f:
+        for p in by_id.values():
+            f.write(json.dumps(p,ensure_ascii=False,separators=(',',':'))+'\n')
+    to_sqlite(db)
+    template=(BASE/'tools'/'atlas.html').read_text(encoding='utf8')
+    assert template.count('__ATLAS_DATA__')==1
+    data=json.dumps({**db,'labels':labels},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    (OUT/'atlas.html').write_text(template.replace('__ATLAS_DATA__',data),encoding='utf8',newline='\n')
+    metrics={n:dict(rows=len(rows),projects=len({r['project_id'] for r in rows})) for n,rows in db.items()}
+    metrics['codes']=len({r['iso2'] for r in db['projects']})
+    metrics['media_types']=dict(Counter(r['media_type'] for r in db['media']))
+    metrics['link_checks']=dict(Counter(r['link_check'] for r in db['sources']))
+    metrics['columns']={k:sum(r[k] is not None for r in db['projects']) for k in ('architect_firm','year','beds','floor_area_m2')}
+    metrics['geography']={c:{'projects':sum(p['continent']==c for p in db['projects']),
+         'codes':len({p['iso2'] for p in db['projects'] if p['continent']==c})} for c in sorted(VALID)}
+    (OUT/'coverage.json').write_text(json.dumps(metrics,indent=2)+'\n',encoding='utf8',newline='\n')
+    print('Built dist/atlas.html, dist/hospitals.jsonl, dist/hospitals.sqlite, dist/coverage.json')
+
+if __name__=='__main__':
+    labels=json.loads((DATA/'labels.json').read_text(encoding='utf8'))
+    db={n:read(n) for n in NAMES}
+    validate(db)
+    export(db)

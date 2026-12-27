@@ -1,0 +1,299 @@
+project_id,field,value,unit,period,notes_zh,source_url
+DZ-010395C8,architect_person,Bachir Agguerabi,,1998,,https://agguerabi.com/pdf/Fiche-technique-hopital-oran.pdf#page=1
+DZ-010395C8,design_year,1997,年,1997,原始概念设计1997至1998年,https://agguerabi.com/pdf/Fiche-technique-hopital-oran.pdf#page=1
+DZ-010395C8,site_area_m2,200000,m²,,设计方列20公顷,https://agguerabi.com/pdf/Fiche-technique-hopital-oran.pdf#page=1
+BJ-8831852B,site_area_m2,50000,m²,2015,约5公顷,https://openjicareport.jica.go.jp/pdf/12232781.pdf#page=80
+BW-9C5FA391,structural_engineer,Zutari,,,结构设计文件,https://www.zutari.com/project/university-of-botswana-ub-academic-hospital/
+BF-F18DC225,design_year,2019,年,2019,勘察与设计启动,https://k.sina.com.cn/article_5445360823_144919cb70200148nf.html
+BF-F18DC225,gross_floor_area_m2,42000,m²,2023,建设阶段约数,https://news.goalfore.cn/latest/detail/41911.html
+BF-F18DC225,building_count,17,,2023,,https://news.goalfore.cn/latest/detail/41911.html
+CM-77F42DB4,site_area_m2,500000,m²,2022,50公顷,https://www.minsante.cm/site/?q=fr%2Fcontent%2Fplan-durgence-triennal-le-chr-de-garoua-bon-pour-acquis
+CM-77F42DB4,usable_area_m2,14000,m²,2022,卫生部列运营面积，约数,https://www.minsante.cm/site/?q=fr%2Fcontent%2Fplan-durgence-triennal-le-chr-de-garoua-bon-pour-acquis
+CI-CD37E007,site_area_m2,30000,m²,1989,,https://www.bouygues-construction.com/fr/activites/sante/centres-hospitaliers-universitaires/hopital-yopougon
+EG-84BA3F3C,site_area_m2,13300,m²,,,https://www.dar.com/projects/new-dar-al-fouad-hospital?market=Egypt&sector=Regions
+GQ-2917197D,architect_person,"Patricio Martínez, Maximià Torruella",,2014,,https://www.pmmtarquitectura.es/en/projects/malabo-parametric-hospital
+SZ-C7999841,building_count,4,,2016,当期启用建筑,https://www.gov.sz/index.php/latest-news/1874-pm-commissions-new-facilities-for-mbabane-government-hospital
+GH-9C4630F7,certification,LEED for Healthcare Silver,,,,https://perkinswill.com/project/the-greater-accra-regional-hospital-at-ridge/
+KE-AA2999C4,site_area_m2,404686,m²,,100英亩换算取整,https://www.kutrrh.go.ke/kenyan-health-sector-wins-with-commissioning-of-a-new-5th-level-6-hospital-kenyatta-university-teaching-referral-research-hospital-kutrrh/
+LY-1C104B6B,site_area_m2,30000,m²,,约3公顷,https://www.hassanabeida.ly/en/projects/dar-al-shifa/
+LY-1C104B6B,architect_person,Hassan Abeida,,,主立面设计说明署名,https://www.hassanabeida.ly/en/projects/dar-al-shifa/
+MG-C9A82660,site_area_m2,23400,m²,2015,约数,https://www.fmprc.gov.cn/gjhdq_676201/gj_676203/fz_677316/1206_678092/1206x2_678112/201506/t20150625_8029173.shtml
+MU-F3BDF7FD,design_year,2010,年,2010,设计合同签订年,https://china.aiddata.org/projects/34155/
+MA-1D409299,architect_person,Faouzi Bouayad,,2019,,https://bouygues-batiment-grand-ouest.fr/fr/activites/sante/centres-hospitaliers-universitaires/bouskoura-hopital
+MZ-5C03865D,architect_person,Isabel Caupers,,,本地技术复核单位Consultec的建筑师,https://www.consultec.co.mz/web/wp-content/uploads/2024/03/consultec_ficha-de-projecto-c11-35.pdf#page=1
+MZ-5C03865D,design_year,2011,年,2011,当地技术复核期为2011年11月至2013年7月,https://www.consultec.co.mz/web/wp-content/uploads/2024/03/consultec_ficha-de-projecto-c11-35.pdf#page=1
+NE-BE792EB9,design_year,2012,年,2012,,https://design.citic/portal/article/index/id/2615/cid/34.html
+NE-BE792EB9,architect_person,刘琛、辛冰,,2016,首席建筑师,https://www.archdaily.com/zh/798328/ni-ri-er-zong-he-yi-yuan-zhong-xin-jian-zhu-she-ji-yan-jiu-zong-yuan-you-xian-gong-si
+NE-BE792EB9,site_area_m2,160000,m²,,16公顷,https://china.aiddata.org/projects/32660
+RW-B2451C97,design_year,2008,年,2008,方案设计自2008年2月至2009年1月,https://archidatum.com/projects/butaro-hospital-mass-design-group/
+RW-B2451C97,architect_person,"Michael Murphy, Alan Ricks, Sierra Bainbridge, Marika Clark, Ryan Leidner, Garret Gantner, Cody Birkey, Ebbe Strathairn, Maura Rockcastle",,2011,项目团队,https://archidatum.com/projects/butaro-hospital-mass-design-group/
+SO-071D8536,site_area_m2,63000,m²,,,https://www.somaliaturkiyehospital.com/our-hospital/
+SD-C02635A6,site_area_m2,70000,m²,2022,院方官网列7万平方米，TİKA开院通稿列5万平方米，范围不明,https://nyalaeah.saglik.gov.tr/TR-791135/tarihcemiz.html
+TZ-FB93358F,architect_person,Mark Careaga,,2018,在Payette期间项目,https://marcararc.co/portfolio/akh-dar-phase2/
+TZ-FB93358F,site_area_m2,15800,m²,2018,1.58公顷,https://marcararc.co/portfolio/akh-dar-phase2/
+TG-977AB68E,building_count,8,,2023,功能组团数，另有中央分配区,https://cnss.tg/lhopital-de-reference-dogta-lafie-erige-par-la-cnss-a-ete-inaugure/
+TN-D08DA361,site_area_m2,120000,m²,,实地访问报道约12公顷，早期施工报道另列约10.8公顷,https://www.leaders.com.tn/article/36694-nouvel-hopital-militaire-universitaire-de-sfax-une-ambition-d-excellence-article-integral
+ZW-50476A0B,building_count,3,,,仅门急诊及住院主楼,https://china.aiddata.org/projects/20443
+AZ-57155319,facade_material,Corian 实体面材,,,,https://www.prnewswire.co.uk/news-releases/baku-azerbaijan-corian-for-the-new-world-class-bona-dea-international-hospital-698292571.html
+BH-38F846EF,storeys,4,层,,,https://dentoncorkermarshall.com/projects/king-hamad-general-hospital/
+BD-DAA34888,architect_person,Kashef Mahboob Chowdhury,,,,https://www.archdaily.com/926305/friendship-hospital-satkhira-kashef-chowdhury-urbana
+BD-DAA34888,award,RIBA International Prize,,,,https://friendship.ngo/friendship-hospital-wins-riba-award
+BT-F3FD457F,site_area_m2,40469,m²,,一期约10英亩,https://www.archimedes.in/downloads/Profile-new.pdf#page=49
+BT-F3FD457F,storeys,6,层,,,https://errh.gov.bt/about-us/about-hospital/
+KH-B8B44AD3,site_area_m2,15000,m²,,约数,https://csci.cscec.com/xwzx/gsyw/202204/3511240.html
+CN-E5A256B1,design_year,2014,年,,,https://www.biad.com.cn/project/id/28/
+CN-E5A256B1,above_ground_area_m2,168185,m²,,,https://www.biad.com.cn/project/id/28/
+CN-E5A256B1,below_ground_area_m2,99746,m²,,,https://www.biad.com.cn/project/id/28/
+CN-E5A256B1,site_area_m2,181581,m²,,全院区,https://rsj.beijing.gov.cn/xxgk/gkzp/202608/t20260804_4807521.html
+CN-E5A256B1,reported_floor_area_m2,352294,m²,,全院区,https://rsj.beijing.gov.cn/xxgk/gkzp/202608/t20260804_4807521.html
+CN-F5CEF145,storeys,11,层,,,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
+CN-F5CEF145,basement_levels,3,层,,,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
+CN-F5CEF145,height_m,47,m,,约数,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
+CN-F5CEF145,award,中国医院建设奖十年十佳医院建筑,,2019,,https://www.pumch.cn/detail/21130.html
+CN-51A2C403,site_area_m2,111300,m²,,约数,https://www.scu.edu.cn/info/1202/30062.htm
+CN-3B9F497F,architect_person,白宇,,,,https://www.archdaily.com/zh/1023306/hua-yuan-shi-yi-yuan-mei-de-star-he-you-yi-yuan-baidi
+CN-51924F9B,architect_person,陈建、黎冰、沈济黄、乔洪波、应倩、徐昉、许益盛、牧歌、陈骏峰、姜哲远、黄恺悦、严雪姣、祖武、张杨茜,,,,https://www.archdaily.com/zh/1033504/hang-zhou-shi-di-ren-min-yi-yuan-tong-lu-yi-yuan-uadzhe-da-she-ji
+CN-51924F9B,site_area_m2,70000,m²,,105 亩折算,https://www.hz-hospital.com/content/details/id/221910
+CN-20D25EEE,architect_person,Alex Wang,,,,https://www.archdaily.com/924269/hefei-boe-hospital-hks
+CN-20D25EEE,site_area_m2,89333,m²,,一期134亩折算,https://hfhospital.boe.com/hospitalOverview/overview
+CN-320E62E3,medical_planner,B+H Architects,,,,https://www.archdaily.com/zh/971296/jia-xing-kai-yi-yi-yuan-b-plus-h-architects
+CN-72F41183,architect_person,孟建民、邢立华,,,,https://www.archdaily.com/zh/1003047/shan-dong-da-xue-qi-lu-yi-yuan-ji-zhen-zong-he-lou-meng-jian-min-tuan-dui
+CN-914A93E4,architect_person,张万桑 Vincent Zhengmao Zhang,,,,https://m.fx361.com/news/2014/0807/1163455.html
+CN-914A93E4,design_year,2004,年,,,https://m.fx361.com/news/2014/0807/1163455.html
+CN-914A93E4,award,WAN 医疗设计奖,,2013,,https://m.fx361.com/news/2014/0807/1163455.html
+CN-03895919,storeys,14,层,,,https://www.archdaily.com/zh/940220/zhu-bo-shi-hang-zhou-wan-yi-yuan-shen-zong-yuan-ben-yuan-yi-liao-jian-zhu-she-ji-yan-jiu-yuan
+CN-E3A81504,architect_person,Vincent Zhengmao Zhang,,,,https://www.archdaily.com/zh/931757/shang-hai-tong-ji-da-xue-fu-shu-dong-fang-yi-yuan-lemanarch-sa
+CN-9643153B,site_area_m2,53000,m²,,,https://www.archdaily.com/zh/1018783/xu-hui-qu-zhong-xin-yi-yuan-perkins-and-will
+CN-9643153B,architect_person,James Lu、Runchao Xu、Paul Rice、Leo Li、Zheng Gong 等,,,,https://www.archdaily.com/zh/1018783/xu-hui-qu-zhong-xin-yi-yuan-perkins-and-will
+CN-1FAA6898,architect_person,Paul Rice、Runchao Xu、Zheng Gong,,,,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-1FAA6898,site_area_m2,11948.5,m²,,一期,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-1FAA6898,site_area_m2,12840,m²,,二期,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-1FAA6898,new_floor_area_m2,135624,m²,,一期,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-1FAA6898,new_floor_area_m2,48281,m²,,二期,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-1FAA6898,renovated_area_m2,17969,m²,,二期,https://www.archdaily.com/zh/1038605/shen-zhen-shi-ren-min-yi-yuan-long-hua-fen-yuan-perkins-and-will
+CN-E4FE2B5F,site_area_m2,192000,m²,,,https://www.hku-szh.org/xgdxszyy/yygk/yyjs/
+CN-E4FE2B5F,hospital_street_width_m,28,m,,约数,https://news.zhuyitai.com/16/0601/28936.html
+CN-CA11A1A9,site_area_m2,60310,m²,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,design_year,2020,年,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,height_m,45,m,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,storeys,9,层,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,basement_levels,2,层,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,above_ground_area_m2,80900,m²,,,https://www.biad.com.cn/project/id/40/
+CN-CA11A1A9,below_ground_area_m2,41100,m²,,,https://www.biad.com.cn/project/id/40/
+GE-AC81FC22,design_year,2016,年,,,https://oremimarlik.com.tr/ref3.html
+HK-7022C26A,medical_planner,HPI,,,,https://www.hpi.net.au/tin-shui-wai-hospital/
+HK-7022C26A,architect_firm,Simon Kwan & Associates,,,,https://www.hpi.net.au/tin-shui-wai-hospital/
+IN-CA125B46,architect_person,Rahul Kadri,,,,https://www.archdaily.com/962140/symbiosis-university-hospital-and-research-centre-imk-architects
+IR-84FAF634,architect_person,Lida Almassian、Shahin Heidari,,,,https://www.archdaily.com/795981/pars-hospital-new-wave-architecture
+IL-236EA4D1,storeys,14,层,,,https://www.hadassah.org.il/en/about_the_building/
+IL-236EA4D1,architect_firm,Spector Amisar Architects,,,住院楼幕墙项目所列建筑师,https://www.alumeshet.co.il/en/projects/hadassah-ein-kerem/
+JP-08373ECC,storeys,12,层,,,https://www.azusasekkei.co.jp/en/work/view/624
+JP-D259E389,site_area_m2,46335.48,m²,,,https://www.nikken.co.jp/en/projects/healthcare/kobe_city_medical_center_general_hospital.html
+JP-D259E389,height_m,42.02,m,,,https://www.nikken.co.jp/en/projects/healthcare/kobe_city_medical_center_general_hospital.html
+JP-C73C9081,site_area_m2,217563.95,m²,,院区,https://www.nikken.co.jp/en/projects/healthcare/kitasato_university_hospital.html
+JP-C73C9081,renovated_area_m2,22613.51,m²,2014,东翼,https://www.nikken.co.jp/en/projects/healthcare/kitasato_university_hospital.html
+JP-C73C9081,new_floor_area_m2,10751.62,m²,2020,西翼扩建,https://www.nikken.co.jp/en/projects/healthcare/kitasato_university_hospital.html
+JP-36A5F5BE,storeys,10,层,,,https://www.azusasekkei.co.jp/en/work/view/309
+JP-36A5F5BE,nursing_units_per_floor,4,,,,https://www.azusasekkei.co.jp/en/work/view/309
+JO-A2E378C9,storeys,34,层,,塔楼,https://www.dao-badran.com/portfolio/abdali-hospital/
+JO-A2E378C9,design_year,2015,年,,项目启动,https://www.dao-badran.com/portfolio/abdali-hospital/
+KW-EDC04590,design_year,2005,年,,委托设计年份,https://www.gckuwait.com/portfolio_page/sheikh-jaber-al-ahmad-al-jaber-al-sabah-hospital/
+KW-EDC04590,storeys,13,层,,,https://www.gckuwait.com/portfolio_page/sheikh-jaber-al-ahmad-al-jaber-al-sabah-hospital/
+KW-EDC04590,basement_levels,2,层,,,https://www.gckuwait.com/portfolio_page/sheikh-jaber-al-ahmad-al-jaber-al-sabah-hospital/
+KG-317C03CD,reported_area_m2,2304,m²,,面积类型未注明,https://www.akchabar.kg/en/news/rossijsko-kirgizskij-fond-razvitiya-profinansiroval-otkritie-sovremennogo-mnogoprofilnogo-tsentra-v-bishkeke-yayshrkkjvuszytw
+LA-EE02D373,planned_floor_area_m2,54000,m²,,全项目约数,https://zhongshan.mofcom.gov.cn/article/activities/201711/20171102671156.shtml
+LA-EE02D373,site_area_m2,50000,m²,,全院区,https://kpl.gov.la/EN/detail.aspx?id=63173
+LB-2FFA02A2,storeys,4,层,,,https://www.unicef.org/lebanon/press-releases/restoring-hope-ministry-public-health-partnership-unicef-and-french-development
+MO-BE4A3674,site_area_m2,77000,m²,,整个地段约数,https://www.dsop.gov.mo/construction/4/153/
+MO-BE4A3674,footprint_m2,23200,m²,,主体三栋合计约数,https://www.dsop.gov.mo/construction/1/14/
+MY-749F51DF,structural_engineer,Arup Jururunding,,,,https://www.archify.com/my/project/park-city-medical-centre
+MY-749F51DF,storeys,9,层,,,https://www.archify.com/my/project/park-city-medical-centre
+MV-5DA9B17E,storeys,25,层,,,https://www.skyscrapercenter.com/building/dharumavantha-hospital/33583
+MV-5DA9B17E,height_m,100,m,,,https://www.skyscrapercenter.com/building/dharumavantha-hospital/33583
+MM-60662E4D,storeys,13,层,,,https://aryuhospital.com/history/
+NP-F48FE157,site_area_m2,30351,m²,,7.5英亩折算,https://architectures.jidipi.com/j00072620/en/bayalpata-hospital-
+NP-F48FE157,award,World Architecture Festival,,2019,,https://transsolar.com/projects/bayalpata-hospital
+PK-90D23491,site_area_m2,258999,m²,,64英亩校园用地,https://www.payette.com/project/aku_mp_ms/
+PK-90D23491,design_year,1973,年,,总体规划,https://www.payette.com/project/aku_mp_ms/
+PS-0D42EE7F,storeys,14,层,,,https://abaad.ps/projects/istishari
+PH-36804FE0,site_area_m2,14000,m²,,1.4公顷,https://firstbalfour.com/track-record/st-lukes-hospital-global-city/
+PH-36804FE0,nursing_tower_storeys,14,层,,,https://firstbalfour.com/track-record/st-lukes-hospital-global-city/
+QA-46BAB7C8,site_area_m2,303533,m²,,,https://www.ashghal.gov.qa/en/Projects/pages/projectvideos.aspx?album=15
+QA-46BAB7C8,footprint_m2,38904,m²,,,https://www.ashghal.gov.qa/en/Projects/pages/projectvideos.aspx?album=15
+QA-46BAB7C8,site_coverage_pct,13,%,,,https://www.ashghal.gov.qa/en/Projects/pages/projectvideos.aspx?album=15
+SA-38B6749E,site_area_m2,30561,m²,,,https://cma.gov.sa/en/Market/Prospectuses/Documents/Dr.%20Sulaiman%20Al-Habib.pdf#page=140
+SG-C29AABFD,medical_planner,HOK,,,,https://www.hok.com/projects/view/ng-teng-fong-general-hospital-jurong-community-hospital-ntfgh-jch/
+SG-C29AABFD,naturally_ventilated_inpatient_pct,82,%,,,https://www.hok.com/projects/view/ng-teng-fong-general-hospital-jurong-community-hospital-ntfgh-jch/
+KR-66A5594B,design_year,2010,年,,,https://junglim.com/en/snu-bundang-hospital/
+KR-66A5594B,site_area_m2,120660.1,m²,,事务所项目用地，非建筑基底,https://junglim.com/en/snu-bundang-hospital/
+KR-66A5594B,footprint_m2,7512.52,m²,,,https://junglim.com/en/snu-bundang-hospital/
+KR-66A5594B,storeys,12,层,,,https://junglim.com/en/snu-bundang-hospital/
+KR-66A5594B,basement_levels,3,层,,,https://junglim.com/en/snu-bundang-hospital/
+LK-9120780B,storeys,10,层,,,https://www.designadvocacy.net/hospital-hambantota
+SY-CB6E049E,building_count,4,,,,https://en.wikipedia.org/wiki/Al_Mouwasat_University_Hospital
+TW-513B12DB,site_area_m2,78512,m²,,,https://www.twarchitect.org.tw/works/%E8%87%BA%E5%A4%A7%E6%96%B0%E7%AB%B9%E7%94%9F%E9%86%AB%E5%9C%92%E5%8D%80%E5%88%86%E9%99%A2/
+TW-513B12DB,footprint_m2,10639,m²,,,https://www.twarchitect.org.tw/works/%E8%87%BA%E5%A4%A7%E6%96%B0%E7%AB%B9%E7%94%9F%E9%86%AB%E5%9C%92%E5%8D%80%E5%88%86%E9%99%A2/
+TW-513B12DB,design_year,2013,年,,设计持续至2016年10月,https://www.twarchitect.org.tw/works/%E8%87%BA%E5%A4%A7%E6%96%B0%E7%AB%B9%E7%94%9F%E9%86%AB%E5%9C%92%E5%8D%80%E5%88%86%E9%99%A2/
+TW-513B12DB,storeys,8,层,,,https://www.twarchitect.org.tw/works/%E8%87%BA%E5%A4%A7%E6%96%B0%E7%AB%B9%E7%94%9F%E9%86%AB%E5%9C%92%E5%8D%80%E5%88%86%E9%99%A2/
+TW-513B12DB,basement_levels,2,层,,,https://www.twarchitect.org.tw/works/%E8%87%BA%E5%A4%A7%E6%96%B0%E7%AB%B9%E7%94%9F%E9%86%AB%E5%9C%92%E5%8D%80%E5%88%86%E9%99%A2/
+TJ-A02DE954,site_area_m2,100000,m²,,10公顷,https://asiaplus.news/en/2016/03/11/new-medical-center-in-dushanbe-renamed-istiqlol/
+TH-A6AE30DA,site_area_m2,9920,m²,,6.2莱折算,https://teacarchitect.com/med-park-hospital/
+TH-A6AE30DA,storeys,22,层,,建筑师口径,https://teacarchitect.com/med-park-hospital/
+TM-DBBA19BC,storeys,5,层,,主楼,https://www.yerzemin.com/display/22-07-2018-largest-in-central-asia-multiprofile-medical-centre-starts-operating-in-turkmenabat/33387
+TR-A7105482,design_year,2016,年,,设计方项目期2016至2019年,https://www.yazgandesign.com/ikitelli-city-hospital
+TR-A7105482,award,ENR Global Best Projects 医疗类优异奖,,2020,,https://www.yazgandesign.com/ikitelli-city-hospital
+TR-A7105482,site_area_m2,789031,m²,,医院院史页全园区口径,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
+TR-A7105482,footprint_m2,145000,m²,,全园区,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
+TR-A7105482,garden_area_m2,159741,m²,,绿化面积，未计碎石铺装,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
+TR-A7105482,building_services,146部电梯、82部自动扶梯、4500个护理呼叫点,,,全园区,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
+AE-5AEAFC6C,reported_floor_area_m2,442681,m²,,院方概况楼面,https://www.clevelandclinicabudhabi.ae/en/about-us/facts-and-figures
+UZ-AC79F991,storeys,12,层,,,https://med-tourism.uz/en/members/multidisciplinary-medical-center-akfa-medline/
+VN-D1FB31BE,storeys,7,层,,,https://en.baochinhphu.vn/five-star-hospital-inaugurated-11112086.htm
+VN-D1FB31BE,basement_levels,2,层,,,https://en.baochinhphu.vn/five-star-hospital-inaugurated-11112086.htm
+AD-DADA8194,architect_person,Francesc Pernas Galí + Joaquim Solé Mir + Francesc Muntaner,,,,https://casasolo.es/proyectos/hospital-nostra-senyora-de-meritxell/
+AD-DADA8194,site_area_m2,5000,m²,,约数,https://casasolo.es/proyectos/hospital-nostra-senyora-de-meritxell/
+AD-DADA8194,building_levels,12,层,,,https://casasolo.es/proyectos/hospital-nostra-senyora-de-meritxell/
+BE-5F929011,site_area_m2,144000,m²,,,https://baumschlager-eberle.com/en/work/projects/projekte-details/az-groeninge-hospital/
+BE-5F929011,design_year,2000,年,,开始规划,https://baumschlager-eberle.com/en/work/projects/projekte-details/az-groeninge-hospital/
+BE-5F929011,footprint_m2,31460,m²,,原文Built space,https://baumschlager-eberle.com/en/work/projects/projekte-details/az-groeninge-hospital/
+BG-C43B0BFA,storeys,8,层,,,https://www.ip-arch.com/en/projects/st-sofia-general-hospital-for-active-treatment
+BG-C43B0BFA,basement_levels,2,层,,,https://www.ip-arch.com/en/projects/st-sofia-general-hospital-for-active-treatment
+DK-F5B92F58,site_area_m2,970000,m²,,约数,https://www.cfmoller.com/p/Aarhus-University-Hospital-AUH-i2310.html
+DK-F5B92F58,design_year,2007,年,,国际竞赛优胜方案,https://www.cfmoller.com/p/Aarhus-University-Hospital-AUH-i2310.html
+FI-9905471D,architect_person,Teemu Kurkela,,,主持建筑师,https://www.archdaily.com/961829/hospital-nova-jkmm-architects
+FR-28025D5B,site_area_m2,120000,m²,,12公顷,https://brunet-saunier.com/en/projects/grand-hopital-de-l-est-francilien
+FR-28025D5B,design_year,2005,年,,竞赛年份,https://www.archdaily.com/783379/centre-hospitalier-de-marne-la-vallee-77-france-brunet-saunier
+FR-B88BF6DA,site_area_m2,250000,m²,,25公顷坡地,https://brunet-saunier.com/en/projects/hopital-nord-franche-comte
+GR-AA0F5A5C,site_area_m2,200000,m²,2020,,https://www.mdpi.com/2076-3298/7/8/61
+HU-C022162E,architect_person,Szőkedencsi Géza,,,首席设计师,https://u-szeged.hu/sztehirek/2013-november/elkeszult-szte-modern
+HU-C022162E,building_levels,5,层,,,https://u-szeged.hu/sztehirek/2013-november/elkeszult-szte-modern
+HU-C022162E,design_year,2010,年,,机电专业设计期2010至2012年,https://hungaroproject.hu/hu/projects/szegedi-tudomanyegyetem-265-agyas-uj-klinika
+HU-C022162E,logistics,新旧楼手术区、重症区、中心实验室及药房以气动物流联系,,2015,,https://u-szeged.hu/sztehirek/2015-december/letrejott-integralt
+IS-1B07C521,architect_person,Einar Sveinsson + Gunnar Ólafsson,,,,https://www.laeknabladid.is/tolublod/11-tbl-100-arg-2014/laeknabladid-100-ara-sagan-um-borgarspitalann
+IE-F5541616,certification,BREEAM Excellent,,,,https://www.stwarchitects.com/projects/healthcare/mater-misericordiae-university-hospital/
+IT-4225BEDA,architect_person,Emilio Ambasz,,,,https://www.ambasz.com/ospedale-dell-angelo-di-mestre
+IT-4225BEDA,atrium_dimensions,长度超过200米，宽约26米，高约30米,,,接待大厅兼冬园,https://www.ambasz.com/ospedale-dell-angelo-di-mestre
+LV-D65F5608,storeys,6,层,,仅A楼一期,https://www.stradini.lv/lv/content/korpusa-1-karta
+LV-D65F5608,gross_floor_area_m2,30438,m²,,仅A楼一期,https://www.stradini.lv/lv/content/korpusa-1-karta
+LT-0A68DBAE,architect_person,Urbain Cassan + Elie Ouchanoff,,,,https://www.kaunoklinikos.lt/about-us/history/
+LU-9E8EA7D3,design_year,1998,年,,景观设计与施工期起点,https://www.latzundpartner.de/fr/projekte/freianlagen/hopital-de-kirchberg-luxemburg-lu/
+LU-9E8EA7D3,entrance_plaza_m2,4000,m²,,入口庭院,https://www.latzundpartner.de/fr/projekte/freianlagen/hopital-de-kirchberg-luxemburg-lu/
+MD-4BBD995F,site_area_m2,6200,m²,,,https://summa.com.tr/en/projects/medpark-international-hospital.htm
+MK-6B08AAB7,design_year,2015,年,,改造设计年份,https://apy.com.tr/en/acibadem-sistina-hastanesi
+MK-6B08AAB7,renovation_design_area_m2,26000,m²,2015,改造设计涉及的既有医院规模,https://apy.com.tr/en/acibadem-sistina-hastanesi
+MK-6B08AAB7,renovation_architect,Acıbadem Project Management,,2015,改造设计团队，非原建团队,https://apy.com.tr/en/acibadem-sistina-hastanesi
+NO-A42CF687,design_year,2000,年,,国际设计竞赛第一名,https://www.cfmoller.com/p/Akershus-University-Hospital-New-Ahus-i269.html
+NO-A42CF687,award,Building Better Healthcare 最佳国际设计,,2009,,https://www.cfmoller.com/p/Akershus-University-Hospital-New-Ahus-i269.html
+PL-070D498B,design_year,2015,年,,设计阶段为2015至2018年,https://ibg.gda.pl/szpital-uniwersytecki-w-krakowie/
+PT-2712245D,architect_person,Alberto de Pineda + Miguel Saraiva + Paula Pestana + Luis Barros + José Olagüe,,,,https://world-architects.com/pt/projects/view/hospital-beatriz-angelo
+PT-2712245D,structural_grid,7.50 × 7.50 m,,,双向正交柱网,https://engenharia.mota-engil.pt/projetos/hospital-beatriz-angelo
+PT-2712245D,architect_person,Luís Barros,,,项目负责人,https://www.archdaily.com/222491/beatriz-angelo-hospital-saraiva-associados
+RO-9C86B705,clinical_area_m2,15000,m²,2023,仅医疗空间,https://www.medicover.ro/despre-noi/medicover-inaugureaza-un-spital-multi-disciplinar-in-bucuresti-cel-mai-modern-din-retea%2C1131%2Cn%2C453
+RU-E0697819,architect_person,Владимир Плоткин + Ирина Деева + Дмитрий Казаков 等,,,,https://archi.ru/russia/86324/racionalnoe-postroenie
+RU-E0697819,design_year,2016,年,,竞赛中标，设计期2016至2017年,https://archi.ru/russia/86324/racionalnoe-postroenie
+SK-F43D70A8,site_area_m2,42700,m²,,,https://bigsee.eu/bory-hospital/
+SI-23BA5C29,architect_person,Stanko Kristl,,,,https://odprtehiseslovenije.org/objekt/univerzitetni-klinicni-center-ljubljana/
+ES-9E2B7143,architect_person,Rafael de La-Hoz,,,,https://www.archdaily.com/238728/rey-juan-carlos-hospital-rafael-de-la-hoz
+ES-9E2B7143,site_area_m2,65000,m²,2012,施工方所列地块面积,https://www.ohla-group.com/sus-majestades-los-reyes-presiden-el-acto-de-inauguracion-del-hospital-universitario-rey-juan-carlos-construido-por-ohl/
+ES-8CC2B6C9,design_year,2011,年,,项目启动年份,https://luisvidal.com/en/proyecto/alvaro-cunqueiro-hospital/
+ES-8CC2B6C9,certification,BREEAM Good,,,,https://luisvidal.com/en/proyecto/alvaro-cunqueiro-hospital/
+ES-8CC2B6C9,hospital_area_m2,190272,m²,,不计停车设施,https://luisvidal.com/wp-content/uploads/ALVARO-CUNQUEIRO_JS-2024.pdf#page=1
+ES-8CC2B6C9,parking_area_m2,106962,m²,,,https://luisvidal.com/wp-content/uploads/ALVARO-CUNQUEIRO_JS-2024.pdf#page=1
+SE-58C83F22,design_year,2006,年,,White竞赛优胜方案，后由Tengbom深化,https://whitearkitekter.com/project/new-karolinska-solna/
+SE-58C83F22,single_room_area_m2,20,m²,,带独立卫浴的单间,https://whitearkitekter.com/project/new-karolinska-solna/
+CH-A4EDFD52,design_year,2010,年,,竞赛获胜年份,https://gd-archi.ch/realisation/hopital-riviera-chablais-vaud-valais/
+CH-A4EDFD52,storeys,3,层,,,https://gd-archi.ch/realisation/hopital-riviera-chablais-vaud-valais/
+UA-46B331D5,design_year,2021,年,,改造设计项目期2021至2022年,https://moduscg.com/en/objects/dobrobut
+UA-46B331D5,building_levels,8,层,,巴然大道12A院区楼层,https://ergon-electric.com/en/projects/tov-kvas-beveridzhiz
+GB-6FED1067,award,RIBA South West Award,,2018,,https://www.bdp.com/ca/projects/brunelbuilding
+BB-EF6A36BA,building_services,主手术部空气处理机组重新设计和更换,,2025,按政府改造公告，未推定竣工状态,https://gisbarbados.gov.bb/blog/a-c-upgrades-for-qehs-main-operating-theatre/
+BZ-5564E20B,storeys,1–2,,,不同楼栋层数,https://desastres.unanleon.edu.ni/pdf/2002/octubre/PDF/ENG/DOC14144/doc14144-1.pdf#page=3
+CA-944ACD1B,logistics,70台自动导引车每日执行超过4000次物料配送,,2017,,https://www.chumontreal.qc.ca/propos-chum/construction
+CA-5539DEAF,certification,LEED Gold,,,,https://www.hdrinc.com/ca/portfolio/humber-river-hospital
+CA-08E20696,design_role,Stantec 负责DBFM设计，Zeidler 负责规划、设计与合规顾问工作,,,,https://www.stantec.com/en/projects/canada-projects/c/cortellucci-vaughan-hospital
+CA-08E20696,award,Vaughan Urban Design Awards 优异奖,,2022,,https://www.stantec.com/en/projects/canada-projects/c/cortellucci-vaughan-hospital
+CU-FEE971C9,height_m,112,m,,,https://www.skyscrapercenter.com/building/hospital-clinico-quirurgico-hermanos-ameijeiras/23835
+CU-FEE971C9,storeys,25,层,,,https://www.skyscrapercenter.com/building/hospital-clinico-quirurgico-hermanos-ameijeiras/23835
+DM-173198F2,building_levels,2,层,,,https://news.gov.dm/news/news-items/third-phase-of-the-dominica-china-friendship-hospital-officially-handed-over
+DO-173AC24B,building_levels,6,层,,,https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
+SV-33ACF84A,design_role,Avilés Corp 承担BIM、建筑与工程及医疗规划顾问工作,,,项目页列2012至2016年,https://aviles.com.sv/proyectos/hospital-regional-de-san-miguel-del-isss
+GD-42376FB2,storeys,4,层,,,https://www.grenadianconnection.com/Grenada/ViewNews.asp?CID=15004&Cat=0000&EP=46&NID=280&Sch=&TC=588&yr=2003
+GT-616F4D82,site_area_m2,46000,m²,2017,含停车及绿化,https://www.igssgt.org/noticias/2017/12/01/prensa-libre-inauguran-hospital-general-del-igss-en-quetzaltenango/
+HT-BC0E1A58,design_role,Nicholas Clark Architects 捐赠设计服务,,,,https://www.architecturalrecord.com/articles/2178-nicholas-clark-architects-designs-hospital-for-haiti
+JM-CA311D20,storeys,10,层,,,https://www.moh.gov.jm/vacancies/terms-of-reference-project-architect-cornwall-regional-hospital-rehabilitation-project/
+JM-CA311D20,functional_layout,首层放疗，二层含检验及行政，三层放射诊断，四层含管理办公室,,2021,改造任务书中的既有布局,https://www.moh.gov.jm/vacancies/terms-of-reference-project-architect-cornwall-regional-hospital-rehabilitation-project/
+MX-57EF1C54,site_area_m2,49749,m²,,总体项目用地,https://www.legorreta.mx/proyecto-centro-medico-zambrano-hellion
+MX-57EF1C54,building_levels,15,层,2018,,https://conecta.tec.mx/es/noticias/nacional/salud/hospital-san-jose
+PA-7713CDC4,site_area_m2,2831,m²,,由30472平方英尺换算取整,https://manhattanconstructiongroup.com/manhattan-international/Projects/hospital-punta-pacifica-costa-del-este/
+LC-7DB49253,site_area_m2,60703,m²,,由15英亩换算取整,https://www.bcl.ky/project/st-lucia-national-hospital
+TT-FC4D31F5,building_services,能源站、污水处理站、安防与无线网络,,,,https://udecott.com/projects/the-arima-hospital/
+TT-FC4D31F5,design_role,Designworks 为建筑顾问，承担履约监督,,,,https://www.designworkstt.com/projects/arima-hospital
+TT-FC4D31F5,design_role,FORM Architects 编制建筑技术规格,,,,https://www.formarchitects.com/projects-item/arima-hospital/
+TT-FC4D31F5,site_area_m2,50589,m²,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
+TT-FC4D31F5,height_m,26.8,m,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
+TT-FC4D31F5,storeys,5,层,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
+TT-FC4D31F5,structural_engineer,KS&P Limited,,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
+TT-FC4D31F5,engineering_team,ENCO Limited,,,机电顾问,https://alturacaribbean.com/portfolio/arima-general-hospital/
+TT-8AA0F882,site_area_m2,64750,m²,,由16英亩换算取整,https://udecott.com/projects/the-point-fortin-hospital/
+TT-8AA0F882,building_levels,3,层,,,https://udecott.com/projects/the-point-fortin-hospital/
+TT-8AA0F882,building_services,集中能源站、污水处理站、数据和无线网络,,,,https://udecott.com/projects/the-point-fortin-hospital/
+US-AA8435B0,building_levels,12,层,,,https://perkinswill.com/project/the-johns-hopkins-hospital-sheikh-zayed-tower-and-the-charlotte-r-bloomberg-childrens-center/
+US-AA8435B0,award,AIA Maryland 设计卓越嘉奖,,2012,,https://perkinswill.com/project/the-johns-hopkins-hospital-sheikh-zayed-tower-and-the-charlotte-r-bloomberg-childrens-center/
+US-E2F89603,architect_person,"Ralph Johnson, Jerry Johnson",,,主创设计师,https://www.archdaily.com/443648/new-hospital-tower-rush-university-medical-center-perkins-will
+US-E2F89603,award,世界建筑节医疗类优胜项目,,2013,,https://perkinswill.com/project/rush-university-campus-transformation-project/
+US-E2F89603,certification,LEED Gold,,,,https://perkinswill.com/project/rush-university-campus-transformation-project/
+US-ED6528A6,storeys,26,层,,,https://www.hdrinc.com/portfolio/ohio-state-university-hospital
+US-E0C4845E,site_area_m2,258999,m²,,64英亩，整个医疗园区用地,https://www.hdrinc.com/ca/portfolio/new-parkland-hospital
+US-E0C4845E,certification,LEED Gold,,,,https://www.hdrinc.com/ca/portfolio/new-parkland-hospital
+US-22944FD0,award,ENR 年度项目奖,,2015,,https://www.mortenson.com/projects/saint-joseph-hospital
+US-ACBC132B,building_levels,7,层,,医院主楼,https://www.hdrinc.com/portfolio/william-beaumont-army-medical-center
+US-DAE80FB2,building_levels,12,层,2016,,https://www.utmb.edu/impact/home/2016/04/20/open-for-business-april-9-patient-move-ushers-in-opening-of-state-of-the-art-jennie-sealy-hospital
+US-1CE68004,medical_planner,Perkins Eastman,,,,https://vinoly.com/works/new-stanford-hospital/
+US-1CE68004,structural_engineer,Nabih Youssef Associates,,,,https://vinoly.com/works/new-stanford-hospital/
+US-1CE68004,engineering_team,Mazzetti,,,机电设计,https://vinoly.com/works/new-stanford-hospital/
+US-1CE68004,certification,LEED Gold,,,,https://vinoly.com/works/new-stanford-hospital/
+US-1CE68004,reported_floor_area_m2,114360,m²,,设计团队总面积,https://vinoly.com/works/new-stanford-hospital/
+US-9C5B6CDE,storeys,17,层,,,https://www.pennmedicine.org/news/the-future-of-medicine-is-now-penn-medicine-pavilion-opens-to-patients
+US-5D6FDCDC,storeys,4,层,,,https://www.hok.com/news/2017-09/hok-designed-ventura-county-medical-center-replacement-wing-opens/
+AU-F4FE847F,certification,4 Star Green Star – Healthcare Design v1,,,,https://www.sth.com.au/projects/royal-adelaide-hospital
+AU-0427851D,landscape_architect,Oculus,,2017,,https://www.archdaily.com/938939/bendigo-hospital-silver-thomas-hanley-plus-bates-smart
+AU-0427851D,facade_area_m2,28996,m²,,其中玻璃约14000平方米,https://www.bendigohealth.org.au/PublicPrivatePartnership/
+AU-C7DF1981,site_area_m2,200000,m²,,20公顷综合医疗园区,https://architectus.com.au/projects/sunshine-coast-university-hospital/
+AU-53895A64,architect_person,"Jeff Menkens, Peter Dean, David Gulland, Brenden Kelly, John Obrien, Justin Gurney, Brad Anderson, Rod Marshall, Mark Black, Chris Pratt, Eleni Gogos, Mark Keltie, Nigel Goodman",,2014,医院主楼团队,https://www.hassellstudio.com/project/fiona-stanley-hospital?selected-locale=%E2%9C%93
+AU-EAE4D400,site_area_m2,110000,m²,,11公顷总体规划用地,https://www.bvn.com.au/project/royal-north-shore-hospital/
+MH-42FD5675,design_year,2003,年,2003,基本设计报告完成年,https://openjicareport.jica.go.jp/pdf/11774783_01.pdf#page=3
+NZ-637BEBA9,garden_area_m2,450,m²,2024,室内疗愈花园,https://jasmax.com/projects/t%C5%8Dtara-haumaru-north-shore-hospital
+NZ-A404A618,architect_person,"Darryl Carey, Anner Chong, Lynda Zgierski-Boreyko, Neil Kaiser",,2014,Darryl Carey为项目负责人,https://www.chowhill.co.nz//projects/waikato-hospital-meade-clinic
+PW-70AD4636,site_area_m2,55000,m²,,既有院区，约数,https://s3-us-gov-west-1.amazonaws.com/cg-654ebf73-8576-4082-ba73-dd1f1a7fe8dc/uploads/202531001A_Palau.pdf#page=19
+PG-0CB15ED7,gross_floor_area_m2,31000,m²,2022,含医疗院区及职工宿舍等，约数,https://english.eximbank.gov.cn/eximbank/attachDir/2026/11/2026111917281567910.pdf#page=61
+PG-0CB15ED7,site_area_m2,340000,m²,2022,约34公顷,https://www.sohu.com/a/559552807_456060
+SB-09546DA2,design_year,2008,年,2008,基本设计，2009年详细设计,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=3
+SB-09546DA2,site_area_m2,9000,m²,2012,,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=7
+TO-EE6F10F7,design_year,2004,年,2004,当年9月至11月,https://openjicareport.jica.go.jp/pdf/1000004726.pdf#page=11
+TV-B8579FBA,design_year,2001,年,2001,基本设计报告,https://openjicareport.jica.go.jp/pdf/11657772_01.pdf#page=3
+VU-26E99E74,design_year,2012,年,2012,筹备调查报告完成年,https://openjicareport.jica.go.jp/pdf/1000040280.pdf#page=52
+AR-6E23F81A,architect_person,"Clorindo Testa, Héctor Lacarra, Juan Genoud",,,,https://www.archdaily.com/es/02-111454/clasicos-de-arquitectura-hospital-naval-de-buenos-aires-clorindo-testa
+AR-70D5707A,site_area_m2,22880,m²,,,https://arqa.com/arquitectura/hospital-principe-de-asturias.html
+AR-70D5707A,architect_person,"Santiago Viale, Ian Dutari, Alejandro Paz",,,,https://arqa.com/arquitectura/hospital-principe-de-asturias.html
+BO-6F273693,architect_person,"Patricio Martínez, Maximià Torruella, Luis Gotor",,,,https://www.pmmtarquitectura.es/proyectos/hospital-de-montero
+CL-AD050743,architect_firm,CCRR Arquitectos,,,,https://www.dlld.cl/proyectos/hospital-antofagasta
+CL-3FD3751A,architect_person,"Pedro Murtinho, Santiago Raby, Silvia Barbera, Jorge Batesteza, Cristóbal Tirado",,,,https://www.archdaily.com/591651/el-carmen-hospital-maipu-bbats-consulting-and-projects-slp-murtinho-raby-arquitectos/54c6fe55e58ece5c5e000095-el-carmen-hospital-maipu-bbats-consulting-and-projects-slp-murtinho-raby-arquitectos-image
+CL-EA339560,architect_person,"Heriberto Hildebrandt, Pieter Gastelaars",,,,https://www.archdaily.cl/cl/02-42153/hospital-provincial-del-huasco-ha
+CL-EA339560,design_year,2002–2003,,,,https://www.archdaily.cl/cl/02-42153/hospital-provincial-del-huasco-ha
+CL-EA339560,site_area_m2,48100,m²,,由4.81公顷换算,https://www.archdaily.cl/cl/02-42153/hospital-provincial-del-huasco-ha
+CO-4B6AA27F,architect_person,Giancarlo Mazzanti,,,,https://www.archdaily.com/876184/fundacion-santa-fe-de-bogota-el-equipo-de-mazzanti
+EC-18EE18C7,architect_person,Alex Herráez,,,PMMT 团队负责人,https://www.pmmtarquitectura.es/proyectos/hospital-general-de-machala
+EC-18EE18C7,design_role,IESS 负责招标设计，PMMT 负责施工方案评估与调整,,,,https://www.pmmtarquitectura.es/proyectos/hospital-general-de-machala
+EC-18EE18C7,reported_floor_area_m2,24000,m²,2017,IESS启用公告所列约数,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/el-iess-entrego-nuevo-hospital-general-de-machala/10174
+EC-18EE18C7,functional_layout,配有触觉地图和触觉引导地面，辅助行动不便者就诊,,,,https://www.iess.gob.ec/documents/10162/13857825/REDACCION%2BDEL%2BINFORME%2BDE%2BRENDICION%2BDE%2BCUENTAS?version=1.0#page=3
+EC-FE600D29,design_role,IESS 负责招标设计，PMMT 负责施工方案评估与调整,,,,https://www.pmmtarquitectura.es/proyectos/hospital-general-de-manta
+EC-F0F89849,architect_person,"Patricio Martínez, Maximià Torruella",,,,https://www.pmmtarquitectura.es/proyectos/hospital-parametrico-de-puyo
+EC-F0F89849,functional_layout,急诊观察区分别设一般、妇女及儿童观察室，另有危重、烧伤和隔离诊位,,,,https://www.salud.gob.ec/hospital-general-puyo/
+GY-E1CEEFBC,award,2025国际工程绿色供应链标杆项目,,2025,六院合并获奖,https://10j.powerchina.cn/col/col8790/art/2026/art_86f4c0b84bff4a1383594621bfb69c67.html
+PE-2099690D,site_area_m2,39673.4,m²,,,https://cdn.www.gob.pe/uploads/document/file/9775325/7961196-analisis-de-situacion-de-salud-hospitalario-asisho-2024.pdf?v=1775757169#page=16
+PE-2099690D,building_levels,1–4,,,各楼栋不等,https://cdn.www.gob.pe/uploads/document/file/9775325/7961196-analisis-de-situacion-de-salud-hospitalario-asisho-2024.pdf?v=1775757169#page=16
+PE-2099690D,functional_layout,院方报告表列各栋逐层功能,,2024,见第1.2节,https://cdn.www.gob.pe/uploads/document/file/9775325/7961196-analisis-de-situacion-de-salud-hospitalario-asisho-2024.pdf?v=1775757169#page=16
+UY-8ACA2B56,building_levels,5,层,,,https://www.gub.uy/ministerio-salud-publica/comunicacion/noticias/nuevo-hospital-de-colonia-dispone-de-instalaciones-de-vanguardia-con-52-camas
+VE-93137DC1,architect_person,Carlos Raúl Villanueva,,,,https://www.ccscity450.com/obra/hospital-clinico-universitario/
+VE-93137DC1,design_year,1943–1945,,,,https://fundaayc.com/2014/11/11/1955-se-inaugura-el-hospital-clinico-de-la-ciudad-universitaria-de-caracas/
+VE-93137DC1,engineering_team,"Pardo, Proctor, Freeman & Mueser",,1945,结构及设备工程,https://www.ccscity450.com/obra/hospital-clinico-universitario/
