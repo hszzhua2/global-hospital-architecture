@@ -1,13 +1,13 @@
 # 全球综合医院建筑案例库
-**Global Hospital Architecture** · v1.0.0 · 2026-12-27
+**Global Hospital Architecture** · v1.1.0 · 2026-12-27
 
 把综合医院的建筑方案、建设模式和真实运营指标关联到具体项目，方便建筑师、医疗工艺设计师和研究人员对照查阅。本版包含 **259 个建筑项目**，覆盖 **6 大洲、197 个国家和地区代码**，其中 184 个为整院或院区，75 个为单体或分期。
 
-[下载离线浏览器](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/atlas.html) · [中文 Excel 工作簿](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/hospitals.xlsx) · [下载完整数据包](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/global-hospital-architecture-v1.0.0.zip) · [浏览项目主表](data/projects.csv) · [字段与方法](DATA_DICTIONARY.md)
+[下载离线浏览器](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/atlas.html) · [中文 Excel 工作簿](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/hospitals.xlsx) · [下载代码及数据包](https://github.com/hszzhua2/global-hospital-architecture/releases/latest/download/global-hospital-architecture-v1.1.0.zip) · [开放照片包 · 212 MB](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.1.0/open-media-v1.1.0.zip) · [项目覆盖表](dist/project_coverage.csv) · [浏览项目主表](data/projects.csv) · [字段与方法](DATA_DICTIONARY.md)
 
-**English** · This open collection connects hospital architecture with project delivery, institutional roles, clinical facilities, operations and visual references. The main table includes English or local project names and Chinese labels. Summaries, notes and the offline interface are in Chinese. Download the HTML file and open it locally. Source images and drawings stay on their original sites. [English guide](#english-guide)
+**English** · This open collection connects hospital architecture with project delivery, institutional roles, clinical facilities, operations and visual references. The main table includes English or local project names and Chinese labels. Summaries, notes and the offline interface are in Chinese. Download the HTML file and open it locally. The separate open photo pack includes 60 original files with individual credits. Other visuals are referenced by URL and excluded from the public files. [English guide](#english-guide)
 
-![案例界面，展示日本神户市立医疗中心中央市民医院的可检索记录](docs/preview.png)
+![通过图纸类型与楼层筛选芬兰中部诺瓦医院](docs/preview.png)
 
 ## 从一个设计问题开始
 
@@ -35,14 +35,37 @@
 | [项目](data/projects.csv) | 259 | 259 | 医院、建筑或工程名称，城市、项目范围、团队、规模和设计要点 |
 | [设计与规模](data/design.csv) | 298 | 166 | 设计师、设计年、用地、楼层、面积分项、获奖情况 |
 | [归属与交付](data/governance.csv) | 453 | 232 | 机构关系、建设与管理、交付、资金、实施团队 |
-| [设施与设备](data/facilities.csv) | 412 | 166 | 手术室、床位构成、CT、磁共振、透析、停车和配套 |
-| [运营](data/operations.csv) | 328 | 86 | 门急诊、住院、床位使用率、手术、人员及其他统计 |
-| [视觉资料索引](data/media.csv) | 1,301 | 124 | 网页、图册、PDF 页或单图入口 |
-| [来源核查](data/sources.csv) | 702 | 259 | 项目与来源之间的关系，去重后为 691 个 URL |
+| [设施与设备](data/facilities.csv) | 645 | 189 | 手术室、床位构成、CT、磁共振、透析、停车和配套 |
+| [设备规划清单](data/equipment_schedule.csv) | 262 | 2 | 按原报告编号保留计划总数与已知新增、移设数量 |
+| [运营](data/operations.csv) | 704 | 129 | 门急诊、住院、床位使用率、手术、人员及其他统计 |
+| [视觉资料索引](data/media.csv) | 2,135 | 180 | 网页、图册、PDF 页或单图入口 |
+| [来源核查](data/sources.csv) | 1,080 | 259 | 项目与来源之间的关系，去重后为 1,068 个 URL |
 
 主表有 250 个项目记录年份，179 个有床位数，156 个有楼面面积，159 个有设计团队。**86 个项目**同时具备团队、年份、床位和楼面面积。可先用这组资料做规模筛选，再逐项检查统计范围。[完整统计](dist/coverage.json)
 
-视觉索引中有 146 条平面图、27 条总平面图、34 条立面图、53 条剖面图、15 条效果图及 743 条实景照片标引。1,121 条单图记录通过原站链接或文件名初分，其余由编辑标引。一个入口可能代表整套资料，不能据此推算独立图纸张数。图纸、照片和效果图均为外链。
+## 图纸与影像
+
+检索“芬兰中部诺瓦医院”，选择“图纸影像”和 2F，可以分别查看[设计方的平面图](https://jkmm.fi/work/hospital-nova/)和医院导览图。也可以查阅[达累斯萨拉姆阿迦汗医院二期](https://marcararc.co/portfolio/akh-dar-phase2/)，对照地面层至五层的医疗功能布置。输入“本迪戈”可查看室内街平面、剖面、立面与吊顶详图。
+
+| 资料类别 | 索引记录 | 关联项目 | 本地采集图像或图页 | 本地覆盖项目 |
+|---|---:|---:|---:|---:|
+| 建筑平面图 | 203 | 53 | 85 | 30 |
+| 立面图 | 45 | 25 | 20 | 14 |
+| 剖面图 | 81 | 40 | 37 | 23 |
+| 效果图 | 58 | 30 | 48 | 23 |
+| 实景照片 | 1,226 | 157 | 491 | 120 |
+| 总平面图 | 58 | 47 | 29 | 25 |
+| 院方导览图 | 134 | 49 | 94 | 30 |
+
+**公开下载**　[开放照片包](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.1.0/open-media-v1.1.0.zip) 按项目编号分目录，含 57 个项目的 60 张原始照片。请配合[逐件许可与作者表](open_media/ATTRIBUTION.csv)使用。其余媒体在公共版本中以链接、图题和定位信息提供。公开数据与代码 ZIP 不含影像包。
+
+**采集口径**　147 个项目取得本地文件。852 条本地标引对应 843 份按 SHA-256 去重的图片或图页，另有 1,283 条仅保留外链。本地研究副本未随仓库公开。文件数包含从公开 PDF 按页导出的图像。同一页可以同时标注平面与剖面，多个来源也可能发表同一底图。单个图集链接可以容纳多张图纸。原站链接或文件名初分的资料标有 `url_metadata`。
+
+**覆盖缺口**　[按项目列出的覆盖表](dist/project_coverage.csv) 同时列出线索、取得文件数、已识别楼层以及设备和运营行数。只有 22 个项目的已存建筑平面记录带楼层或标准层等标识。仅有局部或分期图纸的项目也纳入统计，尚未核实各院全楼层完整性。院区地图、楼层导览、科室目录各有独立分类。导览图不能用于测量。
+
+## 设备与运营
+
+与 v1.0.0 相比，新增 233 条设施与设备记录、376 条运营记录。另有汤加维奥拉医院与图瓦卢玛格丽特公主医院的 262 行历史设计清单。规划总数包含已明确的既有设备迁入。设备规划表和设施表可能描述同一台设备，不能直接相加。运营量应按年份、院区或集团范围及科室口径比较，具体限制见每项备注。
 
 ## 如何使用
 
@@ -71,14 +94,14 @@ ORDER BY p.iso2, p.project_name;
 
 - 本版检索涵盖中文、英文、日文、西班牙文、法文及其他本地语言的设计事务所、专业媒体、院方年报、政府和国际合作机构资料。公开展示和信息披露水平影响样本分布。
 - 空值代表本版未取得可用数据。先核对项目范围、床位类型、指标年份及备注。不能直接用不同范围或年份的面积和床位求单床面积。
-- 自动访问检查中，691 个不同来源地址有 556 个返回成功且未触发复查规则，135 个受到访问限制、超时、重定向或其他问题影响。其中 19 个项目没有通过自动连通性检查的原页。资料由公开检索和页面内容整理，尚未对全部字段逐项独立复核。
+- 本版记录了 1,080 条项目与来源的关系，其中 874 条标为可访问，其余存在限流、链接失效、跳转或未确认等情况。单图入口通常以父页为证据。连通性检查不能代替逐条事实复核。
 - 纠错和新增项目请按 [贡献说明](CONTRIBUTING.md) 提供可公开查阅的直接证据。欢迎补充项目级设备台数、统计年度和图纸页码。
 
 ## English guide
 
-Use `project_id` to join the seven CSV tables. Each JSON line contains a project and the six sets of related records. Empty cells are unknown. The project year can indicate completion, opening, a published project year or the institution's founding. Beds can refer to design, licensed or operating capacity. Review the Chinese notes and source pages for scope, especially for expansions, phased construction, multi-hospital campuses and hospital-wide activity. Coverage is purposive and uneven. The collection does not rank clinical quality or architectural merit.
+Use `project_id` to join the eight CSV tables. Each JSON line contains a project and the seven sets of related records. Empty cells are unknown. The project year can indicate completion, opening, a published project year or the institution's founding. Beds can refer to design, licensed or operating capacity. Review the Chinese notes and source pages for scope, especially for expansions, phased construction, multi-hospital campuses and hospital-wide activity. Coverage is purposive and uneven. The collection does not rank clinical quality or architectural merit.
 
-To validate the snapshot and regenerate JSONL, SQLite, coverage and the offline app, use Python 3.10+ with no additional packages.
+To validate the snapshot and regenerate JSONL, SQLite, coverage tables and the offline app, use Python 3.10+ with no additional packages.
 
 ```sh
 python tools/build.py
@@ -90,4 +113,4 @@ The Excel workbook is a separately prepared snapshot. The build script does not 
 
 本项目对原创数据编排、标注、说明及可许可的数据库权利采用 [CC BY 4.0](LICENSE)，程序和页面模板采用 [MIT](tools/LICENSE)。第三方图纸、摄影、网页、商标及链接目标保留各自权利，引用或再利用原作时应另行核对授权。
 
-建议引用 **Global Hospital Architecture contributors (2026). Global Hospital Architecture, v1.0.0.** [GitHub](https://github.com/hszzhua2/global-hospital-architecture) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。使用具体数据时请保留对应来源，改编时注明变化。
+建议引用 **Global Hospital Architecture contributors (2026). Global Hospital Architecture, v1.1.0.** [GitHub](https://github.com/hszzhua2/global-hospital-architecture) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。使用具体数据时请保留对应来源，改编时注明变化。

@@ -5,6 +5,8 @@ AO-AAA2A46D,neonatal_icu_beds,12,张,2015,,https://www.sohu.com/a/733305456_4560
 AO-AAA2A46D,dialysis_beds,14,张,2015,,https://www.sohu.com/a/733305456_456060
 BJ-8831852B,design_beds,65,张,2015,预计未来可增至100床,https://openjicareport.jica.go.jp/pdf/12232781.pdf#page=81
 BJ-8831852B,equipment_types,189,,2019,超声、暖箱、灭菌和麻醉等设备种类,https://www2.jica.go.jp/en/evaluation/pdf/2023_1460960_4_f.pdf#page=9
+BW-9C5FA391,dialysis_stations,7,个,,成人和儿童肾病服务单元，院方称治疗点,https://skmth.org.bw/node/20
+BW-9C5FA391,renal_unit_beds,13,张,,成人和儿童肾病服务单元,https://skmth.org.bw/node/20
 BI-93181CE9,pediatric_beds,50,张,,大学研究描述的儿科病区,https://repository.ub.edu.bi/server/api/core/bitstreams/03fb8426-8566-4824-a7f4-9c4851d87ab9/content#page=38
 BI-93181CE9,incubators,4,台,,新生儿单元,https://repository.ub.edu.bi/server/api/core/bitstreams/03fb8426-8566-4824-a7f4-9c4851d87ab9/content#page=38
 BI-93181CE9,phototherapy_lamps,7,台,,新生儿单元,https://repository.ub.edu.bi/server/api/core/bitstreams/03fb8426-8566-4824-a7f4-9c4851d87ab9/content#page=38
@@ -38,6 +40,11 @@ GH-9C4630F7,clinical_services,全天手术、影像、产房、急诊、新生�
 GH-9C4630F7,staff_accommodation_units,42,,,一期员工住宿配套,https://garh.gov.gh/history-background/
 GN-1C65963B,equipment,64排CT、磁共振和数字减影血管造影设备,,2022,,https://www.sohu.com/a/733305456_456060
 KE-AA2999C4,equipment,制氧站、停机坪、锅炉房及中央仓库,,,,https://www.sohu.com/a/733305456_456060
+KE-AA2999C4,pet_ct_scanners,2,台,,院内分子影像中心,https://www.kutrrh.go.ke/portfolio/3-imic/
+KE-AA2999C4,spect_ct_scanners,1,台,,院内分子影像中心,https://www.kutrrh.go.ke/portfolio/3-imic/
+KE-AA2999C4,cyclotrons,1,台,,院内分子影像中心,https://www.kutrrh.go.ke/portfolio/3-imic/
+KE-AA2999C4,mri_scanners,1,台,,院内分子影像中心，3.0T,https://www.kutrrh.go.ke/portfolio/3-imic/
+KE-AA2999C4,linear_accelerators,1,台,,开院公告时已配备的CLINAC-iX，不含拟增购设备,https://www.kutrrh.go.ke/kenyan-health-sector-wins-with-commissioning-of-a-new-5th-level-6-hospital-kenyatta-university-teaching-referral-research-hospital-kutrrh/
 KE-60301973,dialysis_beds,12,张,2025,,https://stmmh.co.ke/nairobi/about-us/
 KE-60301973,monthly_lab_capacity,12000,,2025,每月生化检查能力超过12000项，非实际业务量,https://stmmh.co.ke/nairobi/about-us/
 KE-60301973,equipment,CT、数字X射线、超声、呼吸机及新生儿暖箱,,2025,,https://stmmh.co.ke/nairobi/about-us/
@@ -50,6 +57,7 @@ MU-F3BDF7FD,recovery_beds,14,张,2014,两间恢复室各七床,https://www.sohu.
 MU-F3BDF7FD,icu_beds,8,张,2014,本期,https://www.sohu.com/a/733305456_456060
 MU-F3BDF7FD,equipment,喉镜组、电动手术台、骨科手术台及救护车,,,,https://www.sohu.com/a/733305456_456060
 MA-1D409299,operating_rooms,8,间,2019,,https://bouygues-batiment-grand-ouest.fr/fr/activites/sante/centres-hospitaliers-universitaires/bouskoura-hopital
+MZ-5C03865D,planned_dialysis_machines,6,台,2025,莫桑比克卫生部招标文件第20页，克利马内中心医院首批计划配置，非已装机量,https://ufsa.gov.mz/includes/Baixar_cad_enc.php?REFERENCIA=58A000141%2FCP%2F09%2FOE-HEMODIALISE%2F2025#page=20
 NA-A89D67A8,operating_rooms,11,间,,院方现况清单,https://www.lpph.com.na/about/
 NA-A89D67A8,cath_labs,2,,,,https://www.lpph.com.na/about/
 NA-A89D67A8,icu_beds,10,张,,仅含普通ICU，不计心胸、儿科和新生儿监护,https://www.lpph.com.na/about/
@@ -57,6 +65,16 @@ NA-A89D67A8,pediatric_icu_beds,7,张,,院方将重症与高依赖床位合并列
 NA-A89D67A8,neonatal_icu_beds,10,张,,院方将重症与高依赖床位合并列示,https://www.lpph.com.na/about/
 NE-BE792EB9,operating_rooms,16,间,,,https://china.aiddata.org/projects/32660
 NE-BE792EB9,design_beds,500,张,,,https://china.aiddata.org/projects/32660
+NE-BE792EB9,bedside_monitors,10,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量，生命体征监护,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,ventilators,2,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量，重症呼吸机,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,pressure_relief_mattresses,50,张,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,syringe_pumps,20,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量，电动注射泵,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,icu_beds,10,张,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,surgical_suction_units,10,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,oxygen_concentrators,5,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+NE-BE792EB9,electrosurgical_units,5,台,2026-06-16,尼亚美综合转诊医院当日受赠设备批次，尼日尔国家新闻机构ONEP报道，非全院存量,https://www.lesahel.org/ministre-des-affaires-etrangeres-de-la-cooperation-et-des-nigeriens-a-lexterieur-hopital-general-de-reference-de-niamey-reception-dun-lot-de-materiels-medicaux-offert-par-la-misi/
+RW-B2451C97,beds_baseline,150,张,,PIH院方公布扩建前后全院床位，区别于原设计规模，扩建前,https://www.pih.org/article/butaro-hospital-completes-expansion-project-becomes-teaching-hospital?language=en
+RW-B2451C97,expanded_beds,237,张,,PIH院方公布扩建前后全院床位，区别于原设计规模，扩建后,https://www.pih.org/article/butaro-hospital-completes-expansion-project-becomes-teaching-hospital?language=en
 SN-701B9A40,expansion_capacity_beds,500,张,,,https://chncak.com/qui-sommes-nous
 SC-9D2CCFD7,pediatric_beds,10,张,2013,,https://www.nation.sc/archive/238878/second-largest-hospital-opens
 SC-9D2CCFD7,maternity_beds,4,张,2013,,https://www.nation.sc/archive/238878/second-largest-hospital-opens
@@ -70,45 +88,133 @@ SD-C02635A6,icu_beds,46,张,2014,与全院总床位统计关系未说明,https:/
 ST-7AE410B1,maternity_beds,70,张,2024,,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=38
 ST-7AE410B1,medical_ward_beds,22,张,2024,仅指内科一、二病区,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=38
 TG-977AB68E,consultation_rooms,22,间,2023,,https://cnss.tg/lhopital-de-reference-dogta-lafie-erige-par-la-cnss-a-ete-inaugure/
+TG-977AB68E,operating_rooms,6,间,2023-04-26,多哥总统府开院公告，其中2间为高级别无菌手术室,https://archive.presidence.gouv.tg/2023/04/26/sante-publique-le-chef-de-letat-dote-le-togo-dun-hopital-de-reference/
 UG-565EC00B,operating_rooms,4,间,2011,,https://www.health.go.ug/sites/default/files/NaguruChina_Hospital.pdf#page=1
 UG-565EC00B,equipment,CT、血库、放射设备,,,,https://www.health.go.ug/sites/default/files/NaguruChina_Hospital.pdf#page=1
 ZM-0302A93A,operating_rooms,14,间,2020,合计，新建10间并保留4间,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
 ZM-0302A93A,icu_beds,12,张,2020,新增,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
 ZM-0302A93A,dialysis_beds,10,张,2020,,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
 ZM-0302A93A,cath_labs,1,,2020,,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,dialysis_machines,12,台,2020-11-17,赞比亚卫生部长答复议会时，已装设于Levy Mwanawasa大学教学医院,https://www.parliament.gov.zm/node/9037
 AZ-57155319,equipment_list,X线、MRI、CT、超声,,,,https://www.safelife.az/en/projects/bona-dea-beynalxalq-xestexanasi
 BH-38F846EF,operating_rooms,9,间,,数字化手术室,https://dentoncorkermarshall.com/projects/king-hamad-general-hospital/
 BH-38F846EF,wards,9,,,,https://dentoncorkermarshall.com/projects/king-hamad-general-hospital/
 BH-38F846EF,helipads,1,,,,https://dentoncorkermarshall.com/projects/king-hamad-general-hospital/
+BH-38F846EF,icu_beds,26,张,,哈马德国王大学医院院方介绍，仅成人,https://www.khuh.org.bh/ar/about-khuh
+BH-38F846EF,neonatal_incubators,34,台,,哈马德国王大学医院院方介绍，新生儿监护室,https://www.khuh.org.bh/ar/about-khuh
+BH-38F846EF,emergency_beds,42,张,,哈马德国王大学医院院方介绍，成人及儿童合计,https://www.khuh.org.bh/ar/about-khuh
 CN-E5A256B1,campus_beds,1650,张,,全院编制,https://rsj.beijing.gov.cn/xxgk/gkzp/202608/t20260804_4807521.html
 CN-F5CEF145,parking_spaces,1396,个,,地下车库,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
 CN-F5CEF145,icu_beds,28,张,,,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
 CN-F5CEF145,operating_rooms,48,间,,,https://share.ansi.org/Shared%20Documents/Standards%20Activities/International%20Standardization/Regional/Staff/LMM/SCCP%20Materials/U.S.-China%20Green%20Hospital%20Workshop%20%28Tianjin%29.pdf#page=53
+CN-F5CEF145,mri_scanners,10,台,2017,医院放射科口径，包含其他院楼，含3T、1.5T和永磁介入设备,https://www.pumch.cn/detail/12526.html
+CN-F5CEF145,dsa_units,7,台,2017,医院放射科口径，包含其他院楼,https://www.pumch.cn/detail/12526.html
+CN-F5CEF145,gi_fluoroscopy_units,4,台,2017,医院放射科口径，包含其他院楼,https://www.pumch.cn/detail/12526.html
+CN-F5CEF145,mammography_units,3,台,2017,医院放射科口径，包含其他院楼,https://www.pumch.cn/detail/12526.html
+CN-F5CEF145,dxa_scanners,2,台,2017,医院放射科口径，包含其他院楼,https://www.pumch.cn/detail/12526.html
+CN-F5CEF145,ct_scanners,12,台,2017,医院放射科口径，包含其他院楼，按放射科列举的双源6台、640层1台、256层1台、能谱1台、64排1台及16排2台相加,https://www.pumch.cn/detail/12526.html
 CN-51A2C403,annual_outpatient_capacity,1000000,人次,,规划门急诊人次超过此值,https://www.scu.edu.cn/info/1202/30062.htm
 CN-51A2C403,annual_surgery_capacity,20000–30000,,,年规划手术量,https://www.scu.edu.cn/info/1202/30062.htm
 CN-51A2C403,annual_discharge_capacity,50000–60000,,,年规划出院量,https://www.scu.edu.cn/info/1202/30062.htm
+CN-51A2C403,operating_rooms,27,间,2025,锦江院区一期全面投用时，智慧手术间,https://www.wchscu.cn/news/learn3/87199.html
+CN-51A2C403,reported_beds,1094,张,2025,锦江院区一期全面投用时，安装调试数，规划值另列,https://www.wchscu.cn/news/learn3/87199.html
+CN-51A2C403,installed_equipment_total,30936,台件,2025,锦江院区一期全面投用时，院方安装调试总量，含非医疗设备的可能性,https://www.wchscu.cn/news/learn3/87199.html
+CN-51A2C403,consultation_treatment_rooms,303,间,2025,锦江院区一期全面投用时，诊间、检查治疗室合计,https://www.wchscu.cn/news/learn3/87199.html
+CN-3B9F497F,operating_rooms,33,间,,一期手术室管理系统供应商项目记录,https://www.hix-talent.com/detail/875.html
+CN-20D25EEE,medical_devices,164,台,,仅急诊医学科，含心电监护仪及呼吸机等,https://hfhospital.boe.com/intro_department/fssjzyxka
+CN-20D25EEE,observation_beds,11,张,,仅急诊医学科，抢救留观床另列,https://hfhospital.boe.com/intro_department/fssjzyxka
+CN-20D25EEE,resuscitation_observation_beds,12,张,,仅急诊医学科,https://hfhospital.boe.com/intro_department/fssjzyxka
+CN-320E62E3,planned_pet_ct_scanners,1,台,2020,环评批复数量，非在用数量，核医学科,https://hzxufu.com/userfiles/file/aa4f9088-be9a-4c2a-9196-698e06e96535.pdf#page=44
+CN-320E62E3,planned_dsa_units,2,台,2020,环评批复数量，非在用数量，手术中心,https://hzxufu.com/userfiles/file/aa4f9088-be9a-4c2a-9196-698e06e96535.pdf#page=44
 CN-03895919,equipment_list,640层CT、SPECT-CT、CBCT、MRI、DSA及轨道物流系统,,,设备名称，未披露数量,https://www.nbshzwyy.cn/col/col9757/index.html
 CN-E3A81504,campus_beds,1200,张,,扩建后全院,https://www.archdaily.com/zh/931757/shang-hai-tong-ji-da-xue-fu-shu-dong-fang-yi-yuan-lemanarch-sa
 CN-9643153B,operating_rooms,18,间,2024,,https://www.xuhui.gov.cn/xwzx_zwxx/20240227/532752.html
 CN-9643153B,departments,39,,2024,,https://www.xuhui.gov.cn/xwzx_zwxx/20240227/532752.html
+CN-E4FE2B5F,ct_scanners,5,台,2022,医院医学影像部公告，64排3台和超高端2台之和,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/hyxk/ylsb/content/post_802171.html
+CN-E4FE2B5F,mri_scanners,3,台,2022,医院医学影像部公告，1.5T一台、3T两台,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/hyxk/ylsb/content/post_802171.html
+CN-E4FE2B5F,gi_fluoroscopy_units,2,台,2022,医院医学影像部公告,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/hyxk/ylsb/content/post_802171.html
+CN-E4FE2B5F,mammography_units,1,台,2022,医院医学影像部公告，科室另一未注明年份的介绍列2台,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/hyxk/ylsb/content/post_802171.html
+CN-E4FE2B5F,dsa_units,2,台,2022,医院医学影像部公告，介入科,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/hyxk/ylsb/content/post_802171.html
+CN-E4FE2B5F,dr_units,8,台,,医院放射诊断科，移动DR另列,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/fszdk/
+CN-E4FE2B5F,mobile_dr_units,5,台,,医院放射诊断科,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/fszdk/
+CN-E4FE2B5F,mobile_c_arms,4,台,,医院放射诊断科，小C臂,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/fszdk/
+CN-E4FE2B5F,eos_scanners,1,台,,医院放射诊断科,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/fszdk/
+CN-E4FE2B5F,mammography_units,2,台,,医院放射诊断科，科室介绍未注明时间，与2022年的科室设备公告分列,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/yxyxb/fszdk/
+CN-E4FE2B5F,linear_accelerators,2,台,2023,医院放射治疗科，TOMO另列,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/zlyxzx/fszlzx/content/post_1088048.html
+CN-E4FE2B5F,tomotherapy_units,1,台,2023,医院放射治疗科,https://www.hku-szh.org/xgdxszyy/ylfw/zlzx/zlyxzx/fszlzx/content/post_1088048.html
+CN-CA11A1A9,departments,38,个,2025-02,雄安宣武医院一期，2月25日通报,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
 CY-C2C09B64,day_beds,36,张,,日间住院,https://www.shso.org.cy/en/hospital/geniko-nosokomeio-lefkosias/
 CY-C2C09B64,dialysis_beds,56,张,,血液透析病床,https://www.shso.org.cy/en/hospital/geniko-nosokomeio-lefkosias/
 CY-C2C09B64,operating_rooms,12,间,,医院设备介绍,https://www.shso.org.cy/en/hospital/geniko-nosokomeio-lefkosias/
 GE-AC81FC22,planned_beds,100,张,,,https://oremimarlik.com.tr/ref3.html
+GE-AC81FC22,operating_rooms,7,间,,第比利斯美国医院官网现状,https://ahtbilisi.com/en/about
+GE-AC81FC22,cath_labs,2,间,,第比利斯美国医院官网现状,https://ahtbilisi.com/en/about
+HK-7022C26A,reported_beds,300,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
+HK-7022C26A,medical_ward_beds,190,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
+HK-7022C26A,emergency_beds,45,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
+HK-7022C26A,surgical_beds,25,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
+HK-7022C26A,pediatric_beds,2,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
+HK-7022C26A,clinical_oncology_beds,35,张,2024-03-31,香港医院管理局统计年报表2，新界西联网天水围医院，分科床数包含于总数,https://www3.ha.org.hk/data/HAStatistics/DownloadReport/5#page=66
 IN-0F595BBB,outpatient_departments,10,,,,https://group.jsw.in/foundation/jsw-sanjeevani-multi-speciality-hospital
 IN-0F595BBB,maternity_beds,6,张,,妇幼病区,https://group.jsw.in/foundation/jsw-sanjeevani-multi-speciality-hospital
 IN-0F595BBB,annual_outpatient_capacity,100000,人次,,设计服务能力,https://group.jsw.in/foundation/jsw-sanjeevani-multi-speciality-hospital
+IN-CA125B46,operating_rooms,20,间,,共生国际大学医院官网概况，模块化手术间另列，二者不相加,https://symbiosisuniversityhospital.com/brandlist/
+IN-CA125B46,modular_operating_rooms,5,间,,共生国际大学医院官网概况，模块化手术间另列，二者不相加,https://symbiosisuniversityhospital.com/brandlist/
+IN-CA125B46,specialties,20,个,,共生国际大学医院官网概况，模块化手术间另列，二者不相加,https://symbiosisuniversityhospital.com/brandlist/
 IL-236EA4D1,operating_rooms,20,间,,,https://www.hadassah.org.il/en/about_the_building/
 IL-236EA4D1,icu_beds,50,张,,,https://www.hadassah.org.il/en/about_the_building/
+JP-08373ECC,ct_scanners,5,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,mri_scanners,4,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,angiography_units,5,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,linear_accelerators,2,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,spect_scanners,2,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,spect_ct_scanners,1,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,pet_ct_scanners,1,台,,院方概要，手术室以外设备，复合设备另列,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,hybrid_er_ivr_ct,1,台,,院方概要，手术室以外设备，复合设备另列，复合急诊室,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,hybrid_angiography_units,1,台,,院方概要，仅手术室配置,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,hybrid_ct_scanners,1,台,,院方概要，仅手术室配置,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,surgical_robots,1,台,,院方概要，仅手术室配置,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,operating_rooms,16,间,,院方概要，复合手术室包含在手术室总数中,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,hybrid_operating_rooms,2,间,,院方概要，复合手术室包含在手术室总数中,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,psychiatric_beds,16,张,,院方概要，主要用房及床位分类,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,ultrasound_rooms,13,间,,院方概要，主要用房及床位分类,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,endoscopy_rooms,7,间,,院方概要，主要用房及床位分类，含呼吸与消化透视,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,blood_purification_beds,13,张,,院方概要，主要用房及床位分类,https://hgmc.hyogo.jp/about/overview.html
+JP-08373ECC,outpatient_chemotherapy_beds,20,张,,院方概要，主要用房及床位分类,https://hgmc.hyogo.jp/about/overview.html
 JP-D259E389,ct_scanners,7,台,,含320排2台、双能2台,https://chuo.kcho.jp/department/radiology.html
 JP-D259E389,mri_scanners,5,台,,1.5T两台，3T三台,https://chuo.kcho.jp/department/radiology.html
+JP-D259E389,pet_ct_scanners,2,台,,神户市立医疗中心中央市民医院放射诊断科百年院庆介绍,https://chuo.kcho.jp/100thaniv/message.html
 JP-C73C9081,ct_scanners,6,台,,全院，64排MDCT,https://www.khp.kitasato-u.ac.jp/hoshasen/kensa/ct/index.html
 JP-C73C9081,mri_scanners,5,台,,全院，3T三台，1.5T两台,https://www.khp.kitasato-u.ac.jp/hoshasen/kensa/mri/index.html
+JP-C73C9081,icu_beds,18,张,,厚生劳动省医疗信息网，北里大学医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,stroke_unit_beds,6,张,,厚生劳动省医疗信息网，北里大学医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,neonatal_icu_beds,23,张,,厚生劳动省医疗信息网，北里大学医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,mficu_beds,9,张,,厚生劳动省医疗信息网，北里大学医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,fixed_cv_fluoroscopy_units,6,台,,厚生劳动省医疗信息网，北里大学医院全院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,registered_whole_body_ct,9,台,,厚生劳动省医疗信息网，北里大学医院全院申报设备，全身CT登记总量，与院方64排MDCT数口径不同，不相加,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,pet_ct_scanners,1,台,,厚生劳动省医疗信息网，北里大学医院全院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-C73C9081,spect_ct_scanners,2,台,,厚生劳动省医疗信息网，北里大学医院全院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=1410724400&kikanKbn=1&prefCd=14
+JP-36A5F5BE,ct_scanners,5,台,,厚生劳动省医疗信息网，土浦协同医院申报设备，全身CT,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,pet_ct_scanners,1,台,,厚生劳动省医疗信息网，土浦协同医院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,spect_ct_scanners,1,台,,厚生劳动省医疗信息网，土浦协同医院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,fixed_cv_fluoroscopy_units,7,台,,厚生劳动省医疗信息网，土浦协同医院申报设备,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,icu_beds,20,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,ccu_beds,8,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,stroke_unit_beds,9,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,pediatric_icu_beds,10,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,neonatal_icu_beds,12,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
+JP-36A5F5BE,mficu_beds,6,张,,厚生劳动省医疗信息网，土浦协同医院分科监护床位,https://www.iryou.teikyouseido.mhlw.go.jp/znk-web/juminkanja/S2430/initialize?kikanCd=108590269&kikanKbn=1&prefCd=08
 JO-A2E378C9,operating_rooms,10,间,,,https://www.abdalihospital.com/about-us
 JO-A2E378C9,cath_labs,3,,,,https://www.abdalihospital.com/about-us
 JO-A2E378C9,parking_spaces,720,个,,,https://www.abdalihospital.com/about-us
+JO-A2E378C9,icu_beds,20,张,,阿卜达利医院官网设施概况，ICU与CCU各按院方报告数列出,https://www.abdalihospital.com/index.php/about-us
+JO-A2E378C9,ccu_beds,14,张,,阿卜达利医院官网设施概况，ICU与CCU各按院方报告数列出,https://www.abdalihospital.com/index.php/about-us
+JO-A2E378C9,outpatient_clinics,100,个,,阿卜达利医院官网设施概况，ICU与CCU各按院方报告数列出，超过此数,https://www.abdalihospital.com/index.php/about-us
 KZ-2BD5F349,equipment_list,CT、MRI、X线与超声设备,,,,https://medico-intech.kz/en/cases/staczionarno-lechebnyj-korpus-na-200-koek-bolnicza-mcz-udp-rk-g-astana/
 KZ-2BD5F349,planned_beds,200,张,2022,院方公告新诊疗单元,https://bmcudp.kz/en/about/news/9801
+KZ-2BD5F349,reported_beds,213,张,2022,医院2025年十周年回顾，2022年新院楼开放规模，院方此前规划200床,https://bmcudp.kz/ru/about/news/13487
+KZ-2BD5F349,pet_ct_scanners,1,台,2022,院方期刊记载新核医学楼2022年投入运行时配置，不含原有核医学设施，GE Discovery MI 4R,https://bmcudp.kz/upload/docs/VESTNIK%20%D0%A1%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202024.pdf#page=43
+KZ-2BD5F349,spect_ct_scanners,1,台,2022,院方期刊记载新核医学楼2022年投入运行时配置，不含原有核医学设施，GE Discovery 670 DR,https://bmcudp.kz/upload/docs/VESTNIK%20%D0%A1%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8C%202024.pdf#page=43
 KW-EDC04590,operating_rooms,36,间,2018,,https://www.kuna.net.kw/en/News?newsId=2761724
 KW-EDC04590,icu_beds,54,张,,仅创伤中心,https://www.gckuwait.com/portfolio_page/sheikh-jaber-al-ahmad-al-jaber-al-sabah-hospital/
 KW-EDC04590,step_down_beds,50,张,,仅创伤中心,https://www.gckuwait.com/portfolio_page/sheikh-jaber-al-ahmad-al-jaber-al-sabah-hospital/
@@ -117,6 +223,8 @@ KG-317C03CD,operating_rooms,2,间,,,https://www.akchabar.kg/en/news/rossijsko-ki
 LA-EE02D373,campus_beds,600,张,,全项目规划,https://zhongshan.mofcom.gov.cn/article/activities/201711/20171102671156.shtml
 LB-2FFA02A2,maternity_beds,80,张,2023,母婴及儿童床位合计,https://www.unicef.org/lebanon/press-releases/restoring-hope-ministry-public-health-partnership-unicef-and-french-development
 MO-BE4A3674,specialties,24,,2024-08,正式运营前已提供服务,https://www.gcs.gov.mo/news/detail/zh-hant/N24HIk0aMN
+MO-BE4A3674,operating_rooms,26,间,2024,澳门特区政府卫生概况，澳门协和医院,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
+MO-BE4A3674,linear_accelerators,2,台,2024,澳门特区政府卫生概况，澳门协和医院,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
 MN-EBDC2AD0,annual_outpatient_capacity,100000,人次,,,https://www.intermed.mn/about-us/?lang=en
 MN-EBDC2AD0,annual_inpatient_capacity,5000,人次,,,https://www.intermed.mn/about-us/?lang=en
 NP-F48FE157,pv_capacity_kw,100,kW,,,https://transsolar.com/projects/bayalpata-hospital
@@ -134,10 +242,15 @@ SG-C29AABFD,community_beds,400,张,,,https://www.nuhs.edu.sg/patient-care
 SG-C29AABFD,reported_beds,286,张,,CPG记载的社区医院床数，与NUHS的400床口径不同,https://cpgcorp.com.sg/project/ng-teng-fong-general-hospital-jurong-community-hospital/
 SG-9BABDE27,acute_beds,1000,张,,,https://www.skh.com.sg/news/announcements/sengkang-general-and-community-hospitals-open-their-doors-to-serve-the-north-east-community
 SG-9BABDE27,community_beds,400,张,,,https://www.skh.com.sg/news/announcements/sengkang-general-and-community-hospitals-open-their-doors-to-serve-the-north-east-community
+SG-9BABDE27,new_photon_counting_ct,1,台,2025-04-23,盛港综合医院新正式启用一台光子计数CT，非全院CT存量,https://www.skh.com.sg/news/announcements/skh-introduces-photon-counting-ct-scanner
+KR-072489FB,surgical_robots,7,台,2023-02-01,首尔峨山医院全院，含达芬奇Xi五台、X一台和SP,https://news.amc.seoul.kr/news/con/detail.do?cntId=6103
+LK-9120780B,planned_beds,850,张,2016-09,斯里兰卡卫生部2015–2016年项目进展报告，施工进度95%，新院设计值,https://www.health.gov.lk/wp-content/uploads/2022/09/PPR_english2015-2016_compressed.pdf#page=126
+LK-9120780B,operating_rooms,7,间,2019-07-01,斯里兰卡卫生部2019年报，汉班托塔新院正式启用,https://www.health.gov.lk/wp-content/uploads/2022/09/English-Annual-Report-2019.pdf#page=23
 SY-CB6E049E,equipment_list,胸腔镜、泌尿外科激光及神经传导检测设备,,2026,,https://sana.sy/en/health/2370940/
 TJ-A02DE954,outpatient_capacity_per_shift,800,人次,,,https://asiaplus.news/en/2016/03/11/new-medical-center-in-dushanbe-renamed-istiqlol/
 TH-A6AE30DA,icu_beds,130,张,,满负荷时上限,https://www.medparkhospital.com/en-US/news/medpark
 TH-A6AE30DA,exam_rooms,300,间,,满负荷,https://www.medparkhospital.com/en-US/news/medpark
+TH-A6AE30DA,inpatient_capacity_beds,550,张,,曼谷MedPark医院满负荷服务能力，重症床位包括在内,https://www.medparkhospital.com/en-US/about-us?section=2
 TR-A7105482,seismic_isolators,2068,,,主院隔震支座,https://ronesans.com/en/projects/infrastructure-group/basaksehir-cam-sakura-city-hospital
 TR-A7105482,main_hospital_beds,2354,张,,不含康复医院及精神病院,https://ronesans.com/en/projects/infrastructure-group/basaksehir-cam-sakura-city-hospital
 TR-A7105482,icu_beds,429,张,,卫生部资料所列全园区,https://khgm.saglik.gov.tr/TR-92809/tc-saglik-bakanligi-basaksehir-cam-ve-sakura-sehir-hastanesi.html
@@ -146,6 +259,14 @@ TR-A7105482,helipads,3,,,全园区,https://khgm.saglik.gov.tr/TR-92809/tc-saglik
 TR-A7105482,operating_rooms,90,间,,全园区，含22间日间手术室、1间急诊手术室,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
 TR-A7105482,hybrid_operating_rooms,3,间,,包含于90间手术室,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
 TR-A7105482,parking_spaces,8134,个,,医院院史列室外1713位及室内6421位,https://camsakurasehir.saglik.gov.tr/TR-449990/tarihcemiz.html
+TR-A7105482,ct_scanners,2,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,mri_scanners,2,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,ultrasound_units,5,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区，另列乳腺超声,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,breast_ultrasound_units,3,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,xray_units,3,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区，普通摄影,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,bone_densitometers,1,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,mammography_units,1,台,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
+TR-A7105482,breast_biopsy_rooms,1,间,2026-12-10,仅 B 栋综合医院影像科，非整个城市医院园区,https://camsakurasehir.saglik.gov.tr/TR-1646062/rontgen-direkt-grafi.html
 AE-5AEAFC6C,licensed_beds,406,张,,院方概况，床位分项不作加总,https://www.clevelandclinicabudhabi.ae/en/about-us/facts-and-figures
 AE-5AEAFC6C,operating_rooms,26,间,,,https://www.clevelandclinicabudhabi.ae/en/about-us/facts-and-figures
 AE-5AEAFC6C,critical_care_beds,90,张,,,https://www.clevelandclinicabudhabi.ae/en/about-us/facts-and-figures
@@ -183,25 +304,50 @@ HU-C022162E,operating_rooms,8,间,,新楼手术部,https://hungaroproject.hu/hu/
 HU-C022162E,medical_equipment,高频手术切割设备17台、模块化手术室系统14套,,2015,覆盖整个院区升级项目，含旧楼,https://u-szeged.hu/sztehirek/2015-december/letrejott-integralt
 IE-F5541616,operating_rooms,12,间,,包括1间复合手术室,https://www.stwarchitects.com/projects/healthcare/mater-misericordiae-university-hospital/
 IE-F5541616,single_rooms,134,间,,新建带卫浴病房,https://www.stwarchitects.com/projects/healthcare/mater-misericordiae-university-hospital/
+IE-F5541616,mri_scanners,2,台,2018,都柏林Mater医院2018年报第62页，全院放射科,https://www.mater.ie/docs/about/annual-reports/MMUH-Annual-Report-2018.pdf#page=62
+IE-F5541616,ct_scanners,3,台,2018,都柏林Mater医院2018年报第62页，全院放射科，科内2台、急诊1台,https://www.mater.ie/docs/about/annual-reports/MMUH-Annual-Report-2018.pdf#page=62
+IE-F5541616,ultrasound_units,4,台,2018,都柏林Mater医院2018年报第62页，全院放射科,https://www.mater.ie/docs/about/annual-reports/MMUH-Annual-Report-2018.pdf#page=62
+IE-F5541616,interventional_radiology_rooms,2,间,2018,都柏林Mater医院2018年报第62页，全院放射科,https://www.mater.ie/docs/about/annual-reports/MMUH-Annual-Report-2018.pdf#page=62
 IT-3BDB7D83,operating_rooms,20,间,,含两间神经外科手术室,https://www.archdaily.com/981657/san-raffaele-hospital-mario-cucinella-architects
 IT-4225BEDA,planned_beds,597,张,2019,威尼托地区卫生规划DGR 614/2019，区别于建筑设计口径,https://storagehub.homnya.net/cmsimage/allegati/allegato1757432190.pdf#page=60
 IT-4225BEDA,reported_beds,556,张,,资料列出的建筑条件下可投入运行床位上限,https://storagehub.homnya.net/cmsimage/allegati/allegato1757432190.pdf#page=60
+IT-4225BEDA,ct_scanners,1,台,,仅天使医院神经放射科在用设备，西门子256层，2017年安装,https://www.aulss3.veneto.it/myportal/AU12VE_TMP/api/content/download?id=69fafdc9860b3e008be4c36f#page=2
+IT-4225BEDA,mri_scanners,1,台,,仅天使医院神经放射科在用设备，飞利浦3T，2017年安装,https://www.aulss3.veneto.it/myportal/AU12VE_TMP/api/content/download?id=69fafdc9860b3e008be4c36f#page=2
+IT-4225BEDA,angiography_systems,1,台,,仅天使医院神经放射科在用设备，飞利浦双平面血管造影，2008年安装,https://www.aulss3.veneto.it/myportal/AU12VE_TMP/api/content/download?id=69fafdc9860b3e008be4c36f#page=2
 LV-D65F5608,design_beds,200,张,,仅A楼一期,https://www.stradini.lv/lv/content/korpusa-1-karta
 LI-250E3135,single_rooms,10,间,2004,扩充病房翼,https://landesspital.li/ueber-uns/portrait/
 LI-250E3135,campus_beds,35,张,,,https://landesspital.li/ueber-uns/
 LI-250E3135,specialties,25,,,,https://landesspital.li/ueber-uns/
+LT-0A68DBAE,ultrasound_units,10,台,,Kaunas Clinics放射科设备，院区科室口径,https://kaunoklinikos.lt/contacts/clinical-departments-/radiology/
+LT-0A68DBAE,ct_scanners,4,台,,Kaunas Clinics放射科设备，院区科室口径,https://kaunoklinikos.lt/contacts/clinical-departments-/radiology/
+LT-0A68DBAE,mri_scanners,3,台,,Kaunas Clinics放射科设备，院区科室口径,https://kaunoklinikos.lt/contacts/clinical-departments-/radiology/
+LT-0A68DBAE,gamma_cameras,3,台,,Kaunas Clinics放射科设备，院区科室口径,https://kaunoklinikos.lt/contacts/clinical-departments-/radiology/
 LU-9E8EA7D3,icu_beds,22,张,2024,Kirchberg院区重症监护部,https://www.hopitauxschuman.lu/wp-content/uploads/2025/07/HRS_02855_25-Rapport-annuel-2024_WEB_r14.pdf#page=45
 MT-ADC19CB3,mri_scanners,3,台,,新闻报道时点，院内全天候运转,https://timesofmalta.com/article/mri-ct-scan-waiting-times-exceed-patients-charter-limits.1099148
 MC-CB3274AA,beds_and_places,841,,,床位与服务席位合计,https://www.chpg.mc/centre-hospitalier-bis/
+MC-CB3274AA,linear_accelerators,2,台,,CHPG院方设备介绍，Novalis/TrueBeam放疗设备,https://www.chpg.mc/le-centre-hospitalier/
+MC-CB3274AA,gamma_cameras,2,台,,CHPG院方设备介绍，核医学科,https://www.chpg.mc/le-centre-hospitalier/
+MC-CB3274AA,ct_scanners,1,台,,CHPG院方设备介绍，仅介入放射使用,https://www.chpg.mc/le-centre-hospitalier/
 ME-CD896C30,mri_scanners,1,台,2025,首次配置,https://www.gov.me/clanak/opsta-bolnica-bar-dobila-prvi-aparat-za-magnetnu-rezonancu-na-jugu-crne-gore
+NL-4D85EE3B,linear_accelerators,10,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计，Elekta品牌，6台Versa、4台Agility,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
+NL-4D85EE3B,surface_guidance_devices,6,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计，体表引导放疗,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
+NL-4D85EE3B,cyberknives,2,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计，其中一台配轨道CT,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
+NL-4D85EE3B,brachy_afterloaders,2,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
+NL-4D85EE3B,planning_ct_scanners,3,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计，放疗定位,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
+NL-4D85EE3B,hyperthermia_devices,2,台,,鹿特丹Erasmus癌症中心放疗科及多德雷赫特卫星中心合计，深部及头颈部治疗各一台,https://www.erasmusmc.nl/en/cancer-institute/research/departments/radiotherapy
 MK-6B08AAB7,design_beds,230,张,2015,改造方案口径,https://apy.com.tr/en/acibadem-sistina-hastanesi
 MK-6B08AAB7,medical_equipment,Revolution Apex 512层CT、3T磁共振,,,放射科设备规格，未列台数,https://acibademsistina.mk/en/home/oddel/Radiology
+NO-A42CF687,mri_scanners,4,台,2020-04,Ahus董事会提案第4页，Nordbyhagen院区涉及软件升级的现有设备,https://www.ahus.no/49788f/contentassets/f6641bb21ece42dc96106b7a75443cb2/2020/2020-04-22/sak-20-20-disponering-av-overskudd-ut-over-145-mill-kr-i-2019.pdf#page=4
+NO-A42CF687,surgical_robots,1,台,2018,Ahus购入首台Xi手术机器人，未计之后拟增购设备,https://www.ahus.no/49788f/contentassets/f6641bb21ece42dc96106b7a75443cb2/2020/2020-04-22/sak-20-20-disponering-av-overskudd-ut-over-145-mill-kr-i-2019.pdf#page=4
 NO-0A6245D3,catchment_population,300000,人,,地区服务人口,https://www.arkitema.com/en/project/%C3%B8stfold-sygehus
 NO-0A6245D3,delivery_rooms,9,间,2026,卡尔内斯院区，年份为公布年份,https://www.sykehuset-ostfold.no/nyheter/fodselsrekord/
 NO-0A6245D3,patient_rooms,29,间,2026,仅产后病区，年份为公布年份,https://www.sykehuset-ostfold.no/nyheter/fodselsrekord/
+NO-0A6245D3,mri_scanners,2,台,2021-02,董事会扩容提案第2页，Kalnes院区现有数量，不含Moss院区与拟增购机,https://www.sykehuset-ostfold.no/491dbe/siteassets/seksjon/styremoter/documents/2021/2021-02-23/sak-07-21-etablering-av-mr4-kalnes.pdf#page=2
 PL-070D498B,operating_rooms,20,间,,设计方统计的整合手术部,https://ibg.gda.pl/szpital-uniwersytecki-w-krakowie/
 PL-070D498B,medical_equipment,PET-CT、PET-MRI、SPECT-CT、血管造影及高压氧舱,,,设计配置,https://ibg.gda.pl/szpital-uniwersytecki-w-krakowie/
 PL-070D498B,auditorium_seats,250,,,,https://ibg.gda.pl/szpital-uniwersytecki-w-krakowie/
+PL-070D498B,surgical_robots,1,台,2024-06,克拉科夫大学医院新院中央手术部，院方报道本次安装的Da-Vinci-X系统,https://www.su.krakow.pl/nasz-szpital/aktualnosci/3827-robot-davinci-juz-w-szpitalu-uniwersyteckim
+PL-070D498B,robotic_operating_rooms,2,间,,新院中央手术部第19和20号手术室，专用房间数，非机器人数量,https://www.su.krakow.pl/jednostki/oddzialy-kliniczne/blok-operacyjny
 RO-9C86B705,operating_rooms,7,间,2023,,https://www.medicover.ro/despre-noi/medicover-inaugureaza-un-spital-multi-disciplinar-in-bucuresti-cel-mai-modern-din-retea%2C1131%2Cn%2C453
 RO-9C86B705,medical_equipment,达芬奇手术机器人、影像中心与导管实验室,,2023,,https://www.medicover.ro/despre-noi/medicover-inaugureaza-un-spital-multi-disciplinar-in-bucuresti-cel-mai-modern-din-retea%2C1131%2Cn%2C453
 RO-9C86B705,icu_beds,16,张,,现有院区重症床位，机构网页未标年份,https://www.medicover.ro/spital-bucuresti/prezentarea-spitalului/
@@ -247,6 +393,7 @@ ES-8CC2B6C9,operating_rooms,36,间,2015,另设3间小手术室,https://amtega.xu
 SE-58C83F22,ward_rooms,28,间,,每个护理单元,https://whitearkitekter.com/project/new-karolinska-solna/
 SE-58C83F22,medical_equipment,气动物流传输、机器人运送车及专用升降机,,,,https://whitearkitekter.com/project/new-karolinska-solna/
 SE-58C83F22,medical_equipment,心脏专用1.5T磁共振设备,,2022,更新替代原3T设备,https://www.karolinska.se/om-oss/centrala-nyheter/20222/04/ny-mr-kamera-pa-plats-i-solna/
+SE-58C83F22,radiotherapy_accelerators,12,台,,索尔纳院区放射治疗科，X射线放射治疗用加速器,https://integration.karolinska.se/vard/funktion/funktion-medicinsk-diagnostik-karolinska/medicinsk-stralningsfysik-och-nuklearmedicin/karriarsidor-nuklearmedicin/stralbehandlingsfysik/
 CH-A4EDFD52,acute_beds,270,张,2023,Rennaz院区急性医疗床位,https://www.hopitalotheque.ch/faq
 CH-A4EDFD52,day_beds,26,张,2023,Rennaz院区日间床位,https://www.hopitalotheque.ch/faq
 UA-46B331D5,consultation_rooms,38,间,,成人27间、儿童11间合计,https://dobrobut.com/ua/clinics/c-bahatoprofilna-likarnia-dobrobut-na-bazhana
@@ -254,14 +401,27 @@ GB-B7841499,planned_beds,1353,张,,投资方合同项目口径，另含精神科
 GB-6FED1067,operating_rooms,24,间,,,https://www.bdp.com/ca/projects/brunelbuilding
 GB-6FED1067,critical_care_rooms,48,间,,,https://www.bdp.com/ca/projects/brunelbuilding
 GB-6FED1067,equipment_list,术中磁共振扫描系统,,,,https://www.bdp.com/ca/projects/brunelbuilding
+GB-6FED1067,mri_scanners,4,台,2025-06,北布里斯托尔NHS招聘公告，Southmead主院区，社区院点另计,https://apps.trac.jobs/job-advert/7215276?ShowJobAdvert=&feedid=9002&set-locale=cy-gb
 GB-CC1CCA94,acute_beds,1109,张,,,https://www.arch2o.com/queen-elizabeth-university-royal-hospital-for-children-ibi-group/
 GB-CC1CCA94,pediatric_beds,259,张,,,https://www.arch2o.com/queen-elizabeth-university-royal-hospital-for-children-ibi-group/
+GB-CC1CCA94,ct_scanners,4,台,,格拉斯哥QEUH成人放射科，儿童医院和神经科学研究所另计,https://apply.jobs.scot.nhs.uk/Job/GetJobAdvertDocument?Id=839525&JobId=185422#page=6
+GB-CC1CCA94,mri_scanners,2,台,,格拉斯哥QEUH成人放射科，儿童医院和神经科学研究所另计,https://apply.jobs.scot.nhs.uk/Job/GetJobAdvertDocument?Id=839525&JobId=185422#page=6
+GB-CC1CCA94,hybrid_operating_rooms,2,间,,格拉斯哥QEUH与儿童医院所在院区，NHS科室说明第6页,https://apply.jobs.scot.nhs.uk/Job/GetJobAdvertDocument?Id=839525&JobId=185422#page=6
+GB-CC1CCA94,interventional_labs,2,间,,格拉斯哥QEUH与儿童医院所在院区，NHS科室说明第6页，背靠背布局，儿童介入室另计,https://apply.jobs.scot.nhs.uk/Job/GetJobAdvertDocument?Id=839525&JobId=185422#page=6
+GB-CC1CCA94,pediatric_interventional_suites,1,间,,格拉斯哥QEUH与儿童医院所在院区，NHS科室说明第6页,https://apply.jobs.scot.nhs.uk/Job/GetJobAdvertDocument?Id=839525&JobId=185422#page=6
 GB-02EAFE46,helipads,1,,,,https://www.hok.com/projects/view/royal-london-hospital/
 GB-02EAFE46,private_bed_pct,40,%,,独立病房所占床位比例,https://www.hok.com/projects/view/royal-london-hospital/
+AG-FF18B447,dialysis_machines,17,台,,透析室，卫生部公告分项，不重复相加，已安装固定机,https://health.gov.ag/elementor-9618/
+AG-FF18B447,mobile_dialysis_machines,3,台,,透析室，卫生部公告分项，不重复相加，便携机,https://health.gov.ag/elementor-9618/
+AG-FF18B447,spare_dialysis_machines,1,台,,透析室，卫生部公告分项，不重复相加，备用机,https://health.gov.ag/elementor-9618/
+AG-FF18B447,dialysis_stations,18,个,,医院透析中心主页，专用治疗工位，与机器数口径不同,https://ww.slbmc.org/dialysis
 BS-DD80986C,operating_rooms,6,间,,,https://www.beckgroup.com/projects/princess-margaret-hospital/
 BS-DD80986C,icu_units,21,,,指重症监护房间数,https://www.beckgroup.com/projects/princess-margaret-hospital/
 BS-DD80986C,neonatal_icu_beds,50,张,,,https://www.beckgroup.com/projects/princess-margaret-hospital/
 BB-EF6A36BA,expanded_beds,519,张,,院方介绍页未注明统计年度,https://www.qehconnect.com/about-the-hospital/
+BB-EF6A36BA,dialysis_machines,24,台,2023-06-27,巴巴多斯伊丽莎白女王医院人工肾单元，当时正常运转总量及子项,https://gisbarbados.gov.bb/blog/qehs-artificial-kidney-unit-refutes-social-media-claim/
+BB-EF6A36BA,active_dialysis_machines,22,台,2023-06-27,巴巴多斯伊丽莎白女王医院人工肾单元，当时正常运转总量及子项，每日使用,https://gisbarbados.gov.bb/blog/qehs-artificial-kidney-unit-refutes-social-media-claim/
+BB-EF6A36BA,spare_dialysis_machines,2,台,2023-06-27,巴巴多斯伊丽莎白女王医院人工肾单元，当时正常运转总量及子项，备用,https://gisbarbados.gov.bb/blog/qehs-artificial-kidney-unit-refutes-social-media-claim/
 BZ-5564E20B,expanded_beds,189,张,2018,149张住院床位及40张短时使用床位,https://archive.channel5belize.com/archives/172001
 CA-944ACD1B,single_rooms,770,间,2017,按院方工程网页，设计方列772间，未转换为床位数,https://www.chumontreal.qc.ca/propos-chum/construction
 CA-944ACD1B,operating_rooms,39,间,2017,,https://www.chumontreal.qc.ca/propos-chum/construction
@@ -272,7 +432,11 @@ CA-944ACD1B,parking_spaces,502,个,2017,地下车位,https://www.chumontreal.qc.
 CA-944ACD1B,ct_scanners,6,台,2017,,https://www.chumontreal.qc.ca/propos-chum/construction
 CA-944ACD1B,mri_scanners,6,台,2017,,https://www.chumontreal.qc.ca/propos-chum/construction
 CA-944ACD1B,bed_mix,5个外科住院单元，每单元36床,,,,https://www.chumontreal.qc.ca/le-chum-votre-hopital/carrieres-stages/secteurs-demploi/specialite-soins-infirmiers/services-chirurgicaux
+CA-944ACD1B,linear_accelerators,10,台,,CHUM建设介绍，已列综合设备清单的独立指标，放射肿瘤科,https://www.chumontreal.qc.ca/propos-chum/construction
+CA-944ACD1B,nuclear_medicine_devices,9,台,,CHUM建设介绍，已列综合设备清单的独立指标，核医学科,https://www.chumontreal.qc.ca/propos-chum/construction
+CA-944ACD1B,automated_guided_vehicles,70,辆,,CHUM建设介绍，院内物料运输系统,https://www.chumontreal.qc.ca/propos-chum/construction
 CA-5539DEAF,medical_equipment,智能床、手术机器人、自动化实验室、医用物资自动导引车,,,,https://www.hdrinc.com/ca/portfolio/humber-river-hospital
+CA-5539DEAF,surgical_robots,2,台,2023-04-20,Humber院方公布已购入第二台ROSA，限该型号，ROSA骨科手术机器人,https://www.hrh.ca/2023/04/20/1000-surgeries-later-the-patient-pov/
 CA-08E20696,medical_equipment,药房机器人、悬挂式监护设备,,,,https://www.mackenziehealth.ca/about-us/cortellucci-vaughan-hospital
 CR-F675A8A5,operating_rooms,5,间,2023,,https://aissfa.ccss.sa.cr/arc/cultura-organizacional/2023.pdf#page=171
 CR-F675A8A5,equipment_types,302,,2023,设备种类数,https://aissfa.ccss.sa.cr/arc/cultura-organizacional/2023.pdf#page=171
@@ -283,6 +447,8 @@ DM-173198F2,medical_equipment,手术部远程医疗系统,,2021,,https://news.go
 DO-173AC24B,operating_rooms,14,间,2025,,https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
 DO-173AC24B,dialysis_chairs,28,,2025,其中4个隔离位,https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
 DO-173AC24B,icu_units,40,,2025,按官方重症监护单元数,https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
+DO-173AC24B,general_dialysis_stations,24,个,2025-09,多米尼加国家卫生局当月活动报告第19页，28个透析位的分项，普通,https://sns.gob.do/descargas/3135/septiembre/52354/reporte-de-actividades-de-la-direccion-ejecutiva-septiembre-2025.pdf#page=19
+DO-173AC24B,isolated_dialysis_stations,4,个,2025-09,多米尼加国家卫生局当月活动报告第19页，28个透析位的分项，隔离,https://sns.gob.do/descargas/3135/septiembre/52354/reporte-de-actividades-de-la-direccion-ejecutiva-septiembre-2025.pdf#page=19
 SV-33ACF84A,operating_rooms,8,间,2020,5间择期与3间急诊,https://elsalvador.un.org/es/41044-unops-hizo-entrega-del-hospital-regional-de-san-miguel-del-isss
 SV-33ACF84A,dialysis_chairs,42,,2020,,https://elsalvador.un.org/es/41044-unops-hizo-entrega-del-hospital-regional-de-san-miguel-del-isss
 SV-33ACF84A,consultation_rooms,64,间,2020,,https://elsalvador.un.org/es/41044-unops-hizo-entrega-del-hospital-regional-de-san-miguel-del-isss
@@ -291,6 +457,7 @@ GD-42376FB2,operating_rooms,5,间,2003,,https://www.grenadianconnection.com/Gren
 GD-42376FB2,campus_beds,198,张,,全院介绍页所列，未注明统计年份,https://generalhospitalgrenadad.synthasite.com/
 GT-616F4D82,operating_rooms,13,间,2017,启用报道指高复杂度手术室,https://www.igssgt.org/noticias/2017/12/01/prensa-libre-inauguran-hospital-general-del-igss-en-quetzaltenango/
 GT-616F4D82,specialty_clinics,33,,2017,,https://www.igssgt.org/noticias/2017/12/01/prensa-libre-inauguran-hospital-general-del-igss-en-quetzaltenango/
+HT-BC0E1A58,operating_rooms,6,间,2023,PIH年报，米尔巴莱大学医院全院手术单元,https://www.pih.org/sites/default/files/2023-12/AnnualReport2023.pdf#page=14
 MX-57EF1C54,operating_rooms,6,间,,扩建前基数,https://newsroom.itesm.mx/Grficos/Presentaci%C3%B3n%20Campus%20Ciencias%20de%20la%20Salud%20TecSalud/Booklet_Avanzando%20hacia%20la%20salud%20con%20ciencia%20y%20educacion%2C%20Campus%20Ciencias%20de%20la%20Salud%2C%20un%20proyecto%20de%20TecSalud.pdf#page=9
 MX-57EF1C54,consultation_rooms,203,间,,扩建前基数,https://newsroom.itesm.mx/Grficos/Presentaci%C3%B3n%20Campus%20Ciencias%20de%20la%20Salud%20TecSalud/Booklet_Avanzando%20hacia%20la%20salud%20con%20ciencia%20y%20educacion%2C%20Campus%20Ciencias%20de%20la%20Salud%2C%20un%20proyecto%20de%20TecSalud.pdf#page=9
 MX-57EF1C54,beds_baseline,110,,,扩建前基数,https://newsroom.itesm.mx/Grficos/Presentaci%C3%B3n%20Campus%20Ciencias%20de%20la%20Salud%20TecSalud/Booklet_Avanzando%20hacia%20la%20salud%20con%20ciencia%20y%20educacion%2C%20Campus%20Ciencias%20de%20la%20Salud%2C%20un%20proyecto%20de%20TecSalud.pdf#page=9
@@ -300,15 +467,30 @@ NI-3FBC1BBB,medical_equipment,X射线、超声、CT、乳腺摄影,,2024,按影�
 PA-7713CDC4,parking_spaces,200,个,,承包方项目资料,https://manhattanconstructiongroup.com/manhattan-international/Projects/hospital-punta-pacifica-costa-del-este/
 PA-7713CDC4,medical_equipment,磁共振、超声及透视设备,,,,https://www.pacificasalud.com/pacifica-salud-inaugura-su-nuevo-hospital-en-costa-del-este/
 KN-A9EED779,delivery_rooms,2,间,1968,,https://www.sknis.gov.kn/2017/12/15/official-ministerial-address-on-the-occasion-of-the-50th-anniversary-of-the-joseph-nathaniel-france-general-hospital/
+KN-A9EED779,dialysis_machines,15,台,2023-05,政府为医院取得的设备，公告月份，非全院累计保有量,https://www.skncgtoronto.gov.kn/2023/05/12/fifteen-new-dialysis-machines-at-jnf-general-hospital-will-improve-the-treatment-of-kidney-patients-in-st-kitts-and-nevis/
+KN-A9EED779,mri_scanners,1,台,2023-05,政府为医院取得的设备，公告月份，非全院累计保有量,https://www.skncgtoronto.gov.kn/2023/05/12/fifteen-new-dialysis-machines-at-jnf-general-hospital-will-improve-the-treatment-of-kidney-patients-in-st-kitts-and-nevis/
+KN-A9EED779,eeg_machines,1,台,2023-05,政府为医院取得的设备，公告月份，非全院累计保有量,https://www.skncgtoronto.gov.kn/2023/05/12/fifteen-new-dialysis-machines-at-jnf-general-hospital-will-improve-the-treatment-of-kidney-patients-in-st-kitts-and-nevis/
+KN-A9EED779,surgical_microscopes,1,台,2023-05,政府为医院取得的设备，公告月份，非全院累计保有量，Leica-M690,https://www.skncgtoronto.gov.kn/2023/05/12/fifteen-new-dialysis-machines-at-jnf-general-hospital-will-improve-the-treatment-of-kidney-patients-in-st-kitts-and-nevis/
+KN-A9EED779,urinalysis_machines,1,台,2023-05,政府为医院取得的设备，公告月份，非全院累计保有量，自动尿液分析,https://www.skncgtoronto.gov.kn/2023/05/12/fifteen-new-dialysis-machines-at-jnf-general-hospital-will-improve-the-treatment-of-kidney-patients-in-st-kitts-and-nevis/
+LC-7DB49253,dialysis_machines,12,台,2018-01,新透析中心安装并测试,https://www.govt.lc/news/eu-hospital-dialysis-unit-installed
 VC-EFBAD612,catchment_population,110000,人,2018,院方访谈所指服务人口,https://businessviewcaribbean.com/milton-cato-memorial-hospital-saint-vincent/
 TT-FC4D31F5,operating_rooms,6,间,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
 TT-FC4D31F5,parking_spaces,227,个,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
 TT-FC4D31F5,equipment_list,MRI、CT、移动式和固定式X射线机,,,,https://alturacaribbean.com/portfolio/arima-general-hospital/
 TT-8AA0F882,bed_mix,内科26，普外科24，妇科10，产科15，精神科6，儿科及青少年10，烧伤5，高依赖护理4,,,,https://udecott.com/projects/the-point-fortin-hospital/
+US-AA8435B0,licensed_beds,1146,张,2022-12,院方概况，约翰斯霍普金斯医院全院，急性医疗许可床位,https://www.hopkinsmedicine.org/-/media/jhm/documents/entity-fact-sheets/jhh-fast-facts#page=1
+US-AA8435B0,mri_scanners,22,台,,放射科肌骨影像培训项目所覆盖的院本部及多个外部影像点合计，非单体，磁体总数，含科研和临床用途,https://www.hopkinsmedicine.org/radiology/education/fellowships/musculoskeletal-imaging/clinical
+US-AA8435B0,ultrasound_rooms,13,间,,放射科肌骨影像培训项目所覆盖的院本部及多个外部影像点合计，非单体,https://www.hopkinsmedicine.org/radiology/education/fellowships/musculoskeletal-imaging/clinical
 US-ED6528A6,single_rooms,820,间,2026,,https://wexnermedical.osu.edu/mediaroom/pressreleaselisting/nations-newest-high-tech-hospital-completes-historic-patient-move
 US-ED6528A6,icu_beds,234,张,2026,,https://wexnermedical.osu.edu/mediaroom/pressreleaselisting/nations-newest-high-tech-hospital-completes-historic-patient-move
 US-ED6528A6,operating_rooms,24,间,2026,,https://wexnermedical.osu.edu/mediaroom/pressreleaselisting/nations-newest-high-tech-hospital-completes-historic-patient-move
 US-E0C4845E,licensed_beds,983,张,,院方历史页公布数，非初始设计床数,https://www.parklandhealth.org/parklands-history?taxonomy=Patients-Visitors
+US-E0C4845E,mri_3t_scanners,4,台,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，Siemens-Skyra新机，3T子集,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
+US-E0C4845E,pet_ct_scanners,1,台,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，首次配置,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
+US-E0C4845E,ct_scanners,1,台,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，仅16层神经重症监护区,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
+US-E0C4845E,stress_echo_suites,2,间,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，二层影像中心,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
+US-E0C4845E,endoscopy_rooms,2,间,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，二层影像中心,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
+US-E0C4845E,nuclear_medicine_rooms,5,间,2014-12-08,新Parkland医院开院前安装测试阶段配置公告，非当前存量，二层影像中心,https://www.parklandhealth.org/news-and-updates/new-parkland-hospital-installing-stateoftheart-ima-211
 US-ACBC132B,operating_rooms,10,间,,,https://www.hdrinc.com/portfolio/william-beaumont-army-medical-center
 US-ACBC132B,specialty_clinics,30,,,,https://www.hdrinc.com/portfolio/william-beaumont-army-medical-center
 US-DAE80FB2,medical_equipment,术中磁共振成像手术室,,,,https://www.hdrinc.com/portfolio/jennie-sealy-replacement-hospital
@@ -319,6 +501,7 @@ US-DAE80FB2,expanded_beds,250,张,2026,十周年回顾,https://www.utmb.edu/stra
 US-1CE68004,single_rooms,368,间,2019,,https://med.stanford.edu/news/insights/2019/11/the-new-stanford-hospital-welcomes-its-first-patients.html
 US-1CE68004,operating_rooms,20,间,2019,院方开院公告，仅手术室,https://med.stanford.edu/news/insights/2019/11/the-new-stanford-hospital-welcomes-its-first-patients.html
 US-1CE68004,emergency_stations,76,,2019,创伤中心诊疗位,https://med.stanford.edu/news/insights/2019/11/the-new-stanford-hospital-welcomes-its-first-patients.html
+US-1CE68004,mri_3t_scanners,5,台,,斯坦福医学中心肌骨影像服务，3T磁体子集，仅中心整体口径,https://med.stanford.edu/msk/clinical
 US-9C5B6CDE,single_rooms,504,间,2021,,https://www.pennmedicine.org/news/the-future-of-medicine-is-now-penn-medicine-pavilion-opens-to-patients
 US-9C5B6CDE,operating_rooms,47,间,2021,,https://www.pennmedicine.org/news/the-future-of-medicine-is-now-penn-medicine-pavilion-opens-to-patients
 US-9C5B6CDE,equipment_list,影像引导复合手术室、脑电监测单元、75英寸病房交互屏,,,,https://www.pennmedicine.org/news/the-future-of-medicine-is-now-penn-medicine-pavilion-opens-to-patients
@@ -333,11 +516,15 @@ AU-0427851D,operating_rooms,11,间,2017,新建,https://www.vhba.vic.gov.au/news/
 AU-0427851D,day_beds,72,张,2017,,https://www.vhba.vic.gov.au/news/bendigo-hospital-named-top-victorian-development-2018
 AU-0427851D,psychiatric_beds,80,张,2017,,https://www.vhba.vic.gov.au/news/bendigo-hospital-named-top-victorian-development-2018
 AU-0427851D,solar_capacity_kw,200,kW,,光伏系统装机功率,https://www.bendigohealth.org.au/PublicPrivatePartnership/
+AU-0427851D,linear_accelerators,2,台,,Bendigo 医院内 Peter Mac 放疗中心,https://www.bendigohealth.org.au/radiotherapy/
+AU-0427851D,ct_scanners,2,台,2020-12,院方新CT启用通告，含此次新增设备,https://www.bendigohealth.org.au/news/page/892
 AU-B9704951,operating_rooms,14,间,2018,另列6个手术套间,https://www.nsw.gov.au/health-and-wellbeing/health-infrastructure-projects/northern-beaches-hospital
 AU-B9704951,emergency_spaces,50,,2018,,https://www.nsw.gov.au/health-and-wellbeing/health-infrastructure-projects/northern-beaches-hospital
 AU-B9704951,parking_spaces,1400,个,2018,,https://www.nsw.gov.au/health-and-wellbeing/health-infrastructure-projects/northern-beaches-hospital
+AU-53895A64,linear_accelerators,4,台,,Fiona Stanley 医院癌症中心放疗套间,https://www.fsfhg.health.wa.gov.au/Our-services/Cancer-Centre
 AU-EAE4D400,icu_beds,58,张,2012,审计报告开院口径，设计方列60床,https://www.audit.nsw.gov.au/sites/default/files/pdf-downloads/2012_Dec_Report_Volume_Eleven_focusing_on_Health.pdf#page=42
 AU-EAE4D400,operating_rooms,18,间,2012,新增,https://www.audit.nsw.gov.au/sites/default/files/pdf-downloads/2012_Dec_Report_Volume_Eleven_focusing_on_Health.pdf#page=42
+AU-EAE4D400,linear_accelerators,3,台,,皇家北岸医院放射肿瘤科,https://www.nsw.gov.au/departments-and-agencies/wslhd/education-and-professional-development/northern-nsw-radiation-oncology-training-network
 FJ-E1018E3E,operating_rooms,2,间,2024,,https://www.fijivillage.com/news/New-70-bed-Ba-Hospital-opens-with-improved-services-and-facilities-84r5xf/
 FJ-E1018E3E,ct_scanners,1,台,2024,,https://www.fijivillage.com/news/New-70-bed-Ba-Hospital-opens-with-improved-services-and-facilities-84r5xf/
 MH-42FD5675,solar_capacity_kw,205,kW,2012,二号、三号楼屋顶后加光伏,https://openjicareport.jica.go.jp/pdf/12381562.pdf#page=11
@@ -348,7 +535,10 @@ NZ-637BEBA9,endoscopy_rooms,4,间,2024,本期新增,https://jasmax.com/projects/
 NZ-06E89969,operating_rooms,12,间,2020,,https://www.chowhill.co.nz/projects/christchurch-hospital-hagley-acute-services-building
 NZ-06E89969,icu_beds,48,张,2020,,https://www.chowhill.co.nz/projects/christchurch-hospital-hagley-acute-services-building
 NZ-06E89969,equipment,屋顶直升机停机坪、放射影像设施,,2020,,https://www.chowhill.co.nz/projects/christchurch-hospital-hagley-acute-services-building
+NZ-06E89969,ct_scanners,2,台,2020-11,坎特伯雷卫生局通报，Waipapa 楼放射科投入使用前配置,https://www.cdhb.health.nz/wp-content/uploads/1e3f2a79-canterbury-dhb-ceo-update-monday-9-november-2020.pdf#page=1
+NZ-06E89969,mri_scanners,1,台,2020-11,坎特伯雷卫生局通报，Waipapa 楼放射科投入使用前配置,https://www.cdhb.health.nz/wp-content/uploads/1e3f2a79-canterbury-dhb-ceo-update-monday-9-november-2020.pdf#page=1
 NZ-A404A618,operating_rooms,8,间,2014,本期新增,https://www.thermosash.co.nz/project-gallery/healthcare/waikato-hospital-meade-clinical-building/
+NZ-A404A618,planned_equipment_total,6000,件,2012-09,新西兰政府开院通告，Meade 中心全期建成后预计超过此数量，非实测,https://www.beehive.govt.nz/release/new-one-stop-shop-healthcare-step-closer
 PW-70AD4636,surge_beds,120,张,,应急状态总容量,https://s3-us-gov-west-1.amazonaws.com/cg-654ebf73-8576-4082-ba73-dd1f1a7fe8dc/uploads/202531001A_Palau.pdf#page=19
 WS-CA9FAD3E,equipment,X射线、备用发电机、水泵及锅炉,,2013,,https://china.aiddata.org/projects/61682/
 SB-09546DA2,operating_rooms,2,间,2012,一间大手术室、一间小手术室,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=7
@@ -361,17 +551,53 @@ TO-EE6F10F7,recovery_beds,3,张,2006,本期,https://openjicareport.jica.go.jp/pd
 TO-EE6F10F7,planned_operating_tables,3,,2004,基本设计计划数量,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
 TO-EE6F10F7,planned_anesthesia_machines,3,台,2004,新增1台、移设2台,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
 TO-EE6F10F7,planned_ultrasound_units,2,台,2004,移设彩超1台、新增黑白超声1台,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=10
+TO-EE6F10F7,planned_operating_lights,3,台,2004,设计清单 OT-1，计划配置，非在用量。新增3，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_or_defibrillators,2,台,2004,设计清单 OT-7，计划配置，非在用量。新增1，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_or_monitors,3,台,2004,设计清单 OT-8，计划配置，非在用量。新增2，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_ent_microscopes,1,台,2004,设计清单 OT-35，计划配置，非在用量。新增1，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_eye_microscopes,1,台,2004,设计清单 OT-36，计划配置，非在用量。新增0，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_or_mobile_xray,1,台,2004,设计清单 OT-41，计划配置，非在用量。新增1，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8
+TO-EE6F10F7,planned_icu_defibrillators,1,台,2004,设计清单 IC-1，计划配置，非在用量。新增0，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=9
+TO-EE6F10F7,planned_icu_ventilators,1,台,2004,设计清单 IC-3，计划配置，非在用量。新增1，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=9
+TO-EE6F10F7,planned_icu_monitors,2,台,2004,设计清单 IC-4，计划配置，非在用量。新增2，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=9
+TO-EE6F10F7,planned_blood_bank_refrigerators,2,台,2004,设计清单 BB-1，计划配置，非在用量。新增1，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=10
+TO-EE6F10F7,planned_xray_units,1,台,2004,设计清单 X-1，计划配置，非在用量。新增1，移设0。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=10
+TO-EE6F10F7,planned_fluoroscopy,1,台,2004,设计清单 X-2，计划配置，非在用量。新增0，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=10
+TO-EE6F10F7,planned_xray_room_mobile_xray,1,台,2004,设计清单 X-3，计划配置，非在用量。新增0，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=10
+TO-EE6F10F7,planned_infant_incubators,2,台,2004,设计清单 SC-7，计划配置，非在用量。新增1，移设1。,https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=11
 TV-B8579FBA,beds,50,,,世界银行项目文件所载医院容量,https://documents1.worldbank.org/curated/en/887751630457645388/pdf/Concept-Project-Information-Document-PID-Health-System-Strengthening-Project-P175170.pdf#page=7
 TV-B8579FBA,rainwater_storage_m3,450,m³,2003,地下混凝土水箱，约数,https://openjicareport.jica.go.jp/pdf/11962016.pdf#page=44
 TV-B8579FBA,planned_anesthesia_machines,1,台,2001,基本设计清单，含呼吸机,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
 TV-B8579FBA,planned_autoclaves,3,台,2001,实验室1台，集中消毒2台,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
 TV-B8579FBA,planned_bedside_monitors,2,台,2001,重症监护使用,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
 TV-B8579FBA,planned_pediatric_beds,4,张,2001,幼儿床采购清单,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_microscopes,1,台,2001,设计清单 8，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_coagulation_analyzers,1,台,2001,设计清单 9，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_central_monitors,1,台,2001,设计清单 10，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_colposcopes,1,台,2001,设计清单 13，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_defibrillators,1,台,2001,设计清单 18，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_dental_chairs,1,台,2001,设计清单 21，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_dental_xray,1,台,2001,设计清单 24，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_infant_incubators,1,台,2001,设计清单 40，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_transport_incubators,1,台,2001,设计清单 41，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16
+TV-B8579FBA,planned_patient_monitors,1,台,2001,设计清单 61，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_suction,5,台,2001,设计清单 74，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_nebulizers,3,台,2001,设计清单 77，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_ultrasound_units,1,台,2001,设计清单 78，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_ventilators,1,台,2001,设计清单 79，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_xray_units,1,台,2001,设计清单 88，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
+TV-B8579FBA,planned_spectrophotometers,1,台,2001,设计清单 91，计划配置，非在用量。,https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=17
 VU-26E99E74,planned_xray_units,2,台,2012,普通X射线机，采购计划,https://openjicareport.jica.go.jp/pdf/12044616_01.pdf#page=44
 VU-26E99E74,planned_mobile_xray_units,1,台,2012,采购计划,https://openjicareport.jica.go.jp/pdf/12044616_01.pdf#page=44
 VU-26E99E74,planned_ultrasound_units,1,台,2012,采购计划,https://openjicareport.jica.go.jp/pdf/12044616_01.pdf#page=44
 VU-26E99E74,planned_operating_tables,2,,2012,采购计划,https://openjicareport.jica.go.jp/pdf/12044616_01.pdf#page=50
 VU-26E99E74,planned_operating_lights,2,,2012,采购计划,https://openjicareport.jica.go.jp/pdf/12044616_01.pdf#page=50
+VU-26E99E74,icu_ventilators,1,台,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
+VU-26E99E74,anesthesia_machines,2,台,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
+VU-26E99E74,pulse_oximeters,5,台,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
+VU-26E99E74,operating_rooms,2,间,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
+VU-26E99E74,recovery_beds,3,张,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年，麻醉恢复室,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
+VU-26E99E74,surgical_beds,31,张,,瓦努阿图卫生部2023年研讨会调查资料第7页，维拉中央医院全院，设备表未标普查年,https://moh.gov.vu/healthsymposium/docs/2023/presentation/Lehi%2C%20Margaret.pdf#page=7
 AR-70D5707A,clinical_services,二级综合服务，含急诊、门诊、诊断、接产和新生儿科,,,,https://turismo.cordoba.gob.ar/hospital-municipal-villa-el-libertador/
 BO-6F273693,operating_rooms,7,间,2024,复杂手术室,https://minsalud.gob.bo/component/jdownloads/send/32-rendicion-de-cuentas-del-ministerio-de-salud/911-informe-de-rendicion-publica-de-cuentas-final-gestion-2024?Itemid=465#page=76
 BO-6F273693,specialties,27,,2024,21个开设门诊,https://minsalud.gob.bo/component/jdownloads/send/32-rendicion-de-cuentas-del-ministerio-de-salud/911-informe-de-rendicion-publica-de-cuentas-final-gestion-2024?Itemid=465#page=76
@@ -392,12 +618,18 @@ CL-3FD3751A,consultation_rooms,125,间,,,https://www.archdaily.cl/cl/761103/hosp
 CL-3FD3751A,parking_spaces,523,个,,,https://www.archdaily.cl/cl/761103/hospital-el-carmen-maipu-bbats-consulting-and-projects-slp-plus-murtinho-plus-raby-arquitectos
 CL-3FD3751A,seismic_isolators,347,,,,https://www.archdaily.cl/cl/761103/hospital-el-carmen-maipu-bbats-consulting-and-projects-slp-plus-murtinho-plus-raby-arquitectos
 EC-18EE18C7,specialties,36,,2017,启用公告,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/el-iess-entrego-nuevo-hospital-general-de-machala/10174
+EC-18EE18C7,dialysis_machines,12,台,2021-08-12,马查拉综合医院疫情期间设备分布，首层血透区，另有住院和重症区,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,ward_dialysis_machines,1,台,2021-08-12,马查拉综合医院疫情期间设备分布，住院病区,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,icu_dialysis_machines,2,台,2021-08-12,马查拉综合医院疫情期间设备分布，重症监护区,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
 EC-FE600D29,specialties,31,,2018,,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
 EC-FE600D29,consultation_rooms,40,间,2018,,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
 EC-FE600D29,dialysis_chairs,14,,2018,,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
 EC-FE600D29,icu_beds,40,张,2018,22个新生儿位、14个成人位和4个烧伤危重位,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
 EC-FE600D29,operating_rooms,6,间,2018,4间普通手术室和2间妇产手术室,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
 EC-FE600D29,equipment_list,CT、骨密度仪、超声、乳腺摄影、内镜及数字X线设备,,2018,,https://www.iess.gob.ec/sala-de-prensa/-/asset_publisher/4DHq/content/el-iess-inauguro-el-nuevo-hospital-general-en-manta/10174
+EC-FE600D29,dialysis_machines,16,台,2026-05-20,IESS曼塔综合医院透析单元设备更新，本批更新量,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/gobierno-del-presidente-noboa-renueva-maquinas-de-dialisis-para-hospital-general-manta-con-una-inversion-de-usd-316-mil/10174
+EC-FE600D29,dialysis_stations,16,个,2026-05-20,IESS曼塔综合医院透析单元设备更新，更新后在用，常规血透11、血液透析滤过5,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/gobierno-del-presidente-noboa-renueva-maquinas-de-dialisis-para-hospital-general-manta-con-una-inversion-de-usd-316-mil/10174
+EC-FE600D29,surgical_lasers,2,台,2024,IESS曼塔综合医院当年购入，眼科与泌尿外科微创手术用途合计,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
 EC-F0F89849,operating_rooms,5,间,,仅手术中心，产科另设1间,https://www.salud.gob.ec/hospital-general-puyo/
 EC-F0F89849,delivery_rooms,1,间,,产科中心,https://www.salud.gob.ec/hospital-general-puyo/
 EC-F0F89849,equipment_list,X射线、超声、乳腺摄影,,,,https://www.salud.gob.ec/hospital-general-puyo/
@@ -411,3 +643,4 @@ PY-0E54C445,emergency_stations,28,,2025,,https://www.mspbs.gov.py/portal/34491/h
 PY-0E54C445,equipment_list,X射线、超声、CT,,2025,依据开院九个月影像项目,https://www.mspbs.gov.py/portal/34365/hospital-de-coronel-oviedo-nueve-meses-con-mas-de-190000-consultas.html
 PE-2099690D,consultation_rooms,46,间,,含基础与专科诊室,https://www.gob.pe/institucion/minsa/noticias/15196-ministerio-de-salud-alista-puesta-en-marcha-del-hospital-de-emergencias-de-villa-el-salvador
 SR-A273B94F,equipment_list,放射科设CT检查室,,2020,技术交接报道,https://www.waterkant.net/suriname/2020/02/07/technische-oplevering-regionaal-streekziekenhuis-wanica/
+UY-8ACA2B56,ct_scanners,1,台,2025-10-21,科洛尼亚省医院新开CT服务，本次安装量,https://www.asse.com.uy/contenido/Instalacion-del-tomografo-en-el-Hospital-de-Colonia-15235

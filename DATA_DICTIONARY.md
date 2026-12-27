@@ -51,17 +51,24 @@
 
 平方米换算按每平方英尺 0.09290304 平方米、每英亩约 4046.8564 平方米、每公顷 10000 平方米、每亩约 666.67 平方米。换算通常取整，原始精度以来源为准。不公开推算单位床均建筑面积或疗效。
 
+## equipment_schedule.csv
+
+原设计设备明细。适用于[汤加维奥拉医院的报告](https://openjicareport.jica.go.jp/pdf/11766912_02.pdf#page=8)第 8–11 页与[图瓦卢玛格丽特公主医院的报告](https://openjicareport.jica.go.jp/pdf/11657764_05.pdf#page=16)第 16–17 页。按 `project_id`、`period`、`item_code` 定位项目、设计年份和条目。`equipment` 为器材名称，保留报告中的原文缩写及部分拼写。`new_qty` 是拟新增数量，`transfer_qty` 是拟迁入数量，`planned_total` 是计划配置总量。未拆分的数量留空，原表明确为零时保留 0。数量沿用条目单位，可包括件、套、设备或家具。资料不反映当前在用库存，部分指标另在 facilities 表归纳。
+
 ## media.csv
 
-- media_type 包括 plan、site_plan、section、elevation、render、photo、diagram、detail、drawing、equipment_layout、model 及 gallery。
-- label 是图题、材料说明或原站图集序号。locator 区分项目页 project_page、文档 document、单图页 gallery_item。
+- media_type 包括 plan、site_plan、section、elevation、render、photo、diagram、detail、drawing、equipment_layout、model、gallery、wayfinding（导览）及 directory（科室索引）。
+- label 是图题、材料说明或原站图集序号。locator 区分项目页 project_page、文档 document、单图页 gallery_item 及直达文件 asset。
 - basis 为 editorial 时采用编辑标引，为 url_metadata 时按 URL 或文件名初分。普通图集项可能为其他图种，概念图也可能使用照片路径。
 - media_url 定位资料入口，source_url 指向父项目页或证据文档。period、notes_zh 保留时期与定位说明。
-- 索引不保存原始像素、CAD、BIM 或第三方 PDF。不要把图库项目数当作版权已清理的图像数。
+- `floor` 保留资料中的层号或类型，多个楼层可用逗号分开。G 为地面层，B 为地下层，First、Second、L00 等按原地区标记保留，不跨地区平移。`page` 是从 1 起算的 PDF 文件页码，可能不同于页脚页码。`plan` 包含局部平面或屋面平面，`site_plan` 单列总图。配套设施与概念阶段均需查看标题和备注。
+- `download_status` 取 open（发布包含开放原件）、local_only（仅维护者本地查阅，公开链接与元数据）或 link_only（仅外链）。`archive_path` 为研究档案内相对路径，`public_path` 为开放照片压缩包内路径。第三方原作逐件适用 `credit`、`license` 和 `license_url`，留空不授予再发布权。
+- `sha256`、`file_size`（字节）、`width` 和 `height`（像素）描述 archive_path 对应的文件。对于 PDF 单页，它们描述渲染后的 PNG。PDF 原件、CAD 及 BIM 模型不在公开发行包中。散列只消除字节完全一致的重复，不能识别所有缩放版本。
+- `dist/project_coverage.csv` 按项目统计索引条数（`*_refs`）和去重的本地图像或图页数（`*_files`）。`file_count` 是跨图种去重数。`*_levels` 仅来自本地记录，留空也可能表示暂未识别层号。`*_rows` 指各表行数。`open_photos` 给出单独影像包中的照片数。
 
 ## sources.csv
 
-项目与文献为多对多关系。source_role 表示 primary、secondary 或 additional。domain 仅显示站点。checked_on 为本次连通性检查日期，非资料发布日期。link_check 为 ok 时收到成功响应且未触发复查规则。review 表示疑似跳转首页或需要人工确认。http_XXX 为服务器响应码，unconfirmed 表示未能取得可识别的响应。成功响应不保证内容正确，访问失败也可能因限流、超时或站点策略引起。单图链接采用父页出处，不对每个单图重复发起检查。
+项目与文献为多对多关系。source_role 表示 primary、secondary、additional 或 supplement（后续补充）。domain 仅显示站点。checked_on 为本次连通性检查日期，非资料发布日期。link_check 为 ok 时收到成功响应且未触发复查规则。review 表示疑似跳转首页或需要人工确认。http_XXX 为服务器响应码，unconfirmed 表示未能取得可识别的响应。成功响应不保证内容正确，访问失败也可能因限流、超时或站点策略引起。单图链接采用父页出处，不对每个单图重复发起检查。
 
 ## 维护与许可
 

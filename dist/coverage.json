@@ -12,43 +12,147 @@
     "projects": 232
   },
   "facilities": {
-    "rows": 412,
-    "projects": 166
+    "rows": 645,
+    "projects": 189
   },
   "operations": {
-    "rows": 328,
-    "projects": 86
+    "rows": 704,
+    "projects": 129
   },
   "media": {
-    "rows": 1301,
-    "projects": 124
+    "rows": 2135,
+    "projects": 180
   },
   "sources": {
-    "rows": 702,
+    "rows": 1080,
     "projects": 259
+  },
+  "equipment_schedule": {
+    "rows": 262,
+    "projects": 2
   },
   "codes": 197,
   "media_types": {
-    "photo": 743,
-    "render": 15,
-    "plan": 146,
-    "elevation": 34,
-    "section": 53,
+    "photo": 1226,
+    "render": 58,
+    "plan": 203,
+    "elevation": 45,
+    "section": 81,
+    "site_plan": 58,
+    "drawing": 37,
+    "diagram": 61,
     "gallery": 181,
-    "diagram": 54,
-    "site_plan": 27,
-    "detail": 13,
-    "model": 2,
-    "drawing": 31,
-    "equipment_layout": 2
+    "wayfinding": 134,
+    "directory": 10,
+    "detail": 21,
+    "model": 11,
+    "equipment_layout": 9
+  },
+  "files": {
+    "open": {
+      "records": 60,
+      "projects": 57,
+      "unique_files": 60
+    },
+    "local_only": {
+      "records": 792,
+      "projects": 134,
+      "unique_files": 783
+    },
+    "link_only": {
+      "records": 1283,
+      "projects": 113,
+      "unique_files": 0
+    },
+    "all_local": {
+      "records": 852,
+      "projects": 147,
+      "unique_files": 843
+    }
+  },
+  "files_by_type": {
+    "detail": {
+      "records": 8,
+      "projects": 3,
+      "unique_files": 8
+    },
+    "diagram": {
+      "records": 8,
+      "projects": 6,
+      "unique_files": 8
+    },
+    "directory": {
+      "records": 8,
+      "projects": 3,
+      "unique_files": 8
+    },
+    "drawing": {
+      "records": 6,
+      "projects": 5,
+      "unique_files": 6
+    },
+    "elevation": {
+      "records": 20,
+      "projects": 14,
+      "unique_files": 20
+    },
+    "equipment_layout": {
+      "records": 9,
+      "projects": 2,
+      "unique_files": 9
+    },
+    "gallery": {
+      "records": 0,
+      "projects": 0,
+      "unique_files": 0
+    },
+    "model": {
+      "records": 9,
+      "projects": 2,
+      "unique_files": 9
+    },
+    "photo": {
+      "records": 491,
+      "projects": 120,
+      "unique_files": 491
+    },
+    "plan": {
+      "records": 85,
+      "projects": 30,
+      "unique_files": 85
+    },
+    "render": {
+      "records": 48,
+      "projects": 23,
+      "unique_files": 48
+    },
+    "section": {
+      "records": 37,
+      "projects": 23,
+      "unique_files": 37
+    },
+    "site_plan": {
+      "records": 29,
+      "projects": 25,
+      "unique_files": 29
+    },
+    "wayfinding": {
+      "records": 94,
+      "projects": 30,
+      "unique_files": 94
+    }
   },
   "link_checks": {
-    "ok": 566,
-    "unconfirmed": 66,
+    "ok": 874,
+    "unconfirmed": 96,
     "http_500": 1,
-    "http_429": 6,
-    "review": 12,
-    "http_403": 49,
+    "http_429": 7,
+    "http_403": 79,
+    "review": 5,
+    "http_525": 1,
+    "http_404": 13,
+    "http_412": 1,
+    "http_418": 1,
     "http_503": 1,
     "http_504": 1
   },

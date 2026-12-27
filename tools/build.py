@@ -10,8 +10,8 @@ from urllib.parse import urlsplit
 BASE = Path(__file__).resolve().parents[1]
 OUT = BASE / 'dist'
 DATA = BASE / 'data'
-NAMES = ('projects', 'design', 'governance', 'facilities', 'operations', 'media', 'sources')
-INT = ('year', 'beds')
+NAMES = ('projects', 'design', 'governance', 'facilities', 'operations', 'media', 'sources', 'equipment_schedule')
+INT = ('year', 'beds', 'file_size', 'width', 'height', 'page', 'new_qty', 'transfer_qty', 'planned_total')
 VALID = {'Africa','Asia','Europe','North America','South America','Oceania'}
 
 def read(name):
@@ -28,7 +28,7 @@ def read(name):
                 assert u.scheme in ('http','https') and u.hostname and not u.username, (name,i,col)
             elif col in INT:
                 row[col] = int(v)
-                assert row[col] > 0
+                assert row[col] >= (0 if col in ('new_qty', 'transfer_qty', 'planned_total') else 1)
             elif col in ('value','floor_area_m2') and re.fullmatch(r'\d+(?:\.\d+)?', v):
                 row[col] = float(v) if '.' in v else int(v)
             else:
@@ -67,6 +67,21 @@ def validate(db):
             if name=='media':
                 assert row['media_url'] and row['media_type'] in labels
                 assert row['basis'] in ('editorial','url_metadata')
+                assert row['download_status'] in ('open', 'local_only', 'link_only')
+                if row['download_status'] == 'open':
+                    assert all(row[k] for k in ('credit', 'license', 'license_url', 'public_path'))
+                    assert row['public_path'].startswith('open_media/' + pid + '/')
+                else:
+                    assert not row['public_path']
+                if row['download_status'] != 'link_only':
+                    assert row['file_size'] and re.fullmatch('[0-9a-f]{64}', row['sha256'])
+                    assert row['archive_path'].startswith('医院资料/' + pid + '_')
+                    assert '..' not in Path(row['archive_path']).parts
+                else:
+                    assert not row['archive_path'] and not row['sha256']
+            if name == 'equipment_schedule' and row['new_qty'] is not None:
+                assert row['new_qty'] + row['transfer_qty'] == row['planned_total']
+    assert len({(r['project_id'],r['period'],r['item_code']) for r in db['equipment_schedule']}) == len(db['equipment_schedule'])
     print('Validated',len(ids),'projects in',len(groups),'country/area codes')
 
 def to_sqlite(db):
@@ -112,10 +127,40 @@ def export(db):
     metrics={n:dict(rows=len(rows),projects=len({r['project_id'] for r in rows})) for n,rows in db.items()}
     metrics['codes']=len({r['iso2'] for r in db['projects']})
     metrics['media_types']=dict(Counter(r['media_type'] for r in db['media']))
+    media=db['media']
+    def coverage(items):
+        return {'records':len(items), 'projects':len({x['project_id'] for x in items}),
+                'unique_files':len({x['sha256'] for x in items if x['sha256']})}
+    metrics['files']={status:coverage([r for r in media if r['download_status']==status])
+                      for status in ('open','local_only','link_only')}
+    metrics['files']['all_local']=coverage([r for r in media if r['archive_path']])
+    metrics['files_by_type']={t:coverage([r for r in media if r['archive_path'] and r['media_type']==t])
+                              for t in sorted(metrics['media_types'])}
     metrics['link_checks']=dict(Counter(r['link_check'] for r in db['sources']))
     metrics['columns']={k:sum(r[k] is not None for r in db['projects']) for k in ('architect_firm','year','beds','floor_area_m2')}
     metrics['geography']={c:{'projects':sum(p['continent']==c for p in db['projects']),
          'codes':len({p['iso2'] for p in db['projects'] if p['continent']==c})} for c in sorted(VALID)}
+    comparison=[]
+    for project in db['projects']:
+        pid=project['project_id']
+        row={k:project[k] for k in ('project_id','iso2','project_name_zh','project_name')}
+        ms=[r for r in db['media'] if r['project_id']==pid]
+        row['media_records']=len(ms)
+        row['file_count']=len({r['sha256'] for r in ms if r['sha256']})
+        row['open_photos']=sum(r['download_status']=='open' for r in ms)
+        for t in ('plan','elevation','section','render','photo','site_plan','wayfinding'):
+            group=[r for r in ms if r['media_type']==t]
+            row[t+'_refs']=len(group)
+            row[t+'_files']=len({r['sha256'] for r in group if r['sha256']})
+        for t in ('plan','wayfinding'):
+            row[t+'_levels']=' | '.join(sorted({r['floor'] for r in ms if r['media_type']==t and r['floor'] and r['sha256']}))
+        for t in ('facilities','operations','equipment_schedule'):
+            row[t+'_rows']=sum(r['project_id']==pid for r in db[t])
+        comparison.append(row)
+    with (OUT/'project_coverage.csv').open('w', encoding='utf-8-sig',newline='') as stream:
+        writer=csv.DictWriter(stream,fieldnames=list(comparison[0]),lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(comparison)
     (OUT/'coverage.json').write_text(json.dumps(metrics,indent=2)+'\n',encoding='utf8',newline='\n')
     print('Built dist/atlas.html, dist/hospitals.jsonl, dist/hospitals.sqlite, dist/coverage.json')
 

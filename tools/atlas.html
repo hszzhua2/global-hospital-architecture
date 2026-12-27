@@ -137,6 +137,33 @@ main{display:grid;grid-template-columns:minmax(320px,30%) minmax(0,1fr);flex:1;m
 .empty strong{font-size:16px}
 .empty .reset{color:var(--green)}
 .muted{color:#687e76}
+.media-tools,.media-links,.media-caption{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.media-tools{justify-content:space-between;margin:2px 0 12px}
+.media-tools select{height:33px;font-size:12px}
+.media-tools .small{margin:0;overflow-wrap:anywhere}
+.media-card{align-items:flex-start;justify-content:flex-start}
+.media-body{flex:1;min-width:0;overflow-wrap:anywhere}
+.media-caption{gap:4px 9px;margin-bottom:6px}
+.media-caption .status{white-space:normal;flex:initial}
+.media-links{margin-top:7px}
+.media-links a,.small a{font-size:12px;font-weight:500}
+.media-links .primary{font-weight:650}
+.preview{display:block;width:clamp(118px,16vw,196px);flex:none;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:#f6f6ef}
+.preview img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain}
+.schedule{border:1px solid var(--rule);border-radius:4px;margin-bottom:20px}
+.schedule summary{background:var(--soft);color:var(--green);font-weight:650;padding:11px 14px;cursor:pointer}
+.schedule .small{margin:9px 12px}
+.schedule table{width:100%;border-collapse:collapse;font-size:13px}
+.schedule td,.schedule th{padding:8px 10px;vertical-align:top;border-top:1px solid var(--rule);text-align:right}
+.schedule :is(th,td):nth-child(-n+2){text-align:left;overflow-wrap:anywhere}
+.schedule :is(th,td):nth-child(n+3){white-space:nowrap}
+.schedule th{position:sticky;top:0;background:var(--white);font-size:12px;color:var(--dim)}
+.schedule .scroll{max-height:52vh}
+@media (min-width:1011px) and (max-width:1390px){
+  .toolbar{display:grid;grid-template-columns:minmax(200px,1fr) 120px minmax(150px,195px) 125px 174px;gap:8px}
+  .facet{grid-column:1/5}
+  .toolbar>.reset{justify-self:end}
+}
 @media (max-width:1190px){
   .mast{gap:18px}
   .stats{gap:15px}
@@ -151,9 +178,9 @@ main{display:grid;grid-template-columns:minmax(320px,30%) minmax(0,1fr);flex:1;m
 }
 @media (max-width:1010px){
   .stats div:last-child{display:none}
-  .toolbar{display:grid;grid-template-columns:minmax(200px,1fr) 110px minmax(130px,185px) 125px;gap:8px}
+  .toolbar{display:grid;grid-template-columns:minmax(166px,1fr) 105px minmax(120px,160px) 118px 145px;gap:8px}
   #country{max-width:none}
-  .facet{grid-column:1/4}
+  .facet{grid-column:1/5}
   .check{height:31px}
   .toolbar>.reset{justify-self:end}
   main{grid-template-columns:295px minmax(0,1fr)}
@@ -176,7 +203,14 @@ main{display:grid;grid-template-columns:minmax(320px,30%) minmax(0,1fr);flex:1;m
   .search{grid-column:1/3;height:35px}
   .toolbar>.reset{grid-column:3;grid-row:1/2;width:100%;height:35px;border:1px solid var(--rule);border-radius:4px;text-decoration:none}
   select{padding-left:9px;height:33px;font-size:12px}
-  .facet{display:grid;grid-template-columns:1fr 1fr 1fr}
+  .facet{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr}
+  #mediaFilter{grid-column:1/-1;height:30px}
+  .schedule td,.schedule th{padding:7px 6px;font-size:12px}
+  .schedule td:nth-child(2){min-width:110px}
+  .schedule .scroll{overscroll-behavior-y:auto}
+  .media-card{gap:9px}
+  .preview{width:clamp(84px,25vw,142px)}
+  .media-links{gap:6px 9px}
   .check{font-size:12px;justify-content:center}
   .switch{display:flex;gap:0;flex:none;padding-inline:14px;background:#f6f6ef;border-bottom:1px solid var(--rule)}
   .switch button{padding:10px 12px;font-size:13px;min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;border-bottom:2px solid transparent}
@@ -251,13 +285,14 @@ main{display:grid;grid-template-columns:minmax(320px,30%) minmax(0,1fr);flex:1;m
   <form class="toolbar" id="filters" aria-label="筛选案例">
     <label class="search">
       <svg width="17" height="17" viewBox="0 0 20 20" stroke="#41695e" stroke-width="1.7" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5L18 18"/></svg>
-      <input type="search" id="search" aria-label="搜索医院、地点、设计方或关键词" placeholder="搜索医院、地点、设计方或关键词" autocomplete="off">
+      <input type="search" id="search" aria-label="搜索医院、地点、设计方、楼层或关键词" placeholder="医院、地点、设计方、楼层（如 2F）" autocomplete="off">
     </label>
     <select id="region" aria-label="所属大洲"></select>
     <select id="country" aria-label="国家或地区"></select>
     <select id="scope" aria-label="项目范围">
       <option value="">全部范围</option><option value="hospital">整院或院区</option><option value="phase">单体或分期</option>
     </select>
+    <select id="mediaFilter" aria-label="按图纸影像类型或文件状态筛选项目"></select>
     <div class="facet">
       <label class="check" title="总平面、平面、剖面、立面、设备布置、详图等"><input type="checkbox" id="drawing">有图纸</label>
       <label class="check" title="含器械、影像设备等记录，具体以条目口径为准"><input type="checkbox" id="equipment">有设备资料</label>
@@ -310,8 +345,56 @@ const label=k=>db.labels?.[k]||k;
 const regions={'Africa':'非洲','Asia':'亚洲','Europe':'欧洲','North America':'北美洲','South America':'南美洲','Oceania':'大洋洲'};
 const years={completed:'竣工年份',opened:'启用年份',project_year:'项目标年',established:'机构成立年份'};
 const titles={design:'建筑设计',governance:'归属与交付',facilities:'设施设备',operations:'运营指标',media:'图纸影像',sources:'来源'};
-const roles={primary:'主要来源',secondary:'补充来源',additional:'扩展来源'};
+const roles={primary:'主要来源',secondary:'补充来源',additional:'扩展来源',supplement:'增补来源'};
 const drawings=new Set(['site_plan','plan','section','elevation','drawing','detail','equipment_layout']);
+const localEdition=globalThis.LOCAL_ARCHIVE===true;
+const openPackage='https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.1.0/open-media-v1.1.0.zip';
+const mediaLabel=k=>({plan:'建筑平面图',wayfinding:'院方导览图',open:'开放授权照片',local:'有本地文件'})[k]||label(k);
+const imageFile=/\.(?:avif|webp|gif|png|jpe?g)$/i;
+function archiveLink(row,index=false){
+  if(!localEdition||!row.archive_path||!['local_only','open'].includes(row.download_status))return '';
+  const parts=String(row.archive_path).split('/');
+  // Only the local edition can address files, all under this hospital's directory.
+  if(parts.length<3||parts[0]!=='医院资料'||!parts[1].startsWith(row.project_id+'_'))return '';
+  if(parts.some(s=>!s||/[\\:%?#<>"|*\u0000-\u001f]/.test(s)||/[. ]$/.test(s)))return '';
+  const file=parts.at(-1),pdf=/\.pdf$/i.test(file);
+  if(!pdf&&!imageFile.test(file))return '';
+  const dest=index?[parts[0],parts[1],'资料索引.html']:parts;
+  const anchor=!index&&pdf&&/^[1-9]\d*$/.test(row.page)?'#page='+row.page:'';
+  return './'+dest.map(encodeURIComponent).join('/')+anchor;
+}
+function localLink(path,text,klass=''){
+  const a=el('a',klass,text);
+  a.href=path;a.target='_blank';a.rel='noopener noreferrer';
+  return a;
+}
+function mediaMatches(row,k){
+  if(k==='open')return row.download_status==='open'&&row.media_type==='photo';
+  if(k==='local')return !!archiveLink(row);
+  return !k||row.media_type===k;
+}
+function floorKey(value){
+  const v=String(value??'').normalize('NFKC').trim().toUpperCase();
+  if(/^B\d+F?$/.test(v))return v.replace(/F$/,'');
+  if(/^\d+(楼|层|F)$/.test(v))return v.slice(0,-1)+'F';
+  return v;
+}
+function floorValues(value){
+  const levels=[];
+  for(const part of String(value||'').split(/[,，、]/)){
+    const key=floorKey(part);
+    const range=key.match(/^(\d{1,2})F?[-–—](\d{1,2})F$/);
+    if(range&&+range[1]<=+range[2]){
+      for(let i=+range[1];i<=+range[2];i++)levels.push(i+'F');
+    }else if(key)levels.push(key);
+  }
+  return levels;
+}
+const floorOrder=new Intl.Collator('zh-CN',{numeric:true});
+function compareFloors(a,b){
+  const rank=k=>/^B\d+$/.test(k)?-Number(k.slice(1)):k==='G'?0:/^\d+F$/.test(k)?parseInt(k,10):Infinity;
+  return rank(a)-rank(b)||floorOrder.compare(a,b);
+}
 const device=/equipment|medical_devices|scanners|incubators|phototherapy_lamps|warming_lamps|dialysis_machines|dialysis_chairs|planned_(ultrasound|xray|mobile_xray|autoclaves|operating_lights|operating_tables|anesthesia_machines|bedside_monitors)/;
 const dictionary={
   courtyard:'庭院',flexibility:'灵活布局',wayfinding:'导向系统',daylight:'自然采光',teaching:'教学',zoning:'功能分区',
@@ -344,8 +427,10 @@ function link(url,text,klass=''){
 }
 const projects=db.projects;
 const keys=Object.keys(titles);
-const extra=new Map(projects.map(p=>[p.project_id,Object.fromEntries(keys.map(k=>[k,[]]))]));
-for(const k of keys)for(const row of db[k])extra.get(row.project_id)?.[k].push(row);
+const tables=[...keys,'equipment_schedule'];
+const extra=new Map(projects.map(p=>[p.project_id,Object.fromEntries(tables.map(k=>[k,[]]))]));
+for(const k of tables)for(const row of db[k]||[])extra.get(row.project_id)?.[k].push(row);
+const levels=new Map(db.media.map(row=>[row,floorValues(row.floor)]));
 const info=p=>extra.get(p.project_id);
 const searchIndex=new Map();
 const unique=x=>[...new Set(x)];
@@ -353,7 +438,8 @@ for(const p of projects){
   const a=info(p);
   const ix=[p.project_id,p.project_name_zh,p.project_name,p.hospital_name_zh,p.component_zh,p.country_zh,p.country_en,p.city,p.iso2,p.architect_firm,p.design_tags,p.year,
     p.design_summary_zh,p.notes_zh,p.continent,regions[p.continent],...tags(p).map(tagName)];
-  for(const k of keys)for(const row of a[k])ix.push(row.field&&label(row.field),row.field,row.value,row.notes_zh,row.domain,row.media_type&&label(row.media_type),row.label);
+  for(const k of keys)for(const row of a[k])ix.push(row.field&&label(row.field),row.field,row.value,row.notes_zh,row.domain,row.media_type&&mediaLabel(row.media_type),row.label,row.floor,row.credit,row.license);
+  for(const row of a.equipment_schedule)ix.push(row.item_code,row.equipment);
   searchIndex.set(p.project_id,clean(ix.join(' ')));
 }
 const regionsSeen=unique(projects.map(p=>p.continent));
@@ -368,13 +454,17 @@ function options(n,all,choices){
   for(const [v,txt] of choices)n.add(new Option(txt,v));
 }
 options($('region'),'全部大洲',regionsSeen.map(r=>[r,regions[r]||r]));
+const mediaOptions=unique(['plan','site_plan','section','elevation','render','photo','wayfinding',...db.media.map(m=>m.media_type)]);
+mediaOptions.push('open');
+if(localEdition)mediaOptions.push('local');
+options($('mediaFilter'),'全部图纸影像',mediaOptions.map(k=>[k,mediaLabel(k)]));
 function updateCountries(){
   const region=$('region').value;
   const codes=unique(projects.filter(p=>!region||p.continent===region).map(p=>p.iso2));
   options($('country'),'全部国家和地区',codes.map(c=>[c,countries.get(c)]).sort((a,b)=>cnSort(a[1],b[1])));
 }
 updateCountries();
-let selected=null,active='design',matches=[],chosen='detail',mediaType='';
+let selected=null,active='design',matches=[],chosen='detail',mediaType='',mediaFloor='',queryFloor='';
 const featured=['Kobe City Medical Center','Peking Union Medical College Hospital','Rush University Medical Center','Aarhus University Hospital','Butaro District Hospital','Fundación Santa Fe de Bogotá','Royal Adelaide Hospital'];
 const first=featured.map(prefix=>projects.find(p=>p.project_name.startsWith(prefix))).filter(Boolean);
 const sequence=unique([...first,...projects]);
@@ -408,13 +498,18 @@ function item(p){
 }
 function apply(){
   const expr=clean($('search').value.trim()).split(/\s+/).filter(Boolean);
+  const floorToken=expr.findIndex(t=>/^(?:b\d+f?|\d+(?:f|层|楼)|g|标准层|屋面)$/i.test(t));
+  queryFloor=floorToken===-1?'':floorKey(expr.splice(floorToken,1)[0]);
+  const mediaFilter=$('mediaFilter').value;
+  if(mediaFilter||queryFloor)active='media';
   const selectedRegion=$('region').value,cc=$('country').value,scope=$('scope').value;
   const drawingsOnly=$('drawing').checked,equip=$('equipment').checked,ops=$('running').checked;
   matches=sequence.filter(p=>{
     if((selectedRegion&&selectedRegion!==p.continent)||(cc&&cc!==p.iso2)||(scope&&p.scope!==scope))return false;
     const a=info(p);
     if(drawingsOnly&&!a.media.some(m=>drawings.has(m.media_type)))return false;
-    if(equip&&!a.facilities.some(f=>device.test(f.field)))return false;
+    if((mediaFilter||queryFloor)&&!a.media.some(m=>mediaMatches(m,mediaFilter)&&(!queryFloor||levels.get(m).includes(queryFloor))))return false;
+    if(equip&&!a.equipment_schedule.length&&!a.facilities.some(f=>device.test(f.field)))return false;
     if(ops&&!a.operations.length)return false;
     return expr.every(t=>searchIndex.get(p.project_id).includes(t));
   });
@@ -473,10 +568,13 @@ function display(){
   const links=el('div','tagline');
   links.append(link(p.source_url,'项目来源'));
   if(p.secondary_url)links.append(link(p.secondary_url,'补充资料'));
+  const a=info(p);
+  const archived=a.media.find(row=>archiveLink(row));
+  if(archived)links.append(localLink(archiveLink(archived,true),'医院资料索引 ↗'));
   entry(meta,'原始资料',links,'notes');
   $('intro').replaceChildren(top,name,el('p','original',p.project_name),metrics,meta);
-  const a=info(p);
-  mediaType='';
+  mediaType=$('mediaFilter').value;
+  mediaFloor=queryFloor;
   if(!a[active].length)active=keys.find(k=>a[k].length)||'sources';
   $('tabs').replaceChildren();
   for(const k of keys){
@@ -485,7 +583,7 @@ function display(){
     t.append(el('sup','',a[k].length));
     t.setAttribute('aria-pressed',String(active===k));
     t.addEventListener('click',()=>{
-      active=k;mediaType='';
+      active=k;
       for(const b of $('tabs').children)b.setAttribute('aria-pressed',String(k===b.dataset.table));
       const old=$('detail').scrollTop;
       records();
@@ -504,10 +602,123 @@ function head(terms){
   for(const t of terms)h.append(el('span','',t));
   return h;
 }
+function mediaRecord(row){
+  const card=el('div','reference media-card'),body=el('div','media-body');
+  const url=row.media_url||row.source_url,src=archiveLink(row);
+  const title=row.label||mediaLabel(row.media_type);
+  if(src&&imageFile.test(src)){
+    const preview=localLink(src,undefined,'preview');
+    const img=el('img');
+    img.loading='lazy';img.decoding='async';img.alt=title;
+    img.addEventListener('error',()=>preview.remove(),{once:true});
+    img.src=src;
+    preview.append(img);card.append(preview);
+  }
+  const caption=el('div','media-caption');
+  caption.append(el('span','status ok',mediaLabel(row.media_type)));
+  if(row.floor)caption.append(el('span','id','楼层 '+String(row.floor).replace(/[,，]/g,'、')));
+  if(row.page)caption.append(el('span','id','第 '+row.page+' 页'));
+  if(row.download_status==='open')caption.append(el('span','status ok','开放授权'));
+  else if(src)caption.append(el('span','status ok','本地存档'));
+  body.append(caption,src?localLink(src,title):link(url,title));
+  const meta=[row.period,row.basis==='url_metadata'?'按链接或文件名分类':'',row.notes_zh].filter(Boolean);
+  if(meta.length)body.append(el('span','small',meta.join(' · ')));
+  const details=[];
+  if(row.width&&row.height)details.push(row.width+' × '+row.height+' px');
+  if((src||row.download_status==='open')&&row.file_size>0){
+    const mb=Number(row.file_size)/1048576;
+    details.push(mb>=1?mb.toFixed(1)+' MB':Math.ceil(mb*1024)+' KB');
+  }
+  if(row.credit)details.push('署名 '+row.credit);
+  if(details.length||row.license){
+    const credits=el('div','small',details.join(' · '));
+    if(row.license){
+      if(details.length)credits.append(' · ');
+      credits.append(U(row.license_url)?link(row.license_url,row.license):row.license);
+    }
+    body.append(credits);
+  }
+  const links=el('div','media-links');
+  if(src)links.append(localLink(src,'打开本地文件 ↗','primary'));
+  const target=({gallery_item:'单图页',document:'原文档',asset:'原站文件',project_page:'项目页'})[row.locator]||'原站资料';
+  if(url)links.append(link(url,target));
+  if(row.source_url&&row.source_url!==url)links.append(link(row.source_url,'来源页'));
+  body.append(links);
+  if(!localEdition&&row.download_status==='open'&&row.public_path)
+    body.append(el('span','small','开放包内路径 · '+row.public_path));
+  card.append(body);
+  return card;
+}
+function mediaRecords(rows,panel){
+  const bar=el('div','media-tools');
+  const floors=unique(rows.flatMap(row=>levels.get(row))).sort(compareFloors);
+  if(floors.length){
+    const select=el('select');select.id='mediaFloor';select.setAttribute('aria-label','按本项目楼层筛选图纸影像');
+    options(select,'全部楼层',floors.map(v=>[v,v]));
+    select.value=mediaFloor;
+    select.addEventListener('change',()=>{
+      mediaFloor=select.value;
+      if(!rows.some(r=>mediaMatches(r,mediaType)&&(!mediaFloor||levels.get(r).includes(mediaFloor))))mediaType='';
+      records();$('mediaFloor').focus({preventScroll:true});
+    });
+    bar.append(select);
+  }
+  const hasOpen=rows.some(r=>r.download_status==='open');
+  const hint=el('div','small');
+  if(!localEdition&&hasOpen){
+    hint.append(link(openPackage,'下载 CC 原图包'),' · open-media-v1.1.0.zip');
+  }else if(localEdition){
+    const archived=rows.find(r=>archiveLink(r));
+    if(archived)hint.append(localLink(archiveLink(archived,true),'打开医院资料索引 ↗'));
+  }
+  if(hint.hasChildNodes())bar.append(hint);
+  if(bar.hasChildNodes())panel.append(bar);
+  const layer=mediaFloor?rows.filter(r=>levels.get(r).includes(mediaFloor)):rows;
+  const actions=el('div','subnav');
+  for(const k of ['',...mediaOptions]){
+    const n=layer.filter(r=>mediaMatches(r,k)).length;
+    if(!n)continue;
+    const b=el('button','',(k?mediaLabel(k):'全部')+' '+count(n));
+    b.setAttribute('aria-pressed',String(k===mediaType));
+    b.addEventListener('click',()=>{
+      mediaType=k;records();
+      panel.querySelector('.subnav [aria-pressed=true]')?.focus({preventScroll:true});
+    });
+    actions.append(b);
+  }
+  panel.append(actions);
+  for(const row of layer)if(mediaMatches(row,mediaType))panel.append(mediaRecord(row));
+  panel.append(el('p','hint',localEdition
+    ?'楼层按原图标记。院方导览用于寻路。已归档文件可离线打开，访问原站需联网。使用原图前请核对授权。'
+    :'楼层按原图标记。院方导览用于寻路。打开原站资料需联网。开放照片按各自许可使用，其他图像请向权利人核实授权。'));
+}
+function schedulePanel(rows){
+  const box=el('details','schedule');
+  box.append(el('summary','','设备规划清单 · '+count(rows.length)+' 项'));
+  const periods=unique(rows.map(r=>r.period).filter(Boolean)).join('、');
+  box.append(el('p','small',(periods?periods+' 年 · ':'')+'数量取自设计清单，不代表在用台数。“—”表示原表未列。'));
+  const scroll=el('div','scroll'),table=el('table'),head=table.createTHead().insertRow();
+  table.setAttribute('aria-label','按设备列出的规划数量');
+  for(const title of ['编号','设备名称','新增','移设','合计','出处']){
+    const th=el('th','',title);th.scope='col';head.append(th);
+  }
+  const body=table.createTBody();
+  for(const row of rows){
+    const tr=body.insertRow();
+    for(const k of ['item_code','equipment','new_qty','transfer_qty','planned_total'])
+      tr.insertCell().textContent=row[k]===''?'—':fmt(row[k]);
+    tr.insertCell().append(link(row.source_url,'原表'));
+  }
+  scroll.append(table);box.append(scroll);
+  return box;
+}
 function records(){
   const a=info(selected)[active],panel=$('records');
   panel.replaceChildren();
+  const schedule=info(selected).equipment_schedule;
+  if(active==='facilities'&&schedule.length)panel.append(schedulePanel(schedule));
   if(!a.length){
+    if(panel.hasChildNodes())return;
     panel.append(el('div','empty','此项目暂无'+titles[active]+'记录。'));
     return;
   }
@@ -526,25 +737,7 @@ function records(){
     return;
   }
   if(active==='media'){
-    const actions=el('div','subnav');
-    for(const k of ['',...unique(a.map(r=>r.media_type))]){
-      const b=el('button','',(k?label(k):'全部')+' '+(k?a.filter(r=>r.media_type===k).length:a.length));
-      b.setAttribute('aria-pressed',String(k===mediaType));
-      b.addEventListener('click',()=>{mediaType=k;records()});
-      actions.append(b);
-    }
-    panel.append(actions);
-    for(const row of a.filter(r=>!mediaType||r.media_type===mediaType)){
-      const line=el('div','reference'),ref=el('div');
-      const url=row.media_url||row.source_url;
-      ref.append(link(url,row.label||label(row.media_type)));
-      ref.append(el('span','small',[label(row.media_type),row.period,row.basis==='url_metadata'?'按链接或文件名分类':null,row.notes_zh].filter(Boolean).join(' · ')));
-      const target=row.locator==='gallery_item'?'单图页':row.locator==='document'?'文档':'项目页';
-      const right=el('div','status ok',target);
-      if(url!==row.source_url&&row.source_url)right.append(el('br'),link(row.source_url,'原页'));
-      line.append(ref,right);panel.append(line);
-    }
-    panel.append(el('p','hint','仅提供图纸及影像的原站入口。打开链接需联网，使用原图前请核对授权。'));
+    mediaRecords(a,panel);
     return;
   }
   panel.append(head(['字段','记录值','时期','出处']));
@@ -578,7 +771,7 @@ function exportCSV(){
 $('filters').addEventListener('submit',e=>{e.preventDefault();switchPane('index')});
 $('search').addEventListener('input',()=>{switchPane('index');apply()});
 $('region').addEventListener('change',updateCountries);
-for(const id of ['region','country','scope','drawing','equipment','running','order'])
+for(const id of ['region','country','scope','mediaFilter','drawing','equipment','running','order'])
   $(id).addEventListener('change',()=>{switchPane('index');apply()});
 $('resetButton').addEventListener('click',()=>{switchPane('index');reset()});
 $('clear').addEventListener('click',()=>{switchPane('detail');reset()});

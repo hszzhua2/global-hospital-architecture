@@ -12,6 +12,18 @@ GW-2AF9A8EC,nurses,57,人,2011,开院时,https://www.panapress.com/Hospital-Mili
 KE-60301973,daily_outpatient_visits,1000,人次,,日均超1000人次，下限,https://pharosarchitects.co.ke/portfolio/st-marys-hospital-nairobi/
 KE-60301973,monthly_deliveries,900,例次,,月均超900例，下限,https://pharosarchitects.co.ke/portfolio/st-marys-hospital-nairobi/
 KE-60301973,monthly_dialysis_sessions,200,,2025,每月超过200次，取下限,https://stmmh.co.ke/nairobi/about-us/
+LS-31338B89,annual_admissions,24591,人次,FY2012,世行报告表3.7，QMMH及附属诊所合计,https://documents1.worldbank.org/curated/en/311321517929746662/pdf/Lesotho-public-health-sector-expenditure-review.pdf#page=78
+LS-31338B89,annual_admissions,25848,人次,FY2013,世行报告表3.7，QMMH及附属诊所合计,https://documents1.worldbank.org/curated/en/311321517929746662/pdf/Lesotho-public-health-sector-expenditure-review.pdf#page=78
+LS-31338B89,annual_admissions,24638,人次,FY2014,世行报告表3.7，QMMH及附属诊所合计,https://documents1.worldbank.org/curated/en/311321517929746662/pdf/Lesotho-public-health-sector-expenditure-review.pdf#page=78
+MU-F3BDF7FD,annual_visits,1826849,人次,2023,Victoria医院全院，毛里求斯卫生部统计年报，总到访,https://health.govmu.org/health/wp-content/uploads/2025/04/Government-Health-Services-Statistics-Report-2023.pdf#page=93
+MU-F3BDF7FD,annual_emergency_visits,142618,人次,2023,Victoria医院全院，毛里求斯卫生部统计年报,https://health.govmu.org/health/wp-content/uploads/2025/04/Government-Health-Services-Statistics-Report-2023.pdf#page=93
+MU-F3BDF7FD,unsorted_opd,164628,人次,2023,Victoria医院全院，毛里求斯卫生部统计年报，非分科门诊,https://health.govmu.org/health/wp-content/uploads/2025/04/Government-Health-Services-Statistics-Report-2023.pdf#page=93
+MU-F3BDF7FD,annual_visits,1913909,人次,2024,Victoria医院全院，毛里求斯卫生部统计年报，总到访,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_emergency_visits,130428,人次,2024,Victoria医院全院，毛里求斯卫生部统计年报,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,unsorted_opd,181361,人次,2024,Victoria医院全院，毛里求斯卫生部统计年报，非分科门诊,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,specialty_opd,217146,人次,2024,Victoria医院全院，毛里求斯卫生部统计年报，分科门诊,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,specialty_opd_sessions,6251,场,2024,Victoria医院全院，毛里求斯卫生部统计年报，分科门诊,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,no_show_pct,19.6,%,2024,Victoria医院全院，毛里求斯卫生部统计年报，分科门诊,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
 MZ-5C03865D,annual_operating_budget_estimate,200000000,,2021,管理层估算年运转所需莫桑比克梅蒂卡尔，非实际开支,https://opais.co.mz/hospital-central-da-zambezia-precisa-de-200-milhoes-de-meticais-para-funcionar-em-pleno/
 RW-B2451C97,annual_patients,33000,,2023,扩建后报道每年超过33000名患者，取下限,https://www.pih.org/article/butaro-hospital-completes-expansion-project-becomes-teaching-hospital?language=en
 RW-B2451C97,new_oncology_patients,1770,,2019,肿瘤病区新患者，非全院,https://www.pih.org/article/butaro-hospital-completes-expansion-project-becomes-teaching-hospital?language=en
@@ -21,6 +33,7 @@ SO-071D8536,annual_inpatients,7452,人次,2023,土耳其卫生部2023年报第16
 SO-071D8536,annual_surgeries,8365,例次,2023,,https://khgmickontrol.saglik.gov.tr/Home/ViewFileDuyuru/c0be471f-fe44-4b42-a557-a43b229d0cac#page=162
 SO-071D8536,annual_emergency_visits,23922,人次,2023,,https://khgmickontrol.saglik.gov.tr/Home/ViewFileDuyuru/c0be471f-fe44-4b42-a557-a43b229d0cac#page=162
 SO-071D8536,staff_count,1024,人,2023,,https://khgmickontrol.saglik.gov.tr/Home/ViewFileDuyuru/c0be471f-fe44-4b42-a557-a43b229d0cac#page=162
+ZA-8D6F0058,annual_emergency_visits,45000,人次,2024,西开普省议会调研报告3.8，急诊中心,https://www.wcpp.gov.za/sites/default/files/ATC%2015-%2028%20February%202025%20E.pdf#page=3
 SD-C02635A6,staff_count,367,人,2019,土耳其人员53人，苏丹人员314人,https://tika.gov.tr/wp-content/uploads/sayfa/publication/2019/TurkiyeKalkinma2019WebENG.pdf#page=34
 ST-7AE410B1,annual_maternity_admissions,3099,,2024,产科入院人次,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=38
 ST-7AE410B1,maternity_length_of_stay_days,8.3,天,2024,产科平均住院日,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=38
@@ -34,11 +47,66 @@ UG-565EC00B,daily_outpatient_visits,500,人次,2020,日均超过500人次，下�
 ZM-C351E8F7,annual_cesareans,384,,2018,,https://www2.jica.go.jp/en/evaluation/pdf/2019_1360040_4_f.pdf#page=2
 ZM-05B3D00D,annual_cesareans,203,,2018,,https://www2.jica.go.jp/en/evaluation/pdf/2019_1360040_4_f.pdf#page=2
 ZM-05B3D00D,annual_surgical_inpatients,1670,,2018,新成人外科病房,https://www2.jica.go.jp/en/evaluation/pdf/2019_1360040_4_f.pdf#page=3
+AF-546BE70A,annual_outpatient_visits,93770,人次,2026-06-01通告前一年,阿富汗卫生部通告，统计过去一年，未注明精确起止日,https://www.moph.gov.af/en/mohammad-ali-jinnah-specialized-and-tertiary-hospital-performs-more-5500-successful-surgeries-and
+AF-546BE70A,annual_inpatients,9963,人次,2026-06-01通告前一年,阿富汗卫生部通告，统计过去一年，未注明精确起止日,https://www.moph.gov.af/en/mohammad-ali-jinnah-specialized-and-tertiary-hospital-performs-more-5500-successful-surgeries-and
+AF-546BE70A,annual_surgeries,5513,例次,2026-06-01通告前一年,阿富汗卫生部通告，统计过去一年，未注明精确起止日，成功开展的手术,https://www.moph.gov.af/en/mohammad-ali-jinnah-specialized-and-tertiary-hospital-performs-more-5500-successful-surgeries-and
+AF-546BE70A,annual_major_surgeries,4661,例次,2026-06-01通告前一年,阿富汗卫生部通告，统计过去一年，未注明精确起止日,https://www.moph.gov.af/en/mohammad-ali-jinnah-specialized-and-tertiary-hospital-performs-more-5500-successful-surgeries-and
+AF-546BE70A,annual_minor_surgeries,852,例次,2026-06-01通告前一年,阿富汗卫生部通告，统计过去一年，未注明精确起止日,https://www.moph.gov.af/en/mohammad-ali-jinnah-specialized-and-tertiary-hospital-performs-more-5500-successful-surgeries-and
+BN-609FFD11,operating_beds,772,张,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_emergency_visits,139604,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_specialist_clinic_events,279002,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_outpatient_emergency_visits,418606,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列，含急诊及专科,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_admissions,32976,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_discharges,32985,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列，含死亡,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,inpatient_days,173436,床日,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,annual_day_patients,10482,人次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,daily_inpatients,474,人,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,occupancy_pct,61,%,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,average_stay_days,5.3,天,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,bed_turnover,43,次,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,average_turnover_interval_days,3.3,天,2016,文莱卫生部《Health Information Booklet 2016》第20页，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2016.pdf#page=21
+BN-609FFD11,operating_beds,761,张,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_emergency_visits,120311,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_specialist_clinic_events,267373,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_outpatient_emergency_visits,387684,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列，含急诊及专科,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_admissions,30571,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_discharges,30514,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列，含死亡,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,inpatient_days,165044,床日,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,annual_day_patients,10785,人次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,daily_inpatients,452,人,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,occupancy_pct,59,%,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,average_stay_days,5.4,天,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,bed_turnover,40,次,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,average_turnover_interval_days,3.7,天,2015,文莱卫生部《Health Information Booklet 2015》，RIPAS 医院列,https://www.moh.gov.bn/Downloadables/HIB2015%20-%2028092016.pdf#page=25
+BN-609FFD11,operating_beds,607,张,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,annual_emergency_visits,118397,人次,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,annual_specialist_clinic_events,257814,人次,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,annual_admissions,32292,人次,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,annual_discharges,32201,人次,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列，含死亡,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,inpatient_days,163913,床日,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,daily_inpatients,448,人,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,occupancy_pct,74,%,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,average_stay_days,5.1,天,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,bed_turnover,53,次,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+BN-609FFD11,average_turnover_interval_days,1.8,天,2012,文莱卫生部《Health Information Booklet 2012》，RIPAS 医院列,https://www.moh.gov.bn/SiteCollectionDocuments/Health%20Indicator%20Booklet/HIB_2012.pdf#page=40
+KH-B8B44AD3,cumulative_visits,20000,人次,截至2023-09,考斯玛中柬友谊医院，仅中医门诊援柬医疗队，原文近2万人次,https://www.nhc.gov.cn/gjhzs/c100288/202311/941d8604aa474c848b29589208416dc9.shtml
 CN-F5CEF145,cumulative_visits,17000000,人次,2016–2020,全院门急诊人次，超过此值,https://www.pumch.cn/detail/24598.html
 CN-F5CEF145,cumulative_admissions,500000,,2016–2020,全院住院患者，超过此值,https://www.pumch.cn/detail/24598.html
 CN-F5CEF145,cumulative_surgeries,250000,例次,2016–2020,全院，超过此值,https://www.pumch.cn/detail/24598.html
 CN-3B9F497F,annual_outpatient_visits,340000,人次,2024–2025,运营首年，约数,https://www.peopleapp.com/column/30049497574-500006344662
 CN-20D25EEE,operating_beds,1000,张,,一期开放,https://hfhospital.boe.com/hospitalOverview/overview
+CN-72F41183,annual_outpatient_emergency_visits,3880500,人次,2020,扩建前医院全院背景，含多个院区，门急诊合计,https://www.qiluhospital.com/uploadfile/2021/0722/20210722213921313.pdf#page=1
+CN-72F41183,annual_discharges,199800,人次,2020,扩建前医院全院背景，含多个院区,https://www.qiluhospital.com/uploadfile/2021/0722/20210722213921313.pdf#page=1
+CN-72F41183,annual_surgeries,89600,台次,2020,扩建前医院全院背景，含多个院区,https://www.qiluhospital.com/uploadfile/2021/0722/20210722213921313.pdf#page=1
+CN-1FAA6898,annual_outpatient_visits,3147000,人次,2023,扩建前深圳市人民医院全院统计，含龙华和其他院区，原报告按万计数,https://wjw.sz.gov.cn/attachment/1/1454/1454228/11350460.pdf#page=2
+CN-1FAA6898,annual_emergency_visits,493000,人次,2023,扩建前深圳市人民医院全院统计，含龙华和其他院区，原报告按万计数,https://wjw.sz.gov.cn/attachment/1/1454/1454228/11350460.pdf#page=2
+CN-1FAA6898,annual_discharges,143000,人次,2023,扩建前深圳市人民医院全院统计，含龙华和其他院区，原报告按万计数,https://wjw.sz.gov.cn/attachment/1/1454/1454228/11350460.pdf#page=2
+CN-1FAA6898,surgeries_and_procedures,108000,次,2023,扩建前深圳市人民医院全院统计，含龙华和其他院区，原报告按万计数,https://wjw.sz.gov.cn/attachment/1/1454/1454228/11350460.pdf#page=2
+CN-CA11A1A9,operating_beds,233,张,2025-02,雄安宣武医院一期，2月25日通报,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
+CN-CA11A1A9,cumulative_visits,230000,人次,2023-10至2025-02,一期自开诊至2月25日通报累计，门急诊合计，超过此值,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
+CN-CA11A1A9,cumulative_inpatients,3794,人次,2023-10至2025-02,一期自开诊至2月25日通报累计,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
+CN-CA11A1A9,cumulative_surgeries,2707,台,2023-10至2025-02,一期自开诊至2月25日通报累计,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
+CN-CA11A1A9,cumulative_grade_iv_surgeries,778,台,2023-10至2025-02,一期自开诊至2月25日通报累计，已计入手术总量,https://wjw.beijing.gov.cn/xwzx_20031/mtjj/202502/t20250227_4020596.html
 CY-C2C09B64,annual_inpatients,25000,人次,,医院院长介绍的年服务量，未标年份,https://www.shso.org.cy/en/greeting/geniko-nosokomeio-lefkosias/
 CY-C2C09B64,annual_outpatient_visits,250000,人次,,医院院长介绍的年服务量，未标年份,https://www.shso.org.cy/en/greeting/geniko-nosokomeio-lefkosias/
 CY-C2C09B64,annual_surgeries,7500,例次,,医院院长介绍的年服务量，未标年份,https://www.shso.org.cy/en/greeting/geniko-nosokomeio-lefkosias/
@@ -53,6 +121,18 @@ HK-7022C26A,ed_triage_2,1414,人次,FY2023 Q1–Q3,危急，截至2023-12-31,htt
 HK-7022C26A,ed_triage_3,17437,人次,FY2023 Q1–Q3,紧急，截至2023-12-31,https://www.healthbureau.gov.hk/download/legco/replies/240417_sfc/hhb-c.pdf#page=11
 HK-7022C26A,ed_triage_4,61791,人次,FY2023 Q1–Q3,次紧急，截至2023-12-31,https://www.healthbureau.gov.hk/download/legco/replies/240417_sfc/hhb-c.pdf#page=11
 HK-7022C26A,ed_triage_5,9866,人次,FY2023 Q1–Q3,非紧急，截至2023-12-31,https://www.healthbureau.gov.hk/download/legco/replies/240417_sfc/hhb-c.pdf#page=11
+IN-0F595BBB,annual_outpatient_visits,20474,人次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+IN-0F595BBB,annual_admissions,1391,人次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+IN-0F595BBB,annual_surgeries,1359,例次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+IN-0F595BBB,annual_deliveries,50,例次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+IN-0F595BBB,annual_dialysis,3434,次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+IN-0F595BBB,annual_cataract_surgeries,747,例次,2024–25,JSW 集团财年报告，Dolvi 的 JSMSH 单院数据，已计入手术总量,https://www.jsw.in/wp-content/uploads/2025/09/JSWSL-AR-Integrated-2024-25.pdf#page=92
+JP-08373ECC,annual_surgeries,9016,例次,FY2024,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
+JP-08373ECC,annual_anesthesiology_cases,6372,例次,FY2024,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
+JP-08373ECC,annual_cesareans,52,例次,FY2024,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
+JP-08373ECC,annual_surgeries,9296,例次,FY2025,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
+JP-08373ECC,annual_anesthesiology_cases,6556,例次,FY2025,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
+JP-08373ECC,annual_cesareans,51,例次,FY2025,播磨姬路综合医疗中心麻醉科年报，麻醉科管理病例不等于全麻例数,https://hgmc.hyogo.jp/data/media/harima-hp/page/medical/nenpou/03/202610_vol03.pdf#page=72
 JP-D259E389,annual_admissions,21610,人次,FY2025,令和7年度新入院,https://chuo.kcho.jp/about/clinical.html
 JP-D259E389,annual_discharges,21452,人次,FY2025,,https://chuo.kcho.jp/about/clinical.html
 JP-D259E389,occupancy_pct,89.1,%,FY2025,,https://chuo.kcho.jp/about/clinical.html
@@ -68,12 +148,65 @@ JP-D259E389,daily_ct_exams,200,例次,,日均约数,https://chuo.kcho.jp/departm
 JP-D259E389,daily_mri_exams,90,例次,,日均约数,https://chuo.kcho.jp/department/radiology.html
 JP-D259E389,operating_beds,768,张,FY2025,一般750张、感染10张、精神科合并躯体疾病8张,https://chuo.kcho.jp/about/clinical.html
 JP-D259E389,daily_inpatients,668,,FY2025,,https://chuo.kcho.jp/about/clinical.html
+JP-C73C9081,annual_outpatient_visits,639871,人次,FY2025,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_new_outpatients,59793,人次,FY2025,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_repeat_outpatients,580078,人次,FY2025,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,daily_outpatient_visits,2580,人次,FY2025,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_admissions,27641,人次,FY2025,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_discharges,27532,人次,FY2025,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,inpatient_days,316599,人日,FY2025,北里大学医院全院住院临床指标，每日零时普查加总,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,average_stay_days,11.5,天,FY2025,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,occupancy_pct,79.6,%,FY2025,北里大学医院全院住院临床指标，病床利用率,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,bed_turnover,32,次,FY2025,北里大学医院全院住院临床指标，年度日数除以平均住院日,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_outpatient_visits,651825,人次,FY2024,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_new_outpatients,60970,人次,FY2024,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_repeat_outpatients,590855,人次,FY2024,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,daily_outpatient_visits,2414,人次,FY2024,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_admissions,27456,人次,FY2024,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_discharges,27466,人次,FY2024,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,inpatient_days,322827,人日,FY2024,北里大学医院全院住院临床指标，每日零时普查加总,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,average_stay_days,11.8,天,FY2024,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,occupancy_pct,78.3,%,FY2024,北里大学医院全院住院临床指标，病床利用率,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,bed_turnover,31,次,FY2024,北里大学医院全院住院临床指标，年度日数除以平均住院日,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_outpatient_visits,647953,人次,FY2023,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_new_outpatients,59871,人次,FY2023,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_repeat_outpatients,588082,人次,FY2023,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,daily_outpatient_visits,2409,人次,FY2023,北里大学医院全院门诊临床指标，初诊按原表初診口径,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-1.html
+JP-C73C9081,annual_admissions,26590,人次,FY2023,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_discharges,26639,人次,FY2023,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,inpatient_days,325027,人日,FY2023,北里大学医院全院住院临床指标，每日零时普查加总,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,average_stay_days,12.2,天,FY2023,北里大学医院全院住院临床指标,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,occupancy_pct,78.6,%,FY2023,北里大学医院全院住院临床指标，病床利用率,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,bed_turnover,30,次,FY2023,北里大学医院全院住院临床指标，年度日数除以平均住院日,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci01-3.html?style=white
+JP-C73C9081,annual_surgeries,15017,例次,FY2025,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-C73C9081,robotic_surgeries,503,例次,FY2025,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-C73C9081,annual_surgeries,14868,例次,FY2024,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-C73C9081,robotic_surgeries,493,例次,FY2024,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-C73C9081,annual_surgeries,14279,例次,FY2023,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-C73C9081,robotic_surgeries,483,例次,FY2023,北里大学医院综合手术中心，中央手术部及门诊手术部合计，含达芬奇手术,https://www.kitasato-u.ac.jp/khp/hospital/result/clinical_indicator/data/ci03-5.html
+JP-36A5F5BE,annual_deliveries,685,例次,2023,土浦协同医院妇产科培训计划，按自然年统计，仅本院行,https://www.tkgh.jp/cms/wp-content/uploads/2024/10/%E5%A9%A6%E4%BA%BA%E7%A7%91%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E5%86%8A%E5%AD%90_20241017.pdf#page=10
+JP-36A5F5BE,annual_benign_gyn_surgeries,290,例次,2023,土浦协同医院妇产科培训计划，按自然年统计，仅本院行,https://www.tkgh.jp/cms/wp-content/uploads/2024/10/%E5%A9%A6%E4%BA%BA%E7%A7%91%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E5%86%8A%E5%AD%90_20241017.pdf#page=10
+LA-EE02D373,annual_patients,220000,人次,2025,2026年6月政府网站报道引院方数据，玛霍索医院全院上年度就诊人次，约数,https://english.henan.gov.cn/2026/06-03/3361971.html
+MO-BE4A3674,staff_count,686,人,2025-10-31,澳门特区立法会文件，工作人员不含另列的28名培训学员,https://www.al.gov.mo/uploads/attachment/2025-12/63908693a330bdad22.pdf#page=95
+MO-BE4A3674,annual_specialist_clinic_events,1623,人次,2024,澳门协和医院2024年9月正式运营，首年非完整年,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
+MO-BE4A3674,annual_radiology_exams,2320,人次,2024,澳门协和医院2024年9月正式运营，首年非完整年,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
+MO-BE4A3674,annual_radiotherapy_visits,116,人次,2024,澳门协和医院2024年9月正式运营，首年非完整年,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
+MO-BE4A3674,annual_staff_joined,248,人,2024,澳门协和医院2024年9月正式运营，首年非完整年，包括北京协和医院派出专家,https://www.gcs.gov.mo/f/F25IccJt7N/zh-hant/i#page=4
+NP-F48FE157,annual_outpatient_visits,51531,人次,2020–21,运营方NHN年报第7页，Bayalpata 医院患者服务分类,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_emergency_visits,7583,人次,2020–21,运营方NHN年报第7页，Bayalpata 医院患者服务分类,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_inpatients,2584,人次,2020–21,运营方NHN年报第7页，Bayalpata 医院患者服务分类,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_deliveries,1431,例次,2016–17,运营方NHN年报第7页，Bayalpata 医院分娩量财年柱状图,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_deliveries,1614,例次,2017–18,运营方NHN年报第7页，Bayalpata 医院分娩量财年柱状图,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_deliveries,1813,例次,2018–19,运营方NHN年报第7页，Bayalpata 医院分娩量财年柱状图,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_deliveries,1838,例次,2019–20,运营方NHN年报第7页，Bayalpata 医院分娩量财年柱状图,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
+NP-F48FE157,annual_deliveries,684,例次,2020–21,运营方NHN年报第7页，Bayalpata 医院分娩量财年柱状图,https://nyayahealthnepal.org/wp-content/uploads/2025/10/NHN-Annual-Report-2021.pdf#page=7
 PK-90D23491,annual_inpatients,50000,人次,,超过此值，未给统计年,https://www.payette.com/project/aku_mp_ms/
 PK-90D23491,annual_outpatient_visits,600000,人次,,约数，未给统计年,https://www.payette.com/project/aku_mp_ms/
 PS-0D42EE7F,annual_patients,50000,,,下限，年份未列,https://www.iah.ps/about/facts-figures
 PS-0D42EE7F,annual_surgeries,10000,例次,,下限，年份未列,https://www.iah.ps/about/facts-figures
 PS-0D42EE7F,staff_count,500,人,,下限,https://www.iah.ps/about/facts-figures
 PS-0D42EE7F,specialist_physicians,100,人,,下限,https://www.iah.ps/about/facts-figures
+PH-36804FE0,cumulative_robotic_surgeries,1898,台次,截至2024-05-02,环球城院区第1898例机器人手术，含首例达芬奇Xi手术,https://www.stlukes.com.ph/news-and-events/news-and-press-release/st-lukes-medical-center-marks-history-with-the-first-da-vinci-xi-robotic-assisted-surgery-in-the-philippines
 QA-46BAB7C8,annual_outpatient_visits,9811,人次,2012,启用首年,https://www.hamad.qa/EN/Our-Publications/Annual-Reports/Annual%20Report%202016/en/pdf/HMC_Download_Full_Report_13.pdf#page=45
 QA-46BAB7C8,annual_admissions,994,人次,2012,启用首年,https://www.hamad.qa/EN/Our-Publications/Annual-Reports/Annual%20Report%202016/en/pdf/HMC_Download_Full_Report_13.pdf#page=45
 QA-46BAB7C8,annual_emergency_visits,48127,人次,2012,启用首年,https://www.hamad.qa/EN/Our-Publications/Annual-Reports/Annual%20Report%202016/en/pdf/HMC_Download_Full_Report_13.pdf#page=45
@@ -91,10 +224,47 @@ SG-4FC004C9,annual_emergency_visits,133980,人次,FY2018,,https://www.ktph.com.s
 SG-4FC004C9,annual_surgeries,51234,例次,FY2018,,https://www.ktph.com.sg/aboutus/Lists/Publication/Attachments/2/Yishun%20Health%20Annual%20Report%202018-2019.pdf#page=93
 SG-4FC004C9,day_surgeries,33810,例次,FY2018,,https://www.ktph.com.sg/aboutus/Lists/Publication/Attachments/2/Yishun%20Health%20Annual%20Report%202018-2019.pdf#page=93
 SG-4FC004C9,inpatient_surgeries,17424,例次,FY2018,,https://www.ktph.com.sg/aboutus/Lists/Publication/Attachments/2/Yishun%20Health%20Annual%20Report%202018-2019.pdf#page=93
-KR-072489FB,daily_outpatient_visits,11377,人次,,院方日均人次，未列年份,https://eng.amc.seoul.kr/gb/lang/about/contents/introduction.do
-KR-072489FB,annual_inpatients,654536,人次,,原文 Inpatients，不等于新入院人数,https://eng.amc.seoul.kr/gb/lang/about/contents/introduction.do
-KR-072489FB,annual_emergency_visits,72694,人次,,未列年份,https://eng.amc.seoul.kr/gb/lang/about/contents/introduction.do
+SG-C29AABFD,annual_ed_65plus,34225,人次,2022-05至2023-04,新加坡黄廷方综合医院急诊，限65岁及以上；陈笃生医院存档的院方引述,https://www.ttsh.com.sg/About-TTSH/TTSH-News/Documents/ST1Jun2023PageA6.pdf#page=1
+SG-9BABDE27,cumulative_photon_ct_exams,1800,例次,2024-11至2025-04-23,盛港综合医院新光子计数CT设备成功检查例数，超过此数,https://www.skh.com.sg/news/announcements/skh-introduces-photon-counting-ct-scanner
+KR-66A5594B,cumulative_robotic_surgeries,10000,例次,截至2023-12-18,盆唐首尔大学医院媒体报道存档，限泌尿外科全科，非新馆单体，已突破此数,https://snubh.org/intro/news/newsList.do?cPage=95
+KR-072489FB,daily_outpatient_visits,11377,人次,2025,院方2025年全院统计。,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,654536,人次,2025,院方2025年全院统计。原文 Inpatients，勿等同新入院人数。,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,72694,人次,2025,院方2025年全院统计。,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,52838,例次,2025,首尔峨山医院院方统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,12279,人次,2018,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,11885,人次,2019,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,11680,人次,2020,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,13631,人次,2021,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,13857,人次,2022,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,13260,人次,2023,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,daily_outpatient_visits,11402,人次,2024,首尔峨山医院院方历年统计,https://amccp.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,940328,人次,2018,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,120776,人次,2018,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,65599,例次,2018,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,927377,人次,2019,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,119804,人次,2019,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,67228,例次,2019,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,879772,人次,2020,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,93966,人次,2020,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,66838,例次,2020,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,919339,人次,2021,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,101249,人次,2021,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,71844,例次,2021,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,909113,人次,2022,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,105491,人次,2022,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,69542,例次,2022,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,926794,人次,2023,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,117716,人次,2023,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,70892,例次,2023,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_inpatients,624447,人次,2024,首尔峨山医院全院历年统计，原文재원환자수，非新入院人数,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_emergency_visits,74598,人次,2024,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,annual_surgeries,47460,例次,2024,首尔峨山医院全院历年统计,https://ent.amc.seoul.kr/asan/hospitalinfo/review/status.do
+KR-072489FB,cumulative_robotic_surgeries,3000,例次,2011至2022-11,首尔峨山医院仅妇产科，院方2023年2月通报累计3000例,https://news.amc.seoul.kr/news/con/detail.do?cntId=6103
 SY-CB6E049E,cumulative_visits,660868,人次,截至2026-12,报道所述阶段累计，起点未给出具体日期,https://sana.sy/en/health/2370940/
+TW-513B12DB,annual_outpatient_visits,1055835,人次,2021,立法院表1，新竹台大分院合并实际数，含其他院区,https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=46540&pid=233881
+TW-513B12DB,inpatient_days,274955,人日,2021,立法院表1，新竹台大分院合并实际数，含其他院区,https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=46540&pid=233881
+TW-513B12DB,annual_outpatient_visits,1164421,人次,2022,立法院表1，新竹台大分院合并实际数，含其他院区,https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=46540&pid=233881
+TW-513B12DB,inpatient_days,289053,人日,2022,立法院表1，新竹台大分院合并实际数，含其他院区,https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=46540&pid=233881
 TL-E7223764,staff_count,227,人,2017,启用时,https://timor-leste.gov.tl/?lang=en&p=17211
 TL-E7223764,nurses,98,人,2017,,https://timor-leste.gov.tl/?lang=en&p=17211
 TL-E7223764,midwives,22,,2017,,https://timor-leste.gov.tl/?lang=en&p=17211
@@ -105,6 +275,10 @@ AE-5AEAFC6C,annual_admissions,14593,人次,2024,,https://www.clevelandclinicabud
 AE-5AEAFC6C,surgeries_and_procedures,26275,例次,2024,手术与操作合计,https://www.clevelandclinicabudhabi.ae/-/media/ccad/reports/ccad_state-of-the-clininc-2024_en-v07_compressed.pdf#page=19
 AE-5AEAFC6C,annual_emergency_visits,61640,人次,2024,,https://www.clevelandclinicabudhabi.ae/-/media/ccad/reports/ccad_state-of-the-clininc-2024_en-v07_compressed.pdf#page=19
 AE-5AEAFC6C,same_day_appointments,286040,,2024,,https://www.clevelandclinicabudhabi.ae/-/media/ccad/reports/ccad_state-of-the-clininc-2024_en-v07_compressed.pdf#page=19
+AE-5AEAFC6C,cumulative_robotic_surgeries,3157,台次,2015至2026-12-23,阿布扎比医院自启动机器人手术项目至通告,https://www.clevelandclinicabudhabi.ae/en/media-center/news/over-3000-robotic-surgeries-completed-at-ccad
+AE-5AEAFC6C,cumulative_visits,6800000,人次,2015至2025-03-13,阿布扎比医院开院十周年通告，自开院累计，均为约数或下限，超过此值,https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-marks-10th-anniversary-of-healthcare-transformation-and-innovation-in-complex-care
+AE-5AEAFC6C,cumulative_surgeries,175000,台次,2015至2025-03-13,阿布扎比医院开院十周年通告，自开院累计，均为约数或下限，超过此值,https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-marks-10th-anniversary-of-healthcare-transformation-and-innovation-in-complex-care
+AE-5AEAFC6C,cumulative_transplants,800,例,2015至2025-03-13,阿布扎比医院开院十周年通告，自开院累计，均为约数或下限，超过此值,https://www.clevelandclinicabudhabi.ae/en/media-center/news/ccad-marks-10th-anniversary-of-healthcare-transformation-and-innovation-in-complex-care
 AL-4B291F8A,staff_count,612,人,2023,开院公告人员规划，含支持岗位,https://abcnews.al/new-central-hospital-in-qsut-rama-manastirliu-a-new-beginning-for-health-system/
 AL-4B291F8A,annual_outpatient_visits,562397,人次,2024,QSUT全院专科门诊量，报道引述阿尔巴尼亚强制医疗保险基金,https://vna.al/spitale-me-fasada-luksoze-por-pa-mjeke-miliona-euro-investime-ne-rrethe-qytetaret-dynden-ne-qsut
 AD-DADA8194,occupancy_pct,81.4,%,,常规住院床位，未列统计期,https://saas.ad/fitxa-tecnica
@@ -121,6 +295,7 @@ HR-5545A913,annual_surgeries,17678,例次,2023,全院手术量,https://www.obpul
 HR-5545A913,annual_discharges,18329,人次,2023,全院出院患者,https://www.obpula.hr/wp-content/uploads/2025/02/3-Financijski-plan-OB-Pula-za-2025.-godinu-sa-projekcijama-za-2026.-i-2027.-godinu.pdf#page=4
 HR-5545A913,staff_count,1349,人,2024,10月31日在职人员，含1046名卫生专业人员,https://www.obpula.hr/wp-content/uploads/2025/02/3-Financijski-plan-OB-Pula-za-2025.-godinu-sa-projekcijama-za-2026.-i-2027.-godinu.pdf#page=4
 HR-5545A913,annual_deliveries,1226,例次,2025,全院年度分娩次数,https://www.obpula.hr/wp-content/uploads/2026/04/Odluka_UV_uz_Analizu_izvrsenja_financijskog_plana_OB_Pula_2025-1_compressed.pdf#page=29
+CZ-D675A0C3,cumulative_births,600,人,2026-01-01/2026-09-30,纳霍德医院产科，年初至9月30日达到第600名新生儿的里程碑,https://www.nemocnicenachod.cz/cs/v-nasi-porodnici-se-narodilo-600-miminko?listId=1
 DK-F5B92F58,annual_admissions,81446,人次,2025,全院,https://www.en.auh.dk/About-the-Hospital/Data-and-Facts/
 DK-F5B92F58,annual_outpatient_visits,1266779,人次,2025,全院,https://www.en.auh.dk/About-the-Hospital/Data-and-Facts/
 DK-F5B92F58,average_stay_days,3.0,天,2025,全院,https://www.en.auh.dk/About-the-Hospital/Data-and-Facts/
@@ -153,9 +328,39 @@ IE-F5541616,annual_discharges,29914,人次,2024,全院住院患者出院人次,h
 IE-F5541616,annual_radiology_exams,230106,例次,2024,全院,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=4
 IE-F5541616,inpatient_days,254810,床日,2024,全院,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=4
 IE-F5541616,annual_day_procedures,84581,,2024,全院,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=4
+IE-F5541616,annual_radiology_exams,221463,次,2023,都柏林Mater医院放射科2024年报上年对照数,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,radiology_referrals,233712,次,2023,都柏林Mater医院放射科2024年报上年对照数，转诊申请,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,ed_unscheduled_radiology,66652,次,2023,都柏林Mater医院放射科2024年报上年对照数，急诊,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,inpatient_unscheduled_radiology,61933,次,2023,都柏林Mater医院放射科2024年报上年对照数，住院,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,annual_mri_exams,4219,次,2023,都柏林Mater医院放射科2024年报上年对照数，延时服务章节MRI统计口径,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,radiology_referrals,240924,次,2024,都柏林Mater医院放射科2024年报，转诊申请,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,ed_unscheduled_radiology,70196,次,2024,都柏林Mater医院放射科2024年报，急诊,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,inpatient_unscheduled_radiology,67103,次,2024,都柏林Mater医院放射科2024年报，住院,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,annual_mri_exams,4032,次,2024,都柏林Mater医院放射科2024年报，延时服务章节MRI统计口径,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,outpatient_ct_exams,6726,次,2024,都柏林Mater医院放射科2024年报，门诊CT日间6060、延时666,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,extended_mri_exams,266,次,2024-09/2024-12,都柏林Mater医院放射科延时服务启动至年底，为全年扫描量子集，门诊MRI,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
+IE-F5541616,extended_ct_exams,666,次,2024-09/2024-12,都柏林Mater医院放射科延时服务启动至年底，为全年扫描量子集，门诊CT,https://assets.mater.ie/media/documents/M16506_-_MATER_HOSPITAL_2024_ANNUAL_REPORT_WEB_SPREADS_FINAL_1.pdf#page=12
 LV-D65F5608,annual_teleconsultations,32845,,2024,全院,https://stradini.lv/sites/default/files/editor/GP__2024.pdf#page=4
 LV-D65F5608,annual_surgeries,60890,例次,2024,全院，含住院手术41677例、日间手术19213例,https://stradini.lv/sites/default/files/editor/GP__2024.pdf#page=4
 LV-D65F5608,average_stay_days,5.0,天,2024,全院,https://stradini.lv/sites/default/files/editor/GP__2024.pdf#page=4
+LI-250E3135,annual_emergency_visits,9385,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，ESI分诊,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,annual_outpatient_visits,14081,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，门诊病例,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,annual_discharges,1967,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，排除18日内再入院,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,average_stay_days,4.51,天,2022,列支敦士登国家医院2022年报第50页，全院统计,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,radiology_outpatients,4256,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,endoscopy_outpatients,643,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,oncology_outpatients,50,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,surgical_discharges,470,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，外科出院子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,orthopedic_discharges,528,人次,2022,列支敦士登国家医院2022年报第50页，全院统计，骨科出院子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,annual_emergency_visits,7848,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，ESI分诊,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,annual_outpatient_visits,11630,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，门诊病例,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,annual_discharges,2033,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，排除18日内再入院,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,average_stay_days,4.21,天,2021,列支敦士登国家医院2022年报第50页，全院对照期,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,radiology_outpatients,3863,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,endoscopy_outpatients,562,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,oncology_outpatients,27,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，门诊子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,surgical_discharges,491,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，外科出院子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
+LI-250E3135,orthopedic_discharges,558,人次,2021,列支敦士登国家医院2022年报第50页，全院对照期，骨科出院子项,https://landesspital.li/wp-content/uploads/2024/11/Geschaeftsbericht-Landesspital-Liechtenstein_2022_final_low.pdf#page=50
 LT-0A68DBAE,annual_admissions,96000,人次,,现代全院约数，未注明统计年度,https://www.kaunoklinikos.lt/about-us/about-us_1/
 LT-0A68DBAE,annual_outpatient_visits,>1500000,,,现代全院，未注明统计年度,https://www.kaunoklinikos.lt/about-us/about-us_1/
 LT-0A68DBAE,staff_count,8000,人,,现代院区约数，未注明统计年度,https://www.kaunoklinikos.lt/about-us/about-us_1/
@@ -180,6 +385,35 @@ MT-ADC19CB3,annual_surgeries,58823,例次,2023,仅院内手术室，剔除外包
 MT-ADC19CB3,annual_surgeries,62635,例次,2024,仅院内手术室，剔除外包和租用场地2110例,https://finance.gov.mt/wp-content/uploads/2025/09/PRE-BUDGET-2026-DOC-v2.pdf#page=108
 MT-ADC19CB3,daily_ct_exams,150,例次,,院内每日约数,https://timesofmalta.com/article/mri-ct-scan-waiting-times-exceed-patients-charter-limits.1099148
 MD-4BBD995F,surgeries_and_procedures,心脏外科218例、血管内手术108例、白内障手术188例、介入心脏病学851例、大关节假体置换269例,,2020,仅限国家医疗保险公司（CNAM）合作项目的病例数，非全院合计,https://www.medpark.md/wp-content/uploads/2021/07/Raport-anual-2020.pdf#page=30
+MC-CB3274AA,annual_admissions,17831,人次,2025,CHPG全院年报第23页，完整住院，日间住院另列,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_mri_exams,6392,次,2025,CHPG全院年报第23页,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_ct_exams,19461,次,2025,CHPG全院年报第23页，含诊断和治疗,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_diagnostic_ct,17550,次,2025,CHPG全院年报第23页，CT总量子集,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_therapeutic_ct,1911,次,2025,CHPG全院年报第23页，CT总量子集,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_pet_exams,5117,次,2025,CHPG全院年报第23页,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_robotic_surgeries,423,台,2025,CHPG全院年报第23页，泌尿114、消化204、妇科105,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_budget,323500000,欧元,2025,CHPG全院年报第23页，全院预算，非实际支出,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_admissions,17329,人次,2024,CHPG全院2025年报第23页列示的上年度对照数，完整住院，日间住院另列,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_mri_exams,5877,次,2024,CHPG全院2025年报第23页列示的上年度对照数,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_ct_exams,18737,次,2024,CHPG全院2025年报第23页列示的上年度对照数，含诊断和治疗,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_diagnostic_ct,16534,次,2024,CHPG全院2025年报第23页列示的上年度对照数，CT总量子集,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_therapeutic_ct,2203,次,2024,CHPG全院2025年报第23页列示的上年度对照数，CT总量子集,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_pet_exams,4976,次,2024,CHPG全院2025年报第23页列示的上年度对照数,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_robotic_surgeries,472,台,2024,CHPG全院2025年报第23页列示的上年度对照数，泌尿152、消化214、妇科106,https://www.chpg.mc/wp-content/uploads/2026/03/ra-2025_gb_1.pdf#page=23
+MC-CB3274AA,annual_emergency_visits,46687,人次,2024,CHPG全院2024年报第25页,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,pediatric_emergency_visits,12531,人次,2024,CHPG全院2024年报第25页，急诊量子项,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,emergency_admissions,5880,人次,2024,CHPG全院2024年报第25页，急诊转住院量,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_births,740,人,2024,CHPG全院2024年报第25页,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_outpatient_visits,172211,人次,2024,CHPG全院2024年报第25页,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_emergency_visits,43311,人次,2023,CHPG全院2024年报第25页，上年对照数,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,pediatric_emergency_visits,11154,人次,2023,CHPG全院2024年报第25页，上年对照数，急诊量子项,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,emergency_admissions,5740,人次,2023,CHPG全院2024年报第25页，上年对照数，急诊转住院量,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_births,824,人,2023,CHPG全院2024年报第25页，上年对照数,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_outpatient_visits,169896,人次,2023,CHPG全院2024年报第25页，上年对照数,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=25
+MC-CB3274AA,annual_unique_patients,89693,人,2024,CHPG全院2024年报第24页，当年活跃患者,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=24
+MC-CB3274AA,new_patients_5yr,23142,人,2024,CHPG全院2024年报第24页，过去五年未在本院就诊,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=24
+MC-CB3274AA,annual_unique_patients,82725,人,2023,CHPG全院2024年报第24页，上年对照数，当年活跃患者,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=24
+MC-CB3274AA,new_patients_5yr,20811,人,2023,CHPG全院2024年报第24页，上年对照数，过去五年未在本院就诊,https://www.chpg.mc/wp-content/uploads/2025/02/ra-2024_v4.pdf#page=24
 ME-CD896C30,annual_inpatients,8185,人次,2016,,https://bolnicabar.me/o-bolnici/opste-informacije/
 ME-CD896C30,occupancy_pct,72.24,%,2016,,https://bolnicabar.me/o-bolnici/opste-informacije/
 ME-CD896C30,average_stay_days,5.68,天,2016,,https://bolnicabar.me/o-bolnici/opste-informacije/
@@ -203,15 +437,27 @@ MK-6B08AAB7,cumulative_surgeries,205000,例次,2025,2010年开院至15周年累�
 MK-6B08AAB7,cumulative_examinations,1950000,,2025,2010年开院至15周年累计,https://acibademsistina.mk/en/novosti/index/856
 NO-A42CF687,annual_emergency_visits,>40000,,,Nordbyhagen急诊科年患者量，未列具体年份,https://www.ahus.no/avdelinger/medisinsk-divisjon/akuttmottaket-nordbyhagen/
 NO-A42CF687,annual_deliveries,5000,例次,,Nordbyhagen产科年接生约数，未列年份,https://www.ahus.no/avdelinger/kvinneklinikken/fodeavdelingen/
+NO-A42CF687,annual_robotic_surgeries,443,台,2019,Ahus院方报告，首台Xi机器人首个完整运行年度,https://www.ahus.no/49788f/contentassets/f6641bb21ece42dc96106b7a75443cb2/2020/2020-04-22/sak-20-20-disponering-av-overskudd-ut-over-145-mill-kr-i-2019.pdf#page=4
 NO-0A6245D3,annual_deliveries,>3100,,2025,卡尔内斯院区,https://www.sykehuset-ostfold.no/nyheter/fodselsrekord/
 NO-0A6245D3,annual_births,>3170,,2025,卡尔内斯院区新生儿人数,https://www.sykehuset-ostfold.no/nyheter/fodselsrekord/
 PL-070D498B,annual_inpatients,102270,人次,2025,全院各院区常规住院病区合计,https://www.su.krakow.pl/nasz-szpital/o-nas
 PL-070D498B,annual_emergency_visits,45992,人次,2025,全院急诊科,https://www.su.krakow.pl/nasz-szpital/o-nas
 PL-070D498B,annual_outpatient_visits,732186,人次,2025,院方列示全院区合计,https://www.su.krakow.pl/nasz-szpital/o-nas
 PL-070D498B,operating_beds,1279,张,2026,全院区合计,https://www.su.krakow.pl/nasz-szpital/o-nas
+PL-070D498B,cumulative_robotic_surgeries,482,台,2024-06/2025-06,新院中央手术部，系统启用至2025年6月底各专科累计,https://www.su.krakow.pl/jednostki/oddzialy-kliniczne/blok-operacyjny
+PL-070D498B,elective_surgery_pct,55,%,2024,新院中央手术部手术构成，择期,https://www.su.krakow.pl/jednostki/oddzialy-kliniczne/blok-operacyjny
+PL-070D498B,urgent_surgery_pct,45,%,2024,新院中央手术部手术构成，急诊和紧急合计,https://www.su.krakow.pl/jednostki/oddzialy-kliniczne/blok-operacyjny
 RO-9C86B705,surgeries_and_procedures,>2300,,2024,截至开院一周年累计，含介入心脏治疗,https://ro.linkedin.com/posts/medicoverromania_1-an-de-dedicare-spitalul-medicover-pipera-activity-7204751902247444480-XNja
 RO-9C86B705,cumulative_patients,>50000,,2024,运营方披露首个运营年度累计服务患者数,https://ro.linkedin.com/posts/medicoverromania_1-an-de-dedicare-spitalul-medicover-pipera-activity-7204751902247444480-XNja
 RU-E0697819,annual_inpatients,>110000,,,院方列最近一年全天住院部患者量，未列起止日期,https://mmccdzm.ru/paid-services/meditsinskiy-turizm/
+SM-059FB0BE,daily_emergency_visits,52.4,人次,2023-06/2023-08,圣马力诺国立医院急诊科，夏季服务量,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,red_yellow_emergency_cases,765,人次,2023-06/2023-08,圣马力诺国立医院急诊科，夏季服务量，红、黄分诊合计,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,daily_emergency_visits,55.5,人次,2024-06/2024-08,圣马力诺国立医院急诊科，夏季服务量,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,red_yellow_emergency_cases,821,人次,2024-06/2024-08,圣马力诺国立医院急诊科，夏季服务量，红、黄分诊合计,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,daily_emergency_visits,54.8,人次,2025-06/2025-08,圣马力诺国立医院急诊科，夏季服务量,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,red_yellow_emergency_cases,955,人次,2025-06/2025-08,圣马力诺国立医院急诊科，夏季服务量，红、黄分诊合计,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,cumulative_emergency_visits,5049,人次,2025-06/2025-08,圣马力诺国立医院急诊科，夏季服务量,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
+SM-059FB0BE,daily_ambulance_interventions,5.6,次,2025-06/2025-08,圣马力诺国立医院急诊科，夏季服务量，118急救服务,https://www.sanita.sm/pub1/SanitaSM/dam/jcr%3A33d156b5-7481-4699-a2b1-cd48d8b6ec5c/CS%20dati%20attivit%C3%A0%20estiva%20Pronto%20Soccorso%2024.09.2025%20ok.pdf#page=1
 RS-159A5D40,daily_footfall,14000–16000,,2022,整个临床中心日人流量，含非患者,https://www.srbija.gov.rs/vest/613759
 SK-F43D70A8,annual_births,2671,,2024,分娩中心出生婴儿数,https://nemocnica-bory.sk/rok-2024-v-porodnici-bory/
 SI-23BA5C29,staff_count,8312,人,2023,全院12月31日在岗人数，不含公益岗位与离岗超过30天人员,https://www.gov.si/assets/ministrstva/MZ/DOKUMENTI/1-TEME/Letna-porocila/Porocilo-o-poslovanju-JZZ-v-letu-2023.pdf#page=53
@@ -249,6 +495,7 @@ CH-A4EDFD52,annual_outpatient_visits,355143,人次,2024,HRC各院区合计,https
 CH-A4EDFD52,annual_births,1854,,2024,HRC出生人数,https://spexperience.org/wp-content/uploads/2025/12/6.4_COM_D3_3-HRC.pptx.pdf#page=5
 GB-B7841499,cumulative_patients,15000000,,2025,2010年开院至十五周年累计估计人次,https://www.uhb.nhs.uk/news-and-events/news/queen-elizabeth-hospital-birmingham-celebrates-15-years/
 GB-B7841499,cumulative_visitors,29000000,,2025,2010年开院至十五周年累计探访人次,https://www.uhb.nhs.uk/news-and-events/news/queen-elizabeth-hospital-birmingham-celebrates-15-years/
+BB-EF6A36BA,daily_dialysis_patients,66,人次,2023-06-27,巴巴多斯人工肾单元公告，服务日均，每周六天,https://gisbarbados.gov.bb/blog/qehs-artificial-kidney-unit-refutes-social-media-claim/
 BZ-5564E20B,staff_count,351,人,1995,,https://archive.channel5belize.com/archives/172001
 CA-944ACD1B,annual_patients,500000,,,设计方披露的综合体年服务人数，未注明统计年份,https://www.cannondesign.com/work/centre-hospitalier-de-luniversite-de-montreal
 CA-944ACD1B,annual_emergency_visits,75000,人次,,年度超过此数，统计期未披露,https://www.chumontreal.qc.ca/le-chum-votre-hopital/carrieres-stages/secteurs-demploi/specialite-soins-infirmiers/urgence
@@ -256,15 +503,33 @@ CA-944ACD1B,ambulance_arrivals,55,人次,,平均每日救护车抵达量，单�
 CA-944ACD1B,annual_surgical_inpatients,30000,,,五个外科病区年度手术住院患者超过此数,https://www.chumontreal.qc.ca/le-chum-votre-hopital/carrieres-stages/secteurs-demploi/specialite-soins-infirmiers/services-chirurgicaux
 CA-944ACD1B,annual_outpatient_visits,200000,人次,,仅限外科门诊，未说明年度,https://www.chumontreal.qc.ca/le-chum-votre-hopital/carrieres-stages/secteurs-demploi/specialite-soins-infirmiers/services-chirurgicaux
 CA-5539DEAF,annual_emergency_visits,140000,人次,,年度超过此数，2024年院方报道,https://www.hrh.ca/2024/06/27/safety-first/
+CA-5539DEAF,cumulative_robotic_surgeries,1000,台,2020-10-03/2023-04-03,Humber医院ROSA骨科手术，首例至第1000例,https://www.hrh.ca/2023/04/20/1000-surgeries-later-the-patient-pov/
+CA-5539DEAF,total_revenue_cad,745022000,加元,FY2025,Humber River Health全机构，截至3月31日财年审计财报第7页，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,total_expenses_cad,727410000,加元,FY2025,Humber River Health全机构，截至3月31日财年审计财报第7页，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,staff_costs_cad,463322000,加元,FY2025,Humber River Health全机构，截至3月31日财年审计财报第7页，千加元换算，工资福利,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,medical_supplies_costs_cad,52418000,加元,FY2025,Humber River Health全机构，截至3月31日财年审计财报第7页，千加元换算，医疗手术用品,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,equipment_amortization_cad,23170000,加元,FY2025,Humber River Health全机构，截至3月31日财年审计财报第7页，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,total_revenue_cad,703810000,加元,FY2024,Humber River Health全机构，2025年财报第7页上年同期，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,total_expenses_cad,699207000,加元,FY2024,Humber River Health全机构，2025年财报第7页上年同期，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,staff_costs_cad,445527000,加元,FY2024,Humber River Health全机构，2025年财报第7页上年同期，千加元换算，工资福利,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,medical_supplies_costs_cad,52043000,加元,FY2024,Humber River Health全机构，2025年财报第7页上年同期，千加元换算，医疗手术用品,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
+CA-5539DEAF,equipment_amortization_cad,22667000,加元,FY2024,Humber River Health全机构，2025年财报第7页上年同期，千加元换算,https://www.hrh.ca/wp-content/uploads/2025/07/2024-25-Audited-Financial-Statements-HRH-Signed.pdf#page=7
 CA-08E20696,cumulative_surgeries,53000,例次,2026,五周年累计超过此数,https://www.mackenziehealth.ca/about-us/news/~457-celebrating-five-years-of-cortellucci-vaughan-hospital
 CA-08E20696,cumulative_examinations,560000,,2026,五周年累计影像检查到诊人次超过此数,https://www.mackenziehealth.ca/about-us/news/~457-celebrating-five-years-of-cortellucci-vaughan-hospital
+CA-08E20696,cumulative_births,19000,人,2021-06–2026-06,院方开院五周年累计，数值为下限，实际超过此数,https://www.mackenziehealth.ca/about-us/news/~457-celebrating-five-years-of-cortellucci-vaughan-hospital
+CA-08E20696,cumulative_emergency_visits,567000,人次,2021-06–2026-06,院方开院五周年累计，数值为下限，实际超过此数,https://www.mackenziehealth.ca/about-us/news/~457-celebrating-five-years-of-cortellucci-vaughan-hospital
 GT-616F4D82,staff_count,1666,人,2017,启用规划员工数,https://www.igssgt.org/noticias/2017/12/01/prensa-libre-inauguran-hospital-general-del-igss-en-quetzaltenango/
 HT-BC0E1A58,daily_outpatient_visits,700,人次,,院方披露单日可达人数，非日均值,https://www.pih.org/pages/mirebalais
+HT-BC0E1A58,daily_outpatient_visits,1250,人次,2023,PIH年报中披露的米尔巴莱大学医院日均门诊量，按报告年度,https://www.pih.org/sites/default/files/2023-12/AnnualReport2023.pdf#page=14
 NI-3FBC1BBB,annual_patients,175961,,,2025年后评估报告的年服务人数，统计期未注明,https://www.bcie.org/api/documents/30434/Informe%20Anual%20de%20las%20Evaluaciones%20Ex%20Post%202025.pdf#page=31
 NI-3FBC1BBB,cumulative_outpatient_visits,127428,人次,2024,开院两周年累计,https://www.minsa.gob.ni/index.php/centro-de-medios/noticias/hospital-dr-mauricio-abdalah-cumple-dos-anos-de-brindar-servicios-la
 NI-3FBC1BBB,cumulative_surgeries,52039,例次,2024,开院两周年累计,https://www.minsa.gob.ni/index.php/centro-de-medios/noticias/hospital-dr-mauricio-abdalah-cumple-dos-anos-de-brindar-servicios-la
 NI-3FBC1BBB,cumulative_admissions,65625,,2024,开院两周年累计,https://www.minsa.gob.ni/index.php/centro-de-medios/noticias/hospital-dr-mauricio-abdalah-cumple-dos-anos-de-brindar-servicios-la
 VC-EFBAD612,staff_count,600,人,2018,约数,https://businessviewcaribbean.com/milton-cato-memorial-hospital-saint-vincent/
+TT-8AA0F882,non_icu_admissions,2336,人次,2021-05-21/2022-03,特立尼达和多巴哥西南卫生局，定点收治期间累计，2022年3月14日全面恢复开放,https://www.swrha.co.tt/content/point-fortin-hospital-rededication-ceremony
+TT-8AA0F882,icu_admissions,108,人次,2021-05-21/2022-03,特立尼达和多巴哥西南卫生局，定点收治期间累计，2022年3月14日全面恢复开放,https://www.swrha.co.tt/content/point-fortin-hospital-rededication-ceremony
+TT-8AA0F882,period_ct_exams,423,次,2021-05-21/2022-03,特立尼达和多巴哥西南卫生局，定点收治期间累计，2022年3月14日全面恢复开放,https://www.swrha.co.tt/content/point-fortin-hospital-rededication-ceremony
+TT-8AA0F882,period_xray_exams,1990,次,2021-05-21/2022-03,特立尼达和多巴哥西南卫生局，定点收治期间累计，2022年3月14日全面恢复开放,https://www.swrha.co.tt/content/point-fortin-hospital-rededication-ceremony
 US-C182DFAB,staff_count,32283,人,FY2023,全院,https://cdn4.giving.massgeneral.org/assets/fy23-at-a-glance.pdf#page=1
 US-C182DFAB,nurses,6240,人,FY2023,全院注册护士,https://cdn4.giving.massgeneral.org/assets/fy23-at-a-glance.pdf#page=1
 US-C182DFAB,operating_beds,1021,张,FY2023,全院执照下使用床位,https://cdn4.giving.massgeneral.org/assets/fy23-at-a-glance.pdf#page=1
@@ -273,6 +538,12 @@ US-C182DFAB,annual_surgeries,50849,例次,FY2023,全院,https://cdn4.giving.mass
 US-C182DFAB,annual_births,3760,,FY2023,全院,https://cdn4.giving.massgeneral.org/assets/fy23-at-a-glance.pdf#page=1
 US-E2F89603,occupancy_pct,77.5,%,2024,RUMC全院财年数据，不限新塔楼,https://www.rush.edu/sites/default/files/media-documents/2024-annual-financial-report-audited.pdf#page=17
 US-E2F89603,occupancy_pct,72.1,%,2023,RUMC全院财年数据，不限新塔楼,https://www.rush.edu/sites/default/files/media-documents/2024-annual-financial-report-audited.pdf#page=17
+US-E2F89603,occupancy_pct,71.2,%,FY2022,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/financial-disclosures-annual-report-22.pdf#page=17
+US-E2F89603,occupancy_pct,71.6,%,FY2021,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/financial-disclosures-annual-report-22.pdf#page=17
+US-E2F89603,occupancy_pct,70.4,%,FY2020,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/2021%20Annual%20Report.pdf#page=17
+US-E2F89603,occupancy_pct,77.0,%,FY2019,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/2020-10/Fiscal%20Year%202019%20Audited%20Annual%20Report.pdf#page=21
+US-E2F89603,occupancy_pct,70.3,%,FY2018,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/2020-10/Fiscal%20Year%202019%20Audited%20Annual%20Report.pdf#page=21
+US-E2F89603,occupancy_pct,72.0,%,FY2017,Rush财务年报，截至6月30日财年，仅RUMC院区,https://www.rush.edu/sites/default/files/2020-09/fy2018-annual-report-0618.pdf#page=21
 US-ED6528A6,transferred_patients,425,,2026,开院转入,https://wexnermedical.osu.edu/mediaroom/pressreleaselisting/nations-newest-high-tech-hospital-completes-historic-patient-move
 US-ED6528A6,cumulative_admissions,9000,,2026,开院100天累计超过此数,https://wexnermedical.osu.edu/our-stories/university-hospital-before-and-after
 US-ED6528A6,cumulative_examinations,21000,,2026,开院100天影像检查超过此数,https://wexnermedical.osu.edu/our-stories/university-hospital-before-and-after
@@ -282,10 +553,72 @@ US-E0C4845E,annual_deliveries,12118,例次,2026,Parkland Health 财年汇总,htt
 US-E0C4845E,annual_outpatient_visits,1323956,人次,2026,Parkland Health 财年汇总，含院外网络,https://www.parklandhealth.org/parklands-statistics
 US-E0C4845E,staff_count,15259,人,2026,Parkland Health 财年汇总,https://www.parklandhealth.org/parklands-statistics
 US-E0C4845E,nurses,5145,人,2026,Parkland Health 注册护士,https://www.parklandhealth.org/parklands-statistics
+US-E0C4845E,annual_radiology_exams,658722,次,2026,Parkland Health机构整体，财年为2025-10至2026-09，含社区中心,https://www.parklandhealth.org/parklands-statistics
+US-E0C4845E,prescriptions_filled,13139274,张,2026,Parkland Health机构整体，财年为2025-10至2026-09，含社区中心,https://www.parklandhealth.org/parklands-statistics
+US-E0C4845E,physicians_and_apps,3683,人,2026,Parkland Health机构整体，财年为2025-10至2026-09，含社区中心，医师与高级执业人员合计,https://www.parklandhealth.org/parklands-statistics
 US-DAE80FB2,staff_count,1833,人,2026,十周年回顾,https://www.utmb.edu/stratcomm/services/media-relations/our-work/utmb-news/2026/04/16/10-years-after-its-dedication--jennie-sealy-hospital-serves-as-thriving-tribute-to-post-ike-resilience
 US-DAE80FB2,cumulative_patients,277000,,2026,十年累计超过此数,https://www.utmb.edu/stratcomm/services/media-relations/our-work/utmb-news/2026/04/16/10-years-after-its-dedication--jennie-sealy-hospital-serves-as-thriving-tribute-to-post-ike-resilience
 US-DAE80FB2,cumulative_surgeries,134000,例次,2026,十年累计,https://www.utmb.edu/stratcomm/services/media-relations/our-work/utmb-news/2026/04/16/10-years-after-its-dedication--jennie-sealy-hospital-serves-as-thriving-tribute-to-post-ike-resilience
+US-1CE68004,annual_discharges,37555,人次,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,inpatient_days,258192,床日,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，急性及行为健康住院小计，排除短留门诊,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,average_stay_days,6.88,天,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,case_mix_index,2.69,指数,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_emergency_visits,112058,人次,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，含转住院者,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_outpatient_visits,1174033,人次,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，其他门诊，不含急诊,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,inpatient_surgeries,14092,例,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,outpatient_surgeries,34852,例,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_surgeries,48944,例,FY2025,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_discharges,35951,人次,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,inpatient_days,253755,床日,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，急性及行为健康住院小计，排除短留门诊,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,average_stay_days,7.06,天,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,case_mix_index,2.65,指数,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_emergency_visits,112801,人次,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，含转住院者,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_outpatient_visits,1153827,人次,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋，其他门诊，不含急诊,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,inpatient_surgeries,13337,例,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,outpatient_surgeries,33684,例,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
+US-1CE68004,annual_surgeries,47021,例,FY2024,Stanford Health Care非合并口径，截至8月31日，全机构非单栋,https://stanfordhealthcare.org/content/dam/SHC/about-us/bondholder-information/docs/FY25-Annual-Disclosure-Report---with-AFS.pdf#page=6
 US-9C5B6CDE,transferred_patients,310,,2021,开院当天转入,https://www.pennmedicine.org/news/the-future-of-medicine-is-now-penn-medicine-pavilion-opens-to-patients
+US-5D6FDCDC,average_stay_days,4.4,天,2024-07–2025-06,加州HCAI披露，医疗中心整体，不含新生儿室,https://hcai.ca.gov/facility/ventura-county-medical-center/
+US-5D6FDCDC,net_inpatient_revenue_usd,323276365,USD,2024-07–2025-06,加州HCAI披露，医疗中心整体,https://hcai.ca.gov/facility/ventura-county-medical-center/
+US-5D6FDCDC,net_outpatient_revenue_usd,190763167,USD,2024-07–2025-06,加州HCAI披露，医疗中心整体,https://hcai.ca.gov/facility/ventura-county-medical-center/
+AU-0427851D,annual_births,1706,人,2024–25,Bendigo Health 全机构年报第3页,https://www.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202025%20FINAL.pdf#page=3
+AU-0427851D,annual_surgeries,17863,台次,2024–25,Bendigo Health 全机构年报第3页,https://www.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202025%20FINAL.pdf#page=3
+AU-0427851D,annual_admissions,59754,人次,2024–25,Bendigo Health 全机构年报第3页,https://www.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202025%20FINAL.pdf#page=3
+AU-0427851D,annual_emergency_visits,60760,人次,2024–25,Bendigo Health 全机构年报第3页,https://www.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202025%20FINAL.pdf#page=3
+AU-0427851D,staff_count,5456,人,2024–25,Bendigo Health 全机构年报第3页,https://www.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202025%20FINAL.pdf#page=3
+AU-0427851D,annual_births,1735,人,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,annual_surgeries,17608,台次,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,annual_admissions,57463,人次,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,annual_emergency_visits,60238,人次,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,staff_count,5329,人,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,ambulance_arrivals,17454,次,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,annual_specialist_clinic_events,136749,次,2023–24,Bendigo Health 全机构年报第3页,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-0427851D,annual_paediatric_admissions,1600,人次,2023–24,Bendigo Health 全机构年报第3页，16岁及以下儿童病房收治,https://vetinari.bendigohealth.org.au/Assets/Files/Bendigo%20Health%20-%20Annual%20Report%202023-2024%20website.pdf#page=3
+AU-C7DF1981,daily_emergency_visits,330,人次,2023-12,仅阳光海岸大学医院急诊科当月日均,https://www.sunshinecoast.health.qld.gov.au/about-us/news/articles/busiest-month-ever-at-scuh-emergency-department
+AU-B9704951,annual_emergency_visits,62686,人次,2024–25,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,ed_admission_pct,36.9,%,2024–25,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,annual_emergency_visits,65648,人次,2023–24,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,ed_admission_pct,33.6,%,2023–24,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,annual_emergency_visits,67149,人次,2022–23,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,ed_admission_pct,32.9,%,2022–23,北部海滩医院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-B9704951,annual_adult_medical_episodes,20960,例次,2024–25,表5，公私患者合计，成人急性住院病例，内科,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=31
+AU-B9704951,annual_adult_surgical_episodes,22606,例次,2024–25,表5，公私患者合计，成人急性住院病例，外科及操作,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=31
+AU-53895A64,ed_single_day_presentations,362,人次,2024–25,SMHS年报所举 Fiona Stanley 医院某一日急诊量，非日均,https://www.smhs.health.wa.gov.au/Our-services/Health-care-snapshot
+AU-EAE4D400,annual_emergency_visits,89046,人次,2024–25,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-EAE4D400,ed_admission_pct,37.2,%,2024–25,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-EAE4D400,annual_emergency_visits,87308,人次,2023–24,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-EAE4D400,ed_admission_pct,37.5,%,2023–24,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-EAE4D400,annual_emergency_visits,84848,人次,2022–23,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+AU-EAE4D400,ed_admission_pct,36.6,%,2022–23,皇家北岸医院全院，NSLHD 表3及表4,https://www.nslhd.health.nsw.gov.au/AboutUs/Documents/2026/Northern%20Beaches%20Hospital%20-%20Clinical%20Services%20Plan%202024%E2%80%932029%20Addendum.pdf#page=30
+FM-49961D11,staff_count,242,人,2014-04-07调查,SPREP 表2，Pohnpei State Hospital 全院，新内科楼建设前，调查时间见该报告摘要,https://fsm-data.sprep.org/system/files/PacWaste_HCW_Baseline_Report_FSM_v1.1.pdf#page=18
+FM-49961D11,inpatient_days,20440,床日,2014-04-07调查前12个月,SPREP 表2，Pohnpei 全院调查前12个月占用床日，表下注释,https://fsm-data.sprep.org/system/files/PacWaste_HCW_Baseline_Report_FSM_v1.1.pdf#page=18
+NR-C2A84C10,staff_positions,288,个,2024-12,瑙鲁卫生部门议会报告，RON医院岗位设置，非到岗人数,https://www.nauru.gov.nr/media/202272/nauru_bulletin__1_10_jan2025__284_.pdf#page=8
+NR-C2A84C10,staff_vacancies,124,个,2024-12,瑙鲁卫生部门议会报告，RON医院岗位设置，非到岗人数,https://www.nauru.gov.nr/media/202272/nauru_bulletin__1_10_jan2025__284_.pdf#page=8
+NZ-637BEBA9,cumulative_endoscopies,2500,例,2024-07-01至2025-02-14,Tōtara Haumaru 新院开院至政府通告日，急诊与择期内镜,https://www.beehive.govt.nz/release/significant-milestones-north-shore%E2%80%99s-t%C5%8Dtara-haumaru-hospital
+NZ-637BEBA9,cumulative_elective_surgery_patients,2500,人,2024-07-01至2025-02-14,Tōtara Haumaru 新院开院至政府通告日，实际超过此数,https://www.beehive.govt.nz/release/significant-milestones-north-shore%E2%80%99s-t%C5%8Dtara-haumaru-hospital
+PW-70AD4636,staff_count,400,人,2014-03-28调查,SPREP 表2，Belau National Hospital 全院，调查时间见报告摘要,https://library.sprep.org/sites/default/files/PacWaste_HCW_Baseline_Report_PALAU_v1.1.pdf#page=17
+PW-70AD4636,physicians,26,人,2014-03-28调查,SPREP 表2，Belau National Hospital 全院，调查时间见报告摘要,https://library.sprep.org/sites/default/files/PacWaste_HCW_Baseline_Report_PALAU_v1.1.pdf#page=17
+PW-70AD4636,nurses,110,人,2014-03-28调查,SPREP 表2，Belau National Hospital 全院，调查时间见报告摘要,https://library.sprep.org/sites/default/files/PacWaste_HCW_Baseline_Report_PALAU_v1.1.pdf#page=17
 SB-09546DA2,annual_outpatient_visits,36112,人次,2013,全院门诊人次，后评估表3,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=11
 SB-09546DA2,annual_inpatients,1390,人次,2013,全院住院人次,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=11
 SB-09546DA2,annual_deliveries,765,例次,2014,全院分娩例数,https://www2.jica.go.jp/en/evaluation/pdf/2014_0960390_4_f.pdf#page=12
@@ -297,6 +630,31 @@ VU-26E99E74,annual_outpatient_visits,82799,人次,2016,全院门诊人次，表1
 VU-26E99E74,annual_surgeries,2191,例次,2017,含剖宫产及外援医师手术，表5,https://openjicareport.jica.go.jp/pdf/1000040280.pdf#page=61
 VU-26E99E74,annual_referrals,227,,2017,转入该院，表5,https://openjicareport.jica.go.jp/pdf/1000040280.pdf#page=61
 BO-6F273693,patient_encounters,330465,,2024,全院年度诊疗人次,https://minsalud.gob.bo/component/jdownloads/send/32-rendicion-de-cuentas-del-ministerio-de-salud/911-informe-de-rendicion-publica-de-cuentas-final-gestion-2024?Itemid=465#page=76
+BO-6F273693,chronic_dialysis_patients,49,人,2024-01/2024-04,玻利维亚卫生部，蒙特罗三级医院肾病服务上年同期，慢性肾病患者,https://minsalud.gob.bo/8691-hospital-de-montero-incrementa-cobertura-de-atencion-a-pacientes-cronicos-renales-y-sesiones-de-hemodialisis
+BO-6F273693,dialysis_sessions,220,次,2024-01/2024-04,玻利维亚卫生部，蒙特罗三级医院肾病服务上年同期，血液透析,https://minsalud.gob.bo/8691-hospital-de-montero-incrementa-cobertura-de-atencion-a-pacientes-cronicos-renales-y-sesiones-de-hemodialisis
+BO-6F273693,chronic_dialysis_patients,147,人,2025-01/2025-04,玻利维亚卫生部，蒙特罗三级医院肾病服务，慢性肾病患者,https://minsalud.gob.bo/8691-hospital-de-montero-incrementa-cobertura-de-atencion-a-pacientes-cronicos-renales-y-sesiones-de-hemodialisis
+BO-6F273693,dialysis_sessions,1403,次,2025-01/2025-04,玻利维亚卫生部，蒙特罗三级医院肾病服务，血液透析,https://minsalud.gob.bo/8691-hospital-de-montero-incrementa-cobertura-de-atencion-a-pacientes-cronicos-renales-y-sesiones-de-hemodialisis
+CL-AD050743,specialty_opd,170853,人次,2024,安托法加斯塔地区医院2024年报告第30页，专科门诊,https://www.hospitalantofagasta.gob.cl/wp-content/uploads/2025/06/PPT-PRENSA-CUENTA-PUBLICA-G2024-FINAL.pdf#page=30
+CL-AD050743,daily_outpatient_visits,686,人次,2024,安托法加斯塔地区医院2024年报告第30页，专科门诊，平均接诊人数,https://www.hospitalantofagasta.gob.cl/wp-content/uploads/2025/06/PPT-PRENSA-CUENTA-PUBLICA-G2024-FINAL.pdf#page=30
+CL-AD050743,annual_surgeries,13615,台,2024,安托法加斯塔地区医院2024年报告第41页,https://hospitalantofagasta.gob.cl/wp-content/uploads/2025/08/PPT-PRENSA-CUENTA-PUBLICA-G2024-FINAL.pdf#page=41
+CL-3FD3751A,annual_surgeries,12023,台,2022,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_minor,2789,台,2022,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_major,5334,台,2022,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_emergency_surgeries,3900,台,2022,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_surgeries,14125,台,2023,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_minor,4386,台,2023,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_major,5768,台,2023,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_emergency_surgeries,3971,台,2023,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_surgeries,15080,台,2024,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_minor,4730,台,2024,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_elective_major,6709,台,2024,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-3FD3751A,annual_emergency_surgeries,3641,台,2024,2025年院方公开报告第19页，手术总数及三个互斥类别,https://www.hospitalelcarmen.cl/hec/wp-content/uploads/2025/07/CUENTA-P%C3%9ABLICA-2025_B.pdf#page=19
+CL-EA339560,major_elective_outpatient_surgeries,381,台,2019,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
+CL-EA339560,major_elective_outpatient_surgeries,155,台,2020,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
+CL-EA339560,major_elective_outpatient_surgeries,444,台,2021,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
+CL-EA339560,major_elective_outpatient_surgeries,898,台,2022,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
+CL-EA339560,major_elective_outpatient_surgeries,997,台,2023,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
+CL-EA339560,major_elective_outpatient_surgeries,1265,台,2024,瓦斯科省医院2025年4月公布的历年择期大型门诊手术量,https://www.hospitalprovincialdelhuasco.cl/web/2025/04/10/hospital-provincial-del-huasco-aumenta-produccion-de-cirugias-mayores-ambulatorias-sobre-el-200/
 CO-4B6AA27F,annual_discharges,21475,人次,2024,基金会医院总体，非单独扩建部分,https://fundacionsantafedebogota.com/sites/default/files/2025-04/Indicadores%20Fundaci%C3%B3n%202024-2.pdf#page=2
 CO-4B6AA27F,annual_emergency_visits,97351,人次,2024,院方急诊医学机构统计，非单独扩建部分,https://fundacionsantafedebogota.com/sites/default/files/2025-04/Indicadores%20Fundaci%C3%B3n%202024-2.pdf#page=2
 CO-4B6AA27F,annual_surgeries,21038,例次,2024,全院择期及急诊手术，报告第3页,https://fundacionsantafedebogota.com/sites/default/files/2025-04/Indicadores%20Fundaci%C3%B3n%202024-2.pdf#page=2
@@ -307,6 +665,24 @@ CO-4B6AA27F,average_stay_days,5.81,天,2024,全院，报告第4页,https://funda
 EC-18EE18C7,annual_lab_tests,722162,例次,2024,,https://www.iess.gob.ec/web/pensionados/noticias?_101_INSTANCE_H4iQ_assetEntryId=30952976&_101_INSTANCE_H4iQ_groupId=10174&_101_INSTANCE_H4iQ_struts_action=%2Fasset_publisher%2Fview_content&_101_INSTANCE_H4iQ_type=content&_101_INSTANCE_H4iQ_urlTitle=hospital-general-machala-conmemora-aniversario-con-nuevos-servicios&p_p_col_count=2&p_p_col_id=column-2&p_p_id=101_INSTANCE_H4iQ&p_p_lifecycle=0&redirect=%2Fweb%2Fpensionados%2Fnoticias%3FmostrarNoticia%3D1
 EC-18EE18C7,surgeries_and_procedures,5704,例次,2024,外科操作，院方年度回顾,https://www.iess.gob.ec/web/pensionados/noticias?_101_INSTANCE_H4iQ_assetEntryId=30952976&_101_INSTANCE_H4iQ_groupId=10174&_101_INSTANCE_H4iQ_struts_action=%2Fasset_publisher%2Fview_content&_101_INSTANCE_H4iQ_type=content&_101_INSTANCE_H4iQ_urlTitle=hospital-general-machala-conmemora-aniversario-con-nuevos-servicios&p_p_col_count=2&p_p_col_id=column-2&p_p_id=101_INSTANCE_H4iQ&p_p_lifecycle=0&redirect=%2Fweb%2Fpensionados%2Fnoticias%3FmostrarNoticia%3D1
 EC-18EE18C7,surgeries_and_procedures,5461,例次,2023,外科操作，院方年度回顾,https://www.iess.gob.ec/web/pensionados/noticias?_101_INSTANCE_H4iQ_assetEntryId=30952976&_101_INSTANCE_H4iQ_groupId=10174&_101_INSTANCE_H4iQ_struts_action=%2Fasset_publisher%2Fview_content&_101_INSTANCE_H4iQ_type=content&_101_INSTANCE_H4iQ_urlTitle=hospital-general-machala-conmemora-aniversario-con-nuevos-servicios&p_p_col_count=2&p_p_col_id=column-2&p_p_id=101_INSTANCE_H4iQ&p_p_lifecycle=0&redirect=%2Fweb%2Fpensionados%2Fnoticias%3FmostrarNoticia%3D1
+EC-18EE18C7,annual_dialysis,9223,次,2020,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,dialysis_patients,887,人,2020,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,icu_dialysis_sessions,212,次,2020,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致，重症监护区子集,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,icu_dialysis_patients,37,人,2020,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致，重症监护区子集,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,dialysis_sessions,4698,次,2021-01/2021-07,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,dialysis_patients,472,人,2021-01/2021-07,IESS马查拉综合医院，采用逐期明细，原文跨期合计与分期之和不一致,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,icu_dialysis_sessions,82,次,2021-01/2021-05,IESS马查拉综合医院，仅重症监护区,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-18EE18C7,icu_dialysis_patients,17,人,2021-01/2021-05,IESS马查拉综合医院，仅重症监护区,https://www.iess.gob.ec/noticias/-/asset_publisher/4DHq/content/en-medio-de-la-pandemia-mas-de-14-mil-dialisis-realizo-el-hospital-de-machala/10174
+EC-FE600D29,dialysis_sessions,2979,次,2026-01/2026-05-20,IESS曼塔综合医院透析单元，年初至5月20日公告时，血液透析及血液透析滤过,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/gobierno-del-presidente-noboa-renueva-maquinas-de-dialisis-para-hospital-general-manta-con-una-inversion-de-usd-316-mil/10174
+EC-FE600D29,chronic_dialysis_patients,62,人,2026-01/2026-05-20,IESS曼塔综合医院透析单元，年初至5月20日公告时,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/gobierno-del-presidente-noboa-renueva-maquinas-de-dialisis-para-hospital-general-manta-con-una-inversion-de-usd-316-mil/10174
+EC-FE600D29,episodic_dialysis_patients,78,人,2026-01/2026-05-20,IESS曼塔综合医院透析单元，年初至5月20日公告时,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/gobierno-del-presidente-noboa-renueva-maquinas-de-dialisis-para-hospital-general-manta-con-una-inversion-de-usd-316-mil/10174
+EC-FE600D29,cumulative_visits,2764245,人次,运营前7年（2025-01-27发布）,IESS曼塔综合医院开院七周年通报，门急诊合计,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
+EC-FE600D29,cumulative_dialysis,54301,次,运营前7年（2025-01-27发布）,IESS曼塔综合医院开院七周年通报,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
+EC-FE600D29,cumulative_lab_tests,5086421,次,运营前7年（2025-01-27发布）,IESS曼塔综合医院开院七周年通报,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
+EC-FE600D29,cumulative_surgeries,49160,台,运营前7年（2025-01-27发布）,IESS曼塔综合医院开院七周年通报,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
+EC-FE600D29,cumulative_histopathology_exams,15827,次,运营前7年（2025-01-27发布）,IESS曼塔综合医院开院七周年通报,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/mas-de-2-millones-de-atenciones-realizadas-en-siete-anos/10174
+EC-F0F89849,hearing_aids_supplied,62,件,2024-10-19,普约综合医院听力康复项目，本次发放服务,https://www.salud.gob.ec/hospital-general-puyo-beneficia-a-pacientes-prioritarios-con-la-entrega-de-62-protesis-auditivas/
+EC-F0F89849,hearing_aid_recipients,39,人,2024-10-19,普约综合医院听力康复项目，本次发放服务,https://www.salud.gob.ec/hospital-general-puyo-beneficia-a-pacientes-prioritarios-con-la-entrega-de-62-protesis-auditivas/
 PY-0E54C445,staff_count,1150,人,2025,启用期医疗人员数,https://www.presidencia.gov.py/noticias/servicios-a-punto-y-primera-cirug-a-en-el-hospital-general-de-coronel-oviedo/
 PY-0E54C445,cumulative_surgeries,4700,例次,2025,开院九个月内超过此数,https://www.mspbs.gov.py/portal/34365/hospital-de-coronel-oviedo-nueve-meses-con-mas-de-190000-consultas.html
 PY-0E54C445,cumulative_examinations,132500,,2025,开院九个月内影像检查超过此数,https://www.mspbs.gov.py/portal/34365/hospital-de-coronel-oviedo-nueve-meses-con-mas-de-190000-consultas.html
