@@ -1,7 +1,7 @@
 ﻿project_id,iso2,project_name_zh,project_name,media_records,file_count,open_photos,plan_refs,plan_files,elevation_refs,elevation_files,section_refs,section_files,render_refs,render_files,photo_refs,photo_files,site_plan_refs,site_plan_files,wayfinding_refs,wayfinding_files,plan_levels,wayfinding_levels,facilities_rows,operations_rows,equipment_schedule_rows
 DZ-010395C8,DZ,奥兰一九五四年十一月一日大学医院,Établissement Hospitalier et Universitaire 1er Novembre 1954 d’Oran,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,0,0
 AO-74210BA1,AO,卡宾达综合医院,Hospital Geral de Cabinda,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,,,2,15,0
-AO-AAA2A46D,AO,罗安达省总医院改扩建,Hospital Geral de Luanda – Rehabilitation and Expansion,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,1,0
+AO-AAA2A46D,AO,罗安达省总医院改扩建,Hospital Geral de Luanda – Rehabilitation and Expansion,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,1,0
 BJ-8831852B,BJ,阿拉达地区医院,Hôpital de Zone Allada–Toffo–Zè,7,7,0,4,4,1,1,1,1,0,0,0,0,1,1,0,0,1F | 屋面,,2,5,0
 BW-9C5FA391,BW,凯图米莱·马西雷爵士教学医院,Sir Ketumile Masire Teaching Hospital,9,9,0,0,0,0,0,0,0,1,1,8,8,0,0,0,0,,,2,1,0
 BF-F18DC225,BF,博博迪乌拉索帕拉大学医院,Centre hospitalier universitaire de Pala,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
@@ -9,172 +9,172 @@ BI-93181CE9,BI,姆潘达综合医院,Hôpital Général de Mpanda,1,1,0,0,0,0,0,
 CM-77F42DB4,CM,加鲁阿地区医院,Centre Hospitalier Régional de Garoua,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
 CV-99073D1D,CV,圣丽塔维埃拉地区医院,Hospital Regional Santa Rita Vieira,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,1,1,0
 CF-9192B445,CF,班吉友谊医院改扩建,Hôpital de l’Amitié de Bangui – Réhabilitation,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,0,0,0
-TD-457041E5,TD,恩贾梅纳复兴医院,Hôpital de la Renaissance,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,6,6,0
+TD-457041E5,TD,恩贾梅纳复兴医院,Hôpital de la Renaissance,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,7,6,0
 KM-1C004909,KM,中科友好医院,Hôpital de l’amitié sino-comorienne,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,0,0
 CG-5E113B66,CG,姆菲卢中刚友好医院,Hôpital de l’Amitié Sino-Congolaise de M’Filou,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,5,0,0
 CG-EC887A4B,CG,吉里综合医院首期,Hôpital général de Djiri – premier module,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,2,0,0
 CD-F5410E7B,CD,上加丹加省卢本巴希综合医院,Lubumbashi General Hospital – Haut-Katanga,3,3,0,0,0,0,0,0,0,1,1,2,2,0,0,0,0,,,5,0,0
 CI-CD37E007,CI,约普贡大学医院,Centre Hospitalier Universitaire de Yopougon,2,1,1,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,0,0,0
-DJ-ABA68937,DJ,佩尔捷综合医院,Hôpital Général Peltier,7,7,0,0,0,0,0,0,0,0,0,4,4,1,1,0,0,,,19,6,0
+DJ-ABA68937,DJ,佩尔捷综合医院,Hôpital Général Peltier,9,7,0,2,2,0,0,0,0,0,0,4,4,1,1,0,0,,,19,6,0
 EG-84BA3F3C,EG,新达尔福阿德医院,New Dar Al Fouad Hospital,16,16,0,8,8,0,0,0,0,1,1,5,5,0,0,0,0,"2F,3F | 4F,5F | 4F,5F,6F,7F,8F | B2,B1 | B3 | G,1F",,10,0,0
 GQ-2917197D,GQ,马拉博参数化医院,Malabo Parametric Hospital,11,10,0,3,3,0,0,0,0,5,5,1,0,0,0,0,0,,,0,0,0
 ER-5D8D21E9,ER,奥罗塔转诊医院改扩建,Orotta Referral Hospital – Renovation and Expansion,2,2,0,1,1,0,0,0,0,0,0,1,1,0,0,0,0,,,3,19,0
-SZ-C7999841,SZ,姆巴巴内政府医院扩建,Mbabane Government Hospital – New Facilities,8,6,0,0,0,1,1,1,1,2,2,2,2,2,2,0,0,,,41,24,0
+SZ-C7999841,SZ,姆巴巴内政府医院扩建,Mbabane Government Hospital – New Facilities,8,6,0,0,0,1,1,1,1,2,2,2,2,2,2,0,0,,,44,24,0
 ET-9A277A4D,ET,亚的斯亚贝巴ICMC综合医院新院楼,ICMC General Hospital – New Building,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,6,1,0
 GA-67F54F3D,GA,利伯维尔大学医院二期,Centre Hospitalier Universitaire de Libreville – Phase 2,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,3,2,0
-GM-B35D2B76,GM,班桑综合医院急诊楼,Bansang General Hospital – Accident and Emergency Unit,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,5,0
+GM-B35D2B76,GM,班桑综合医院急诊楼,Bansang General Hospital – Accident and Emergency Unit,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,5,0
 GH-9C4630F7,GH,里奇大阿克拉地区医院一期,Greater Accra Regional Hospital at Ridge – Phase 1,6,6,1,0,0,0,0,0,0,2,2,4,4,0,0,0,0,,,2,1,0
 GN-1C65963B,GN,科纳克里中几友好医院二期,Hôpital de l’Amitié Sino-Guinéenne – Phase 2,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,0,0
 GW-2AF9A8EC,GW,比绍中几比友谊军队医院,Hospital Principal Militar – Hospital de Amizade Sino-Guineense,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,2,0
-KE-AA2999C4,KE,肯雅塔大学教学转诊与研究医院,"Kenyatta University Teaching, Referral and Research Hospital",1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,15,2,0
+KE-AA2999C4,KE,肯雅塔大学教学转诊与研究医院,"Kenyatta University Teaching, Referral and Research Hospital",12,12,0,8,8,2,2,1,1,0,0,0,0,0,0,0,0,1F | 2F | 3F | G | Roof,,15,2,0
 KE-60301973,KE,内罗毕圣玛丽教会医院,St Mary’s Mission Hospital Nairobi,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,3,3,0
 LS-31338B89,LS,马莫哈托王后纪念医院,Queen ’Mamohato Memorial Hospital,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,1,3,0
 LR-DF8866EA,LR,杰克逊·多伊纪念地区转诊医院,Jackson F. Doe Memorial Regional Referral Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,2,0,0
 LY-1C104B6B,LY,班加西达尔希法医院,Dar Al Shifa Hospital,5,3,0,0,0,0,0,0,0,1,0,4,3,0,0,0,0,,,0,0,0
 MG-C9A82660,MG,阿努西亚拉大学医院,Centre Hospitalier Universitaire Anosiala,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,1,36,0
 MW-9D29ABE7,MW,恩卡塔湾地区医院,Nkhata Bay District Hospital,4,4,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,0,0
-ML-9DCFA74C,ML,马里医院,Hôpital du Mali,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,16,0
+ML-9DCFA74C,ML,马里医院,Hôpital du Mali,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,2,63,0
 MR-EE65F51B,MR,内马医院,Centre hospitalier de Néma,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,1,0
 MU-F3BDF7FD,MU,维多利亚医院手术及病房楼,Victoria Hospital – Operating Theatres and Wards Block,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,11,27,0
 MA-1D409299,MA,布斯库拉穆罕默德六世国际大学医院,Hôpital Universitaire International Mohammed VI de Bouskoura,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,17,0,0
 MZ-5C03865D,MZ,克利马内中央医院,Hospital Central de Quelimane,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,1,0
 NA-A89D67A8,NA,波汉巴夫人私立医院,Lady Pohamba Private Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,0,0
-NE-BE792EB9,NE,尼日尔综合医院,Hôpital Général de Référence de Niamey,54,5,0,0,0,0,0,0,0,0,0,42,5,0,0,0,0,,,10,0,0
+NE-BE792EB9,NE,尼日尔综合医院,Hôpital Général de Référence de Niamey,66,17,0,9,9,0,0,1,1,0,0,42,5,1,1,0,0,1F,,10,0,0
 NG-6CDABCE2,NG,莱基埃弗凯尔医院,Evercare Hospital Lekki,5,5,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,,,0,1,0
 RW-B2451C97,RW,布塔罗地区医院,Butaro District Hospital,15,10,1,2,2,0,0,3,2,0,0,8,5,2,1,0,0,1F | 2F,,2,2,0
 SN-25AB03F8,SN,卡夫林蒂耶诺·比拉希姆·恩道地区医院,Hôpital régional Thierno Birahim Ndao,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,,,0,5,0
 SN-701B9A40,SN,图巴谢赫·艾哈迈杜勒·哈迪姆国家医院,Centre Hospitalier National Cheikh Ahmadoul Khadim,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,0,0
 SC-9D2CCFD7,SC,安塞罗亚尔医院,Anse Royale Hospital,3,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,3,1,0
-SL-85D84E36,SL,塞拉利昂中塞友好医院,Sierra Leone–China Friendship Hospital,2,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,0,0
-SO-071D8536,SO,摩加迪沙索马里土耳其埃尔多安教学研究医院,Mogadishu Somali–Türkiye Recep Tayyip Erdoğan Training and Research Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,7,0
+SL-85D84E36,SL,塞拉利昂中塞友好医院,Sierra Leone–China Friendship Hospital,2,2,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,4,0
+SO-071D8536,SO,摩加迪沙索马里土耳其埃尔多安教学研究医院,Mogadishu Somali–Türkiye Recep Tayyip Erdoğan Training and Research Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,7,9,0
 ZA-8D6F0058,ZA,卡耶利沙地区医院,Khayelitsha District Hospital,3,2,0,2,2,0,0,0,0,0,0,1,0,0,0,0,0,,,0,1,0
-SS-23EB097D,SS,朱巴教学医院一期改扩建,Juba Teaching Hospital – Phase 1,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,7,4,0
+SS-23EB097D,SS,朱巴教学医院一期改扩建,Juba Teaching Hospital – Phase 1,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,8,4,0
 SD-C02635A6,SD,尼亚拉苏丹土耳其教学研究医院,Nyala Sudan–Türkiye Training and Research Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,14,0
 ST-7AE410B1,ST,艾雷斯·德梅内泽斯国家医院,Hospital Dr. Ayres de Menezes,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,3,17,0
 TZ-FB93358F,TZ,达累斯萨拉姆阿迦汗医院二期扩建,"Aga Khan Hospital, Dar es Salaam – Phase 2 Expansion",34,31,0,7,6,0,0,0,0,0,0,21,20,3,3,0,0,1F | 2F | 3F | 4F | 5F | G,,1,2,0
 TG-977AB68E,TG,多格塔拉菲转诊医院,Hôpital de référence Dogta-Lafiè,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,2,0,0
 TN-D08DA361,TN,斯法克斯军事大学医院,Hôpital militaire universitaire de Sfax,5,4,0,0,0,0,0,0,0,1,1,4,3,0,0,0,0,,,0,0,0
-UG-565EC00B,UG,纳古鲁中乌友好医院,China–Uganda Friendship Hospital Naguru,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,10,0
+UG-565EC00B,UG,纳古鲁中乌友好医院,China–Uganda Friendship Hospital Naguru,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,31,0
 ZM-C351E8F7,ZM,奇伦杰一级医院,Chilenje Level 1 Hospital,5,5,0,2,2,1,1,1,1,0,0,0,0,1,1,0,0,"1F,2F | 屋面",,0,1,0
-ZM-0302A93A,ZM,利维·姆瓦纳瓦萨大学教学医院扩建,Levy Mwanawasa University Teaching Hospital – Expansion,6,5,0,0,0,0,0,0,0,1,1,5,4,0,0,0,0,,,10,1,0
+ZM-0302A93A,ZM,利维·姆瓦纳瓦萨大学教学医院扩建,Levy Mwanawasa University Teaching Hospital – Expansion,6,5,0,0,0,0,0,0,0,1,1,5,4,0,0,0,0,,,24,1,0
 ZM-05B3D00D,ZM,马特罗一级医院,Matero Level 1 Hospital,7,7,0,4,4,1,1,1,1,0,0,0,0,1,1,0,0,屋面,,0,2,0
 ZW-50476A0B,ZW,马胡塞夸地区医院一期,Mahusekwa District Hospital – Phase 1,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,0,2,0
 AF-546BE70A,AF,喀布尔穆罕默德·阿里·真纳医院,Muhammad Ali Jinnah Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,5,0
 AM-D9DA3763,AM,久姆里医疗中心,Gyumri Medical Center,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
 AZ-57155319,AZ,巴库博纳迪亚国际医院,Bona Dea International Hospital,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,1,0,0
 BH-38F846EF,BH,哈马德国王大学医院,King Hamad University Hospital,8,8,0,1,1,1,1,0,0,1,1,5,5,0,0,0,0,,,11,0,0
-BD-DAA34888,BD,萨德基拉友谊医院,Friendship Hospital Satkhira,48,13,0,5,3,0,0,2,1,0,0,38,9,0,0,0,0,"First | G | G,First",,0,3,0
+BD-DAA34888,BD,萨德基拉友谊医院,Friendship Hospital Satkhira,49,14,0,5,3,0,0,2,1,0,0,39,10,0,0,0,0,"First | G | G,First",,0,3,0
 BT-F3FD457F,BT,蒙加尔东部地区转诊医院,Eastern Regional Referral Hospital,1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,,,0,51,0
 BN-609FFD11,BN,文莱苏丹后医院,Raja Isteri Pengiran Anak Saleha Hospital,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,37,0
 KH-B8B44AD3,KH,金边考斯玛中柬友谊医院医疗大楼,"Cambodia–China Friendship Medical Building, Preah Kossamak Hospital",10,10,0,0,0,0,0,0,0,0,0,10,10,0,0,0,0,,,9,3,0
 CN-E5A256B1,CN,首都医科大学附属北京天坛医院医疗区,Beijing Tiantan Hospital Medical Zone,13,13,1,0,0,0,0,0,0,2,2,7,7,0,0,3,3,,1F,1,3,0
 CN-F5CEF145,CN,北京协和医院北区门急诊及手术科室楼,Peking Union Medical College Hospital – North Clinical Complex,10,8,1,0,0,0,0,0,0,0,0,2,1,0,0,2,2,,,9,3,0
-CN-51A2C403,CN,四川大学华西医院锦江院区一期,"West China Hospital, Sichuan University – Jinjiang Campus Phase I",3,3,1,0,0,0,0,0,0,1,1,2,2,0,0,0,0,,,7,2,0
-CN-3B9F497F,CN,美的·和祐医院,Midea Heyou Hospital,79,38,0,5,0,1,0,6,2,6,6,54,24,1,0,0,0,,,1,1,0
-CN-51924F9B,CN,杭州市第一人民医院桐庐医院,Hangzhou First People's Hospital Tonglu Branch,50,23,0,6,0,1,0,1,0,0,0,27,13,1,0,1,1,,,0,0,0
-CN-20D25EEE,CN,合肥京东方医院,Hefei BOE Hospital,65,29,0,8,6,0,0,0,0,0,0,38,7,3,1,0,0,1F | 2F | 3F | 4F | 5F | 6F,,3,1,0
-CN-320E62E3,CN,嘉兴凯宜医院,Jiaxing Kaiyi Hospital,41,2,0,2,2,0,0,0,0,0,0,0,0,1,0,0,0,3F | B2,,2,0,0
-CN-72F41183,CN,山东大学齐鲁医院急诊综合楼,Qilu Hospital of Shandong University Emergency Medical Building,20,2,0,4,1,0,0,2,1,0,0,12,0,1,0,0,0,1F,,0,3,0
-CN-914A93E4,CN,南京鼓楼医院南扩工程,Nanjing Drum Tower Hospital South Extension,42,5,1,7,3,0,0,5,1,2,0,3,1,1,0,0,0,1F | 2F | 3F,,0,0,0
-CN-03895919,CN,宁波市杭州湾医院,Ningbo Hangzhou Bay Hospital,18,2,0,4,2,0,0,1,0,0,0,12,0,1,0,0,0,4F | B1,,4,1,0
-CN-E3A81504,CN,同济大学附属东方医院西侧扩建楼,Shanghai East Hospital West Extension,34,5,1,7,0,2,0,2,0,2,2,13,1,1,0,0,0,,,2,7,0
+CN-51A2C403,CN,四川大学华西医院锦江院区一期,"West China Hospital, Sichuan University – Jinjiang Campus Phase I",6,6,1,3,3,0,0,0,0,1,1,2,2,0,0,0,0,3F,,7,2,0
+CN-3B9F497F,CN,美的·和祐医院,Midea Heyou Hospital,89,48,0,10,5,6,5,6,2,6,6,54,24,1,0,0,0,1F | 2F | 3F | 4F | 5F,,1,1,0
+CN-51924F9B,CN,杭州市第一人民医院桐庐医院,Hangzhou First People's Hospital Tonglu Branch,62,35,0,12,6,2,1,2,1,0,0,27,13,1,0,1,1,1F | 2F | 3F | 4F | 5F | 标准层,,0,0,0
+CN-20D25EEE,CN,合肥京东方医院,Hefei BOE Hospital,66,30,0,8,6,0,0,0,0,0,0,38,7,3,1,0,0,1F | 2F | 3F | 4F | 5F | 6F,,3,1,0
+CN-320E62E3,CN,嘉兴凯宜医院,Jiaxing Kaiyi Hospital,79,40,0,2,2,3,3,0,0,0,0,29,29,2,1,0,0,3F | B2,,2,0,0
+CN-72F41183,CN,山东大学齐鲁医院急诊综合楼,Qilu Hospital of Shandong University Emergency Medical Building,22,4,0,6,3,0,0,2,1,0,0,12,0,1,0,0,0,"1F | 6F,11F | B1",,0,3,0
+CN-914A93E4,CN,南京鼓楼医院南扩工程,Nanjing Drum Tower Hospital South Extension,69,32,1,8,4,0,0,8,4,2,0,26,24,1,0,0,0,1F | 2F | 3F | 标准层,,0,0,0
+CN-03895919,CN,宁波市杭州湾医院,Ningbo Hangzhou Bay Hospital,21,5,0,6,4,0,0,2,1,0,0,12,0,1,0,0,0,1F | 2F | 4F | B1,,4,1,0
+CN-E3A81504,CN,同济大学附属东方医院西侧扩建楼,Shanghai East Hospital West Extension,47,18,1,16,9,4,2,4,2,2,2,13,1,1,0,0,0,"1F | 24F | 2F,3F | 4F | 5F | 6F | 7F | 8F | 9F–23F",,2,7,0
 CN-9643153B,CN,上海市徐汇区中心医院新院区,Shanghai Xuhui District Central Hospital,34,5,0,8,4,0,0,2,1,0,0,20,0,1,0,0,0,1F | 2F | B1 | 标准层,,4,1,0
-CN-1FAA6898,CN,深圳市人民医院龙华分院,Shenzhen People's Hospital Longhua Branch,46,4,0,14,0,2,0,3,1,0,0,13,0,4,1,0,0,,,0,4,0
+CN-1FAA6898,CN,深圳市人民医院龙华分院,Shenzhen People's Hospital Longhua Branch,55,13,0,21,7,3,1,4,2,0,0,13,0,4,1,0,0,15F | 16F | 1F | 2F | 7F | 8F | B1,,0,4,0
 CN-E4FE2B5F,CN,香港大学深圳医院一期,The University of Hong Kong-Shenzhen Hospital Phase I,13,12,1,2,2,0,0,1,1,1,0,8,8,1,1,0,0,"1F | 2F,3F",,12,7,0
 CN-CA11A1A9,CN,雄安宣武医院一期,Xiong’an Xuanwu Hospital Phase I,13,12,0,0,0,0,0,0,0,5,5,6,6,1,1,0,0,,,1,5,0
 CY-C2C09B64,CY,尼科西亚综合医院,Nicosia General Hospital,17,14,0,3,2,2,1,0,0,0,0,12,11,0,0,0,0,B1 | G,,3,8,0
 GE-AC81FC22,GE,第比利斯美式医院,American Hospital Tbilisi,7,7,0,1,1,0,0,0,0,6,6,0,0,0,0,0,0,,,3,1,0
 HK-7022C26A,HK,天水围医院,Tin Shui Wai Hospital,28,28,1,3,3,0,0,2,2,2,2,11,11,2,2,0,0,4F | 7F | G,,6,5,0
-IN-0F595BBB,IN,JSW 桑吉瓦尼综合医院,JSW Sanjeevani Multispeciality Hospital,62,32,0,8,4,2,1,2,1,0,0,34,18,2,1,0,0,First | G | Second | 屋面,,3,6,0
-IN-CA125B46,IN,共生国际大学医院与研究中心,Symbiosis University Hospital and Research Centre,39,16,0,5,3,0,0,5,3,0,0,8,8,4,1,0,0,G,,9,4,0
+IN-0F595BBB,IN,JSW 桑吉瓦尼综合医院,JSW Sanjeevani Multispeciality Hospital,64,34,0,8,4,2,1,2,1,0,0,34,18,3,2,0,0,First | G | Second | 屋面,,3,6,0
+IN-CA125B46,IN,共生国际大学医院与研究中心,Symbiosis University Hospital and Research Centre,52,29,0,5,3,0,0,5,3,0,0,20,20,4,1,0,0,G,,9,4,0
 ID-AFFC3DE2,ID,朋多英达宾塔罗再也医院,Pondok Indah Bintaro Jaya Hospital,36,6,0,2,1,0,0,2,1,0,0,30,4,1,0,0,0,1F,,10,14,0
 IR-84FAF634,IR,拉什特帕尔斯医院,Pars Hospital,80,37,0,6,3,0,0,4,2,0,0,47,20,2,1,0,0,,,0,0,0
-IQ-03CB1196,IQ,纳西里耶综合教学医院,Nasiriyah General Teaching Hospital,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,3,10,0
+IQ-03CB1196,IQ,纳西里耶综合教学医院,Nasiriyah General Teaching Hospital,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,3,26,0
 IL-236EA4D1,IL,哈达萨医院戴维森住院塔楼,Hadassah Ein Kerem – Sarah Wetsman Davidson Hospital Tower,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,2,0,0
 JP-08373ECC,JP,兵库县立播磨姬路综合医疗中心,Hyogo Prefectural Harima-Himeji General Medical Center,14,13,1,0,0,0,0,0,0,0,0,2,1,0,0,12,12,,10F | 11F | 12F | 1F | 2F | 3F | 4F | 5F | 6F | 7F | 8F | 9F,18,6,0
 JP-D259E389,JP,神户市立医疗中心中央市民医院,Kobe City Medical Center General Hospital,14,14,1,0,0,0,0,0,0,0,0,5,5,0,0,9,9,,1F | 2F | 3F | 4F | 5F,3,15,0
 JP-C73C9081,JP,北里大学医院主楼,Kitasato University Hospital Main Building,20,20,3,1,1,0,0,0,0,0,0,6,6,0,0,7,7,,1F | 2F | 3F | 4F | 5F | 6F | B1,10,36,0
 JP-36A5F5BE,JP,土浦协同医院,Tsuchiura Kyodo General Hospital,3,2,1,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,10,2,0
 JO-A2E378C9,JO,阿卜达利医院,Abdali Hospital,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,6,0,0
-KZ-2BD5F349,KZ,哈萨克斯坦总统事务管理局医疗中心医院住院综合楼,Medical Center Hospital of the Presidential Affairs Administration – Inpatient Block,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,5,0,0
+KZ-2BD5F349,KZ,哈萨克斯坦总统事务管理局医疗中心医院住院综合楼,Medical Center Hospital of the Presidential Affairs Administration – Inpatient Block,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,5,5,0
 KW-EDC04590,KW,贾比尔·艾哈迈德医院,Sheikh Jaber Al Ahmad Al Sabah Hospital,5,4,0,0,0,0,0,0,0,0,0,5,4,0,0,0,0,,,4,0,0
 KG-317C03CD,KG,比什凯克 Medartis 综合诊疗中心,Medartis Multidisciplinary Medical and Diagnostic Centre,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,2,1,0
 LA-EE02D373,LA,万象玛霍索医院改扩建一期,Mahosot Hospital Redevelopment Phase I,2,2,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,,,3,2,0
 LB-2FFA02A2,LB,贝鲁特卡兰蒂纳公立大学医院新楼,Karantina University Public Hospital New Building,8,8,0,0,0,0,0,0,0,1,1,7,7,0,0,0,0,,,8,0,0
 MO-BE4A3674,MO,离岛医疗综合体北京协和医院澳门医学中心,Islands Healthcare Complex – Macao Medical Center of Peking Union Medical College Hospital,6,6,0,0,0,0,0,0,0,1,1,4,4,0,0,0,0,,,3,5,0
-MY-749F51DF,MY,吉隆坡城中园医疗中心,ParkCity Medical Centre,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,3,1,0
+MY-749F51DF,MY,吉隆坡城中园医疗中心,ParkCity Medical Centre,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,10,1,0
 MV-5DA9B17E,MV,马累达鲁马万塔医院,Dharumavantha Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
 MN-EBDC2AD0,MN,乌兰巴托英特美德国际医院,Intermed International Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,3,0,0
-MM-60662E4D,MM,仰光阿育国际医院,Ar Yu International Hospital,2,2,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,,,5,2,0
+MM-60662E4D,MM,仰光阿育国际医院,Ar Yu International Hospital,4,4,0,0,0,0,0,0,0,2,2,2,2,0,0,0,0,,,6,2,0
 NP-F48FE157,NP,巴亚尔帕塔地区医院,Bayalpata Regional Hospital,30,30,0,0,0,0,0,4,4,0,0,21,21,3,3,0,0,,,1,8,0
-KP-002A74B0,KP,平壤综合医院,Pyongyang General Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
-OM-84479D79,OM,尼兹瓦医院,Nizwa Hospital,3,3,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,22,73,0
+KP-002A74B0,KP,平壤综合医院,Pyongyang General Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,1,0
+OM-84479D79,OM,尼兹瓦医院,Nizwa Hospital,4,4,0,0,0,0,0,0,0,1,1,2,2,0,0,0,0,,,22,73,0
 PK-90D23491,PK,阿迦汗大学医院与医学院,Aga Khan University Hospital and Medical School,5,5,0,0,0,0,0,0,0,0,0,4,4,1,1,0,0,,,0,2,0
 PS-0D42EE7F,PS,拉姆安拉阿拉伯咨询医院,Istishari Arab Hospital,3,2,1,0,0,0,0,0,0,2,1,1,1,0,0,0,0,,,2,4,0
 PH-36804FE0,PH,圣路加医疗中心环球城院区,St. Luke’s Medical Center – Global City,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,1,1,0
 QA-46BAB7C8,QA,沃克拉医院,Al Wakra Hospital,9,8,0,1,1,1,1,1,1,0,0,2,2,0,0,0,0,G,,6,19,0
-SA-38B6749E,SA,苏莱曼·哈比卜胡拜尔医院,Dr. Sulaiman Al Habib Khobar Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,13,4,0
-SG-4FC004C9,SG,邱德拔医院,Khoo Teck Puat Hospital,15,15,1,0,0,0,0,0,0,0,0,13,13,1,1,0,0,,,1,10,0
+SA-38B6749E,SA,苏莱曼·哈比卜胡拜尔医院,Dr. Sulaiman Al Habib Khobar Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,13,4,0
+SG-4FC004C9,SG,邱德拔医院,Khoo Teck Puat Hospital,16,16,1,0,0,0,0,1,1,0,0,13,13,1,1,0,0,,,1,10,0
 SG-C29AABFD,SG,黄廷方综合医院与裕廊社区医院,Ng Teng Fong General Hospital and Jurong Community Hospital,8,8,1,0,0,0,0,0,0,0,0,7,7,0,0,1,1,,1F,3,1,0
-SG-9BABDE27,SG,盛港综合医院与盛港社区医院,Sengkang General Hospital and Sengkang Community Hospital,3,2,1,0,0,0,0,0,0,1,1,1,1,0,0,1,0,,,3,1,0
-KR-66A5594B,KR,首尔大学盆唐医院新馆,Seoul National University Bundang Hospital New Building,52,17,0,4,0,4,0,2,0,0,0,4,4,0,0,13,13,,10F | 11F | 1F | 2F | 3F | 4F | 5F | 6F | 8F | 9F | B1F | B2F | B3F,0,1,0
+SG-9BABDE27,SG,盛港综合医院与盛港社区医院,Sengkang General Hospital and Sengkang Community Hospital,5,4,1,1,1,0,0,0,0,1,1,2,2,0,0,1,0,,,7,1,0
+KR-66A5594B,KR,首尔大学盆唐医院新馆,Seoul National University Bundang Hospital New Building,71,36,0,8,4,8,4,4,2,0,0,13,13,0,0,13,13,"1F | 3F | 4F | 7F,8F",10F | 11F | 1F | 2F | 3F | 4F | 5F | 6F | 8F | 9F | B1F | B2F | B3F,0,1,0
 KR-072489FB,KR,首尔峨山医院,Asan Medical Center,2,2,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,1F,1,33,0
-LK-9120780B,LK,汉班托塔地区综合医院,District General Hospital Hambantota,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,9,3,0
+LK-9120780B,LK,汉班托塔地区综合医院,District General Hospital Hambantota,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,10,3,0
 SY-CB6E049E,SY,大马士革穆瓦萨特大学医院,Al-Mouwasat University Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,1,0
 TW-513B12DB,TW,台大医院新竹生医园区分院,National Taiwan University Hospital Hsinchu Biomedical Park Branch,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,0,4,0
 TJ-A02DE954,TJ,杜尚别独立医疗中心,Istiqlol Medical Complex,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,0,0
 TH-A6AE30DA,TH,曼谷梅德帕克医院,MedPark Hospital,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,,,3,0,0
-TH-646BFC99,TH,孔敬拉差帕医院,Ratchaphruek Hospital,65,31,0,11,5,8,4,4,2,0,0,37,17,1,1,0,0,"1F | 2F | 3F | 4F | 5F,6F–11F,12F,13F,14F",,10,0,0
-TL-E7223764,TL,包考爱德华多·希梅内斯地区医院,Eduardo Ximenes Regional Hospital,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,1,5,0
-TM-DBBA19BC,TM,列巴普州多科综合医院,Lebap Multiprofile Hospital,5,5,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,,,2,0,0
+TH-646BFC99,TH,孔敬拉差帕医院,Ratchaphruek Hospital,66,32,0,11,5,8,4,4,2,0,0,37,17,1,1,0,0,"1F | 2F | 3F | 4F | 5F,6F–11F,12F,13F,14F",,10,0,0
+TL-E7223764,TL,包考爱德华多·希梅内斯地区医院,Eduardo Ximenes Regional Hospital,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,1,6,0
+TM-DBBA19BC,TM,列巴普州多科综合医院,Lebap Multiprofile Hospital,5,5,0,0,0,0,0,0,0,0,0,5,5,0,0,0,0,,,5,0,0
 TR-A7105482,TR,伊斯坦布尔巴沙克谢希尔松樱城市医院,Başakşehir Çam ve Sakura Şehir Hastanesi,5,3,1,0,0,0,0,0,0,2,1,3,2,0,0,0,0,,,17,5,0
 AE-5AEAFC6C,AE,克利夫兰诊所阿布扎比医院,Cleveland Clinic Abu Dhabi,6,6,1,0,0,0,0,0,0,3,3,3,3,0,0,0,0,,,4,11,0
 UZ-AC79F991,UZ,塔什干 AKFA Medline 综合医疗中心,AKFA Medline Medical Center,1,1,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,,,4,0,0
-VN-D1FB31BE,VN,河内时代城 Vinmec 国际综合医院,Vinmec Times City International General Hospital,2,2,0,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,3F,7,7,0
+VN-D1FB31BE,VN,河内时代城 Vinmec 国际综合医院,Vinmec Times City International General Hospital,4,4,0,0,0,0,0,0,0,0,0,3,3,0,0,1,1,,3F,7,7,0
 YE-5C9EADA6,YE,亚丁综合医院与心脏中心,Aden General Hospital and Cardiology Center,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,9,0
 AL-4B291F8A,AL,地拉那特蕾莎修女大学医院中心中央楼,"Qendra Spitalore Universitare Nënë Tereza, Spitali Qendror",1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,2,0
 AD-DADA8194,AD,梅里切尔圣母医院,Hospital Nostra Senyora de Meritxell,4,4,1,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,3,5,0
 AT-B496ACA4,AT,维也纳弗洛里茨多夫医院,Klinik Floridsdorf – Krankenhaus Nord,8,5,1,1,1,0,0,2,2,1,0,2,1,1,1,1,1,OG1,"0,1F,2F,3F,4F,5F,6F,7F",0,4,0
 BY-38E869D5,BY,格罗德诺州医院新综合楼,Grodno Regional Hospital – New Complex,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,1,0,0
 BE-5F929011,BE,科特赖克格罗宁厄综合医院,AZ Groeninge,6,1,1,0,0,0,0,0,0,0,0,1,1,0,0,5,0,,,1,14,0
-BA-57C1A1DD,BA,波黑塞族共和国大学临床中心改扩建,"University Clinical Centre of the Republic of Srpska, Banja Luka",9,9,1,0,0,0,0,0,0,0,0,7,7,1,1,0,0,,,5,3,0
+BA-57C1A1DD,BA,波黑塞族共和国大学临床中心改扩建,"University Clinical Centre of the Republic of Srpska, Banja Luka",9,9,1,0,0,0,0,0,0,0,0,7,7,1,1,0,0,,,8,12,0
 BG-C43B0BFA,BG,圣索菲亚综合医院二号楼,"St. Sofia General Hospital, Building II",6,5,0,0,0,0,0,0,0,0,0,6,5,0,0,0,0,,,1,0,0
 HR-5545A913,HR,普拉综合医院,Opća bolnica Pula,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,4,0
 CZ-D675A0C3,CZ,纳霍德地区医院J楼与K楼,"Oblastní nemocnice Náchod, pavilony J a K",18,13,0,1,1,0,0,0,0,4,3,3,2,3,2,1,1,5F,,12,8,0
 DK-F5B92F58,DK,奥胡斯大学医院,Aarhus University Hospital,6,4,1,0,0,0,0,0,0,0,0,5,4,0,0,1,0,,,2,9,0
 EE-4A438700,EE,塔尔图大学医院二期,"Tartu University Hospital, Phase 2",2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,1,4,0
-FI-9905471D,FI,芬兰中部诺瓦医院,"Hospital Nova, Central Finland",97,35,1,16,7,5,2,5,2,0,0,47,8,0,0,15,15,1F | 2F | 3F | 4F | 5F | 7F,1F | 2F | 3F | 5F | 6F | 7F,2,1,0
-FR-28025D5B,FR,马恩拉瓦莱医院中心,Centre Hospitalier de Marne-la-Vallée,70,3,0,11,0,1,0,2,0,0,0,45,3,1,0,0,0,,,3,2,0
+FI-9905471D,FI,芬兰中部诺瓦医院,"Hospital Nova, Central Finland",99,37,1,18,9,5,2,5,2,0,0,47,8,0,0,15,15,1F | 2F | 3F | 4F | 5F | 6F | 7F | B1,1F | 2F | 3F | 5F | 6F | 7F,2,1,0
+FR-28025D5B,FR,马恩拉瓦莱医院中心,Centre Hospitalier de Marne-la-Vallée,84,17,0,15,4,2,1,4,2,0,0,45,3,4,3,0,0,2F,,3,2,0
 FR-B88BF6DA,FR,北弗朗什-孔泰医院,Hôpital Nord Franche-Comté,6,5,1,0,0,0,0,0,0,0,0,6,5,0,0,0,0,,,0,4,0
 DE-3F5DDD42,DE,哈弗尔河畔勃兰登堡大学医院东西翼及主楼改造,"Universitätsklinikum Brandenburg an der Havel, West und Ost",6,4,0,0,0,0,0,0,0,0,0,5,4,1,0,0,0,,,0,4,0
 GR-AA0F5A5C,GR,亚历山德鲁波利斯大学综合医院,University General Hospital of Alexandroupolis,5,4,1,0,0,0,0,0,0,0,0,4,3,1,1,0,0,,,7,20,0
 HU-C022162E,HU,塞格德大学圣捷尔吉·阿尔伯特临床中心新楼,"Szent-Györgyi Albert Klinikai Központ, 265 ágyas új klinikai tömb",5,4,0,0,0,0,0,0,0,0,0,5,4,0,0,0,0,,,2,0,0
 IS-1B07C521,IS,雷克雅未克市立医院福斯沃古尔院区,"Borgarspítalinn, Fossvogur",1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,1,0
 IE-F5541616,IE,都柏林仁慈圣母大学医院惠蒂楼,"Mater Misericordiae University Hospital, Whitty Wing",1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,6,18,0
-IT-3BDB7D83,IT,米兰圣拉斐尔医院冰山楼,"Ospedale San Raffaele, Iceberg",38,1,1,0,0,2,0,1,0,0,0,31,1,1,0,0,0,,,1,0,0
+IT-3BDB7D83,IT,米兰圣拉斐尔医院冰山楼,"Ospedale San Raffaele, Iceberg",41,4,1,0,0,4,2,2,1,0,0,31,1,1,0,0,0,,,1,0,0
 IT-4225BEDA,IT,梅斯特雷天使医院,Ospedale dell’Angelo di Mestre,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,3,0
 LV-D65F5608,LV,保尔斯·斯特拉金什临床大学医院A楼一期,"Pauls Stradiņš Clinical University Hospital, Building A Phase 1",13,12,1,0,0,0,0,0,0,0,0,12,11,0,0,1,1,,,1,3,0
-LI-250E3135,LI,列支敦士登国家医院病房扩建,Liechtensteinisches Landesspital – Ward Extension,5,5,3,0,0,0,0,0,0,0,0,5,5,0,0,0,0,,,3,66,0
+LI-250E3135,LI,列支敦士登国家医院病房扩建,Liechtensteinisches Landesspital – Ward Extension,5,5,3,0,0,0,0,0,0,0,0,5,5,0,0,0,0,,,3,102,0
 LT-0A68DBAE,LT,考纳斯大学医院原院区,"Kaunas Clinics, original complex",2,2,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,,4,10,0
 LU-9E8EA7D3,LU,基希贝格医院,Hôpital Kirchberg,7,7,2,0,0,0,0,0,0,0,0,7,7,0,0,0,0,,,1,2,0
 MT-ADC19CB3,MT,马耳他圣母医院,Mater Dei Hospital,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,G,1,11,0
 MD-4BBD995F,MD,基希讷乌梅德帕克国际医院,Medpark International Hospital,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,0,1,0
 MC-CB3274AA,MC,格蕾丝王妃医院,Centre Hospitalier Princesse Grace,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,,,4,29,0
-ME-CD896C30,ME,巴尔综合医院,Opšta bolnica Bar,8,8,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,4,11,0
-NL-4D85EE3B,NL,鹿特丹伊拉斯谟大学医学中心,Erasmus MC,22,6,0,0,0,0,0,0,0,0,0,5,4,0,0,2,2,,,6,6,0
+ME-CD896C30,ME,巴尔综合医院,Opšta bolnica Bar,8,8,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,4,17,0
+NL-4D85EE3B,NL,鹿特丹伊拉斯谟大学医学中心,Erasmus MC,34,18,0,0,0,0,0,0,0,6,6,11,10,0,0,2,2,,,6,6,0
 MK-6B08AAB7,MK,斯科普里阿奇巴德姆西斯蒂娜医院,Acıbadem Sistina Hospital,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,2,4,0
-NO-A42CF687,NO,阿克什胡斯大学医院,Akershus University Hospital,47,14,1,3,0,0,0,0,0,0,0,42,14,1,0,1,0,,,2,3,0
+NO-A42CF687,NO,阿克什胡斯大学医院,Akershus University Hospital,50,17,1,6,3,0,0,0,0,0,0,42,14,1,0,1,0,1F | 2F | 5F,,2,3,0
 NO-0A6245D3,NO,东福尔医院卡尔内斯院区,"Østfold Hospital, Kalnes",16,15,0,0,0,0,0,0,0,0,0,6,5,0,0,10,10,,01 | 02 | 03 | 04 | 1F | 2F | 3F | 4F | U | U1,4,2,0
 PL-070D498B,PL,克拉科夫大学医院普罗科齐姆新院,Szpital Uniwersytecki w Krakowie-Prokocimiu,7,7,0,1,1,0,0,0,0,0,0,5,5,0,0,1,1,L+1,,5,7,0
 PT-2712245D,PT,贝阿特丽斯·安热洛医院,Hospital Beatriz Ângelo,21,4,0,0,0,0,0,0,0,0,0,19,4,0,0,0,0,,,0,0,0
 RO-9C86B705,RO,布加勒斯特梅迪科弗皮佩拉医院,Spitalul Medicover Pipera,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,2,0
-RU-E0697819,RU,莫斯科科穆纳尔卡多学科医疗中心一期,"Многопрофильный медицинский центр «Новомосковский», Коммунарка, первая очередь",6,2,1,2,0,0,0,0,0,0,0,3,2,1,0,0,0,,,6,1,0
+RU-E0697819,RU,莫斯科科穆纳尔卡多学科医疗中心一期,"Многопрофильный медицинский центр «Новомосковский», Коммунарка, первая очередь",8,3,1,3,0,0,0,0,0,0,0,4,3,1,0,0,0,,,6,1,0
 SM-059FB0BE,SM,圣马力诺国立医院,Ospedale di Stato della Repubblica di San Marino,9,9,1,4,4,0,0,0,0,0,0,3,3,0,0,1,1,"3F,4F | 4F | 半地下层",,5,10,0
 RS-159A5D40,RS,塞尔维亚大学临床中心一期,"Univerzitetski klinički centar Srbije, Phase 1",4,4,1,0,0,0,0,0,0,3,3,1,1,0,0,0,0,,,9,1,0
 SK-F43D70A8,SK,布拉迪斯拉发博里医院,Bory Hospital,3,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,5,1,0
 SI-23BA5C29,SI,卢布尔雅那大学临床中心,Univerzitetni klinični center Ljubljana,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,0,3,0
-ES-9E2B7143,ES,胡安·卡洛斯国王大学医院,Hospital Universitario Rey Juan Carlos,65,12,2,3,1,0,0,2,1,0,0,49,9,1,0,4,0,,,19,19,0
-ES-8CC2B6C9,ES,比戈阿尔瓦罗·孔凯罗医院,Hospital Álvaro Cunqueiro,14,1,1,3,0,0,0,1,0,0,0,10,1,0,0,0,0,,,1,1,0
+ES-9E2B7143,ES,胡安·卡洛斯国王大学医院,Hospital Universitario Rey Juan Carlos,66,13,2,3,1,0,0,2,1,0,0,49,9,1,0,4,0,,,19,19,0
+ES-8CC2B6C9,ES,比戈阿尔瓦罗·孔凯罗医院,Hospital Álvaro Cunqueiro,23,10,1,6,3,3,3,2,1,0,0,12,3,0,0,0,0,,,1,1,0
 SE-58C83F22,SE,卡罗琳斯卡大学医院索尔纳新院,Karolinska University Hospital Solna,6,4,0,0,0,0,0,0,0,0,0,4,3,1,1,1,0,,,4,4,0
 CH-A4EDFD52,CH,里维埃拉沙布莱医院,Hôpital Riviera-Chablais Vaud Valais,15,13,0,3,2,1,1,2,1,0,0,8,8,1,1,0,0,2F | G,,2,6,0
 UA-46B331D5,UA,基辅多布罗布特巴然大道综合医疗中心,"Dobrobut Multidisciplinary Medical Centre, Bazhana Avenue",4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,1,0,0
@@ -182,23 +182,23 @@ GB-B7841499,GB,伯明翰伊丽莎白女王医院,Queen Elizabeth Hospital Birmin
 GB-6FED1067,GB,南米德医院布鲁内尔楼,Southmead Hospital – Brunel Building,7,6,1,0,0,0,0,0,0,0,0,6,5,0,0,1,1,,,4,1,0
 GB-CC1CCA94,GB,格拉斯哥伊丽莎白女王大学医院与皇家儿童医院,Queen Elizabeth University Hospital and Royal Hospital for Children,2,2,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,,8,0,0
 GB-02EAFE46,GB,皇家伦敦医院新院,The Royal London Hospital,7,7,1,0,0,0,0,0,0,0,0,6,6,0,0,1,1,,G,3,1,0
-AG-FF18B447,AG,莱斯特·伯德爵士医疗中心,Sir Lester Bird Medical Centre,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,6,12,0
+AG-FF18B447,AG,莱斯特·伯德爵士医疗中心,Sir Lester Bird Medical Centre,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,6,13,0
 BS-DD80986C,BS,玛格丽特公主医院重症综合楼,Princess Margaret Hospital – Critical Care Block,5,4,1,0,0,0,0,0,0,0,0,5,4,0,0,0,0,,,3,0,0
 BB-EF6A36BA,BB,巴巴多斯伊丽莎白女王医院,Queen Elizabeth Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,4,1,0
-BZ-5564E20B,BZ,卡尔·休斯纳纪念医院,Karl Heusner Memorial Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,4,2,0
+BZ-5564E20B,BZ,卡尔·休斯纳纪念医院,Karl Heusner Memorial Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,5,2,0
 CA-944ACD1B,CA,蒙特利尔大学医院医疗主楼,Centre hospitalier de l’Université de Montréal – Hôpital,36,34,1,25,25,3,3,1,1,1,0,4,3,2,2,0,0,10F | 11F | 12F | 13.1F | 13F | 14F | 15.1F | 15F | 1F | 2F | 3F | 4F | 5.1F | 5.2F | 5F | 6F | 7F | 8F | 9F | B1 | B2 | B3 | B4 | B5 | G,,12,5,0
 CA-5539DEAF,CA,亨伯河医院,Humber River Hospital,4,3,2,0,0,0,0,0,0,0,0,3,2,0,0,1,1,,"0,1F",2,12,0
 CA-08E20696,CA,科尔特卢奇旺市医院,Cortellucci Vaughan Hospital,3,2,1,0,0,0,0,0,0,0,0,2,2,0,0,1,0,,,1,4,0
-CR-F675A8A5,CR,图里亚尔瓦威廉·艾伦·泰勒医院,Hospital William Allen Taylor,2,1,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,,,3,6,0
-CU-FEE971C9,CU,阿梅赫拉斯兄弟内外科综合医院,Hospital Clínico Quirúrgico Hermanos Ameijeiras,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,8,4,0
+CR-F675A8A5,CR,图里亚尔瓦威廉·艾伦·泰勒医院,Hospital William Allen Taylor,3,2,0,0,0,0,0,0,0,2,1,1,1,0,0,0,0,,,3,7,0
+CU-FEE971C9,CU,阿梅赫拉斯兄弟内外科综合医院,Hospital Clínico Quirúrgico Hermanos Ameijeiras,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,8,10,0
 DM-173198F2,DM,中多友谊医院三期医技楼,Dominica-China Friendship Hospital – Phase 3,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,3,0,0
 DO-173AC24B,DO,何塞·华金·普埃略内外科综合医院,Hospital General Clínico Quirúrgico Dr. José Joaquín Puello,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,8,0,0
 SV-33ACF84A,SV,圣米格尔地区社保医院,Hospital Regional de San Miguel del ISSS,2,1,0,0,0,0,0,0,0,0,0,2,1,0,0,0,0,,,6,1,0
-GD-42376FB2,GD,圣乔治综合医院一期,St. George’s General Hospital – Phase One,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,3,4,0
-GT-616F4D82,GT,克萨尔特南戈社保综合医院,Hospital General de Quetzaltenango del IGSS,8,7,0,0,0,0,0,0,0,0,0,8,7,0,0,0,0,,,4,2,0
+GD-42376FB2,GD,圣乔治综合医院一期,St. George’s General Hospital – Phase One,3,3,0,0,0,0,0,0,0,0,0,3,3,0,0,0,0,,,4,4,0
+GT-616F4D82,GT,克萨尔特南戈社保综合医院,Hospital General de Quetzaltenango del IGSS,8,7,0,0,0,0,0,0,0,0,0,8,7,0,0,0,0,,,6,5,0
 HT-BC0E1A58,HT,米尔巴莱大学医院,Hôpital Universitaire de Mirebalais,3,2,0,0,0,0,0,0,0,1,1,1,0,1,1,0,0,,,1,2,0
-HN-5D1113CE,HN,洪都拉斯教学医院内外科楼,Hospital Escuela – Bloque Médico Quirúrgico,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,5,4,0
-JM-CA311D20,JM,康沃尔地区医院,Cornwall Regional Hospital,3,3,0,0,0,0,0,0,0,1,1,2,2,0,0,0,0,,,8,6,0
+HN-5D1113CE,HN,洪都拉斯教学医院内外科楼,Hospital Escuela – Bloque Médico Quirúrgico,4,4,0,0,0,0,0,0,0,0,0,4,4,0,0,0,0,,,6,5,0
+JM-CA311D20,JM,康沃尔地区医院,Cornwall Regional Hospital,3,3,0,0,0,0,0,0,0,1,1,2,2,0,0,0,0,,,11,7,0
 MX-57EF1C54,MX,桑布拉诺·埃利翁医院,Hospital Zambrano Hellion,6,5,0,0,0,0,0,0,0,0,0,6,5,0,0,0,0,,,3,0,0
 NI-3FBC1BBB,NI,奇南德加毛里西奥·阿卜达拉省医院,Hospital Departamental Dr. Mauricio Abdalah,16,16,0,13,13,0,0,0,0,1,1,1,1,1,1,0,0,G | 上层,,5,5,0
 PA-7713CDC4,PA,太平洋健康医院东海岸院区,Hospital Pacífica Salud – Costa del Este,5,5,0,0,0,0,0,0,0,5,5,0,0,0,0,0,0,,,2,0,0
@@ -207,9 +207,9 @@ LC-7DB49253,LC,欧文·金欧盟医院,Owen King EU Hospital,2,2,0,0,0,0,0,0,0,0
 VC-EFBAD612,VC,米尔顿·卡托纪念医院,Milton Cato Memorial Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,1,0
 TT-FC4D31F5,TT,阿利玛综合医院,Arima General Hospital,7,7,0,0,0,0,0,0,0,0,0,7,7,0,0,0,0,,,3,0,0
 TT-8AA0F882,TT,福廷角医院,Point Fortin Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,4,0
-US-AA8435B0,US,约翰斯·霍普金斯医院扎耶德塔及布隆伯格儿童中心,The Johns Hopkins Hospital – Sheikh Zayed Tower and Bloomberg Children’s Center,23,4,0,0,0,0,0,0,0,0,0,5,4,1,0,11,0,,,4,0,0
+US-AA8435B0,US,约翰斯·霍普金斯医院扎耶德塔及布隆伯格儿童中心,The Johns Hopkins Hospital – Sheikh Zayed Tower and Bloomberg Children’s Center,29,10,0,0,0,0,0,0,0,0,0,11,10,1,0,11,0,,,4,0,0
 US-C182DFAB,US,麻省总医院伦德楼,Massachusetts General Hospital – Lunder Building,13,10,1,0,0,0,0,0,0,0,0,10,10,0,0,3,0,,,0,6,0
-US-E2F89603,US,拉什大学医学中心新住院塔楼,Rush University Medical Center – New Hospital Tower,71,22,1,4,0,0,0,4,1,0,0,53,19,1,0,2,1,,,0,8,0
+US-E2F89603,US,拉什大学医学中心新住院塔楼,Rush University Medical Center – New Hospital Tower,79,30,1,9,5,0,0,6,3,0,0,53,19,1,0,2,1,标准层,,0,8,0
 US-ED6528A6,US,俄亥俄州立大学医院新楼,The Ohio State University Hospital,9,8,1,0,0,0,0,0,0,2,2,6,5,0,0,1,1,,,3,3,0
 US-E0C4845E,US,帕克兰新医院,New Parkland Hospital,21,18,1,4,4,0,0,0,0,0,0,14,13,1,1,2,0,,,7,9,0
 US-22944FD0,US,丹佛圣约瑟夫医院,Saint Joseph Hospital,17,17,0,1,1,0,0,0,0,0,0,10,10,1,1,1,1,,,6,33,0
@@ -220,9 +220,9 @@ US-9C5B6CDE,US,宾夕法尼亚大学医院新综合楼,Hospital of the Universit
 US-A4FA78B4,US,梅奥诊所卫理公会院区艾森伯格楼,"Mayo Clinic Hospital, Methodist Campus – Eisenberg Building",6,5,0,0,0,0,0,0,0,0,0,1,1,0,0,3,2,,Street/Lobby | Subway,6,2,0
 US-5D6FDCDC,US,文图拉县医疗中心替代住院楼,Ventura County Medical Center – Hospital Replacement Wing,5,3,0,0,0,0,0,0,0,0,0,4,3,0,0,1,0,,,1,3,0
 AU-F4FE847F,AU,皇家阿德莱德医院,Royal Adelaide Hospital,10,8,1,0,0,0,0,0,0,0,0,8,8,0,0,2,0,,,4,0,0
-AU-0427851D,AU,本迪戈医院,Bendigo Hospital,36,17,0,6,4,4,2,3,2,0,0,14,1,2,1,1,1,"B1,L00 | L00 | L01,L02",,6,13,0
+AU-0427851D,AU,本迪戈医院,Bendigo Hospital,41,22,0,8,6,6,4,4,3,0,0,14,1,2,1,1,1,"1F | B1,L00 | G | L00 | L01,L02",,6,13,0
 AU-C7DF1981,AU,阳光海岸大学医院,Sunshine Coast University Hospital,9,6,0,0,0,0,0,0,0,0,0,6,6,0,0,3,0,,,0,1,0
-AU-B9704951,AU,北部海滩医院,Northern Beaches Hospital,35,15,1,8,4,2,2,3,3,1,1,18,3,1,1,1,0,,,3,8,0
+AU-B9704951,AU,北部海滩医院,Northern Beaches Hospital,39,19,1,12,8,2,2,3,3,1,1,18,3,1,1,1,0,1F | 5F | G,,3,8,0
 AU-53895A64,AU,菲奥娜·斯坦利医院,Fiona Stanley Hospital,2,2,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,"G,LG",1,1,0
 AU-EAE4D400,AU,皇家北岸医院急性医疗楼,Royal North Shore Hospital – Acute Services Building,37,32,0,10,10,8,8,1,1,4,4,5,4,4,4,2,0,L0 | L1 | L11 | L2 | L3 | L4 | L5 | L6 | L7 | L8,,3,6,0
 FJ-E1018E3E,FJ,巴镇分区医院,Ba Sub-Divisional Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,2,0,0
@@ -235,37 +235,37 @@ NZ-06E89969,NZ,基督城医院怀帕帕综合急性医疗楼,Christchurch Hospit
 NZ-A404A618,NZ,怀卡托医院米德临床中心,Waikato Hospital – Meade Clinical Centre,9,8,0,0,0,0,0,0,0,0,0,8,7,0,0,1,1,,,2,0,0
 PW-70AD4636,PW,帕劳国家医院,Belau National Hospital,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,1,3,0
 PG-0CB15ED7,PG,恩加省新医院,New Enga Provincial Hospital,2,1,0,0,0,0,0,0,0,1,1,0,0,1,1,0,0,,,0,0,0
-WS-CA9FAD3E,WS,萨摩亚国家医疗中心一期,Tupua Tamasese Meaole Hospital – Phase 1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,3,5,0
+WS-CA9FAD3E,WS,萨摩亚国家医疗中心一期,Tupua Tamasese Meaole Hospital – Phase 1,1,1,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,,,7,7,0
 SB-09546DA2,SB,吉佐医院,Gizo Hospital,5,4,0,2,2,1,1,1,1,0,0,0,0,1,1,0,0,"1F,2F | 地坑,屋面",,4,4,0
 TO-EE6F10F7,TO,维奥拉医院医技与住院楼改扩建,Vaiola Hospital – Clinical Service and Ward Buildings,8,8,0,3,3,2,2,1,1,0,0,0,0,0,0,0,0,"1F | 2F,屋面 | 屋面",,20,3,171
 TV-B8579FBA,TV,玛格丽特公主医院,Princess Margaret Hospital,16,16,0,3,3,0,0,5,5,0,0,0,0,0,0,0,0,"1F | 上层,屋面 | 屋面",,22,0,91
 VU-26E99E74,VU,维拉中央医院综合诊疗楼改建,Vila Central Hospital – Redevelopment,6,5,0,2,2,1,1,1,1,0,0,1,1,1,1,0,0,"1F,2F | 地坑,屋面",,11,3,0
-AR-6E23F81A,AR,布宜诺斯艾利斯佩德罗·马略海军医院,Hospital Naval Buenos Aires Dr. Pedro Mallo,14,1,0,1,0,0,0,0,0,0,0,1,1,0,0,0,0,,,0,0,0
+AR-6E23F81A,AR,布宜诺斯艾利斯佩德罗·马略海军医院,Hospital Naval Buenos Aires Dr. Pedro Mallo,26,13,0,3,2,0,0,0,0,0,0,11,11,0,0,0,0,,,0,0,0
 AR-70D5707A,AR,科尔多瓦阿斯图里亚斯王子市立医院,Hospital Municipal Villa El Libertador Príncipe de Asturias,11,9,0,2,2,1,1,1,1,0,0,7,6,0,0,0,0,,,1,0,0
-BO-6F273693,BO,蒙特罗医院,Hospital de Montero,6,4,0,0,0,0,0,0,0,0,0,6,4,0,0,0,0,,,10,9,0
+BO-6F273693,BO,蒙特罗医院,Hospital de Montero,7,5,0,0,0,0,0,0,0,0,0,7,5,0,0,0,0,,,12,12,0
 BR-65C4E7E5,BR,罗西奥医院,Hospital do Rocio,86,27,0,6,3,2,1,2,1,0,0,72,20,2,1,0,0,1º pavimento | 2º pavimento | Térreo,,6,1,0
 BR-A4A9C520,BR,奥萨斯库中巴医院扩建,Hospital Sino Brasileiro – ampliação,4,3,0,0,0,0,0,0,0,0,0,4,3,0,0,0,0,,,3,0,0
 CL-AD050743,CL,安托法加斯塔地区医院,Hospital Regional de Antofagasta,3,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,3,3,0
-CL-3FD3751A,CL,迈普埃尔卡门医院,Hospital El Carmen de Maipú,26,1,1,2,0,1,0,1,0,0,0,7,1,0,0,0,0,,,5,12,0
-CL-EA339560,CL,瓦斯科省医院,Hospital Provincial del Huasco Monseñor Fernando Ariztía,31,12,0,1,1,1,1,2,2,0,0,7,6,1,1,0,0,1F,,1,15,0
-CO-4B6AA27F,CO,波哥大圣菲基金会医院扩建,Fundación Santa Fe de Bogotá – ampliación hospitalaria,77,13,0,6,2,0,0,3,1,0,0,49,8,1,1,0,0,0 | 9F,,0,7,0
+CL-3FD3751A,CL,迈普埃尔卡门医院,Hospital El Carmen de Maipú,45,20,1,4,2,2,1,2,1,0,0,21,15,0,0,0,0,1F | 5F,,5,12,0
+CL-EA339560,CL,瓦斯科省医院,Hospital Provincial del Huasco Monseñor Fernando Ariztía,45,26,0,1,1,1,1,2,2,0,0,21,20,1,1,0,0,1F,,1,15,0
+CO-4B6AA27F,CO,波哥大圣菲基金会医院扩建,Fundación Santa Fe de Bogotá – ampliación hospitalaria,92,28,0,9,5,0,0,5,3,0,0,53,12,3,3,0,0,0 | 1F | 2F | 7F | 9F,,0,7,0
 EC-18EE18C7,EC,马查拉综合医院,Hospital General de Machala,15,12,0,5,4,1,1,2,2,0,0,5,3,1,1,0,0,1F | 2F | 3F | Roof,,5,12,0
 EC-FE600D29,EC,曼塔综合医院,Hospital General de Manta,23,20,0,2,2,0,0,3,3,0,0,16,15,1,1,0,0,"1F | 1F,2F",,9,9,0
 EC-F0F89849,EC,普约医院,Hospital Paramétrico de Puyo,10,7,0,2,2,0,0,3,3,0,0,4,3,0,0,0,0,,,3,2,0
 GY-E1CEEFBC,GY,戴蒙德地区医院,Diamond Regional Hospital,5,4,0,0,0,0,0,0,0,0,0,5,4,0,0,0,0,,,3,0,0
 PY-0E54C445,PY,科罗内尔奥维耶多综合医院,Hospital General de Coronel Oviedo,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,5,17,0
 PE-2099690D,PE,利马萨尔瓦多镇急诊综合医院,Hospital de Emergencias Villa El Salvador,4,1,0,3,0,0,0,0,0,0,0,0,0,1,1,0,0,,,1,16,0
-SR-A273B94F,SR,瓦尼卡地区综合医院,Regionaal Ziekenhuis Wanica,3,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,5,0,0
+SR-A273B94F,SR,瓦尼卡地区综合医院,Regionaal Ziekenhuis Wanica,3,2,0,0,0,0,0,0,0,0,0,3,2,0,0,0,0,,,6,0,0
 UY-8ACA2B56,UY,科洛尼亚医院新院区,Hospital de Colonia,2,2,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,,,1,0,0
 VE-93137DC1,VE,加拉加斯大学临床医院,Hospital Clínico Universitario de Caracas,20,19,0,1,1,1,1,0,0,0,0,16,15,1,1,0,0,,,0,0,0
 JP-66604EFD,JP,东京大学医学部附属医院,The University of Tokyo Hospital,13,13,4,0,0,0,0,0,0,0,0,4,4,0,0,9,9,,1F | 2F | 3F | 4F | 6F | 7F | B1 | B3,13,4,0
-JP-75BBF179,JP,京都大学医学部附属医院,Kyoto University Hospital,12,12,1,0,0,0,0,0,0,0,0,8,8,0,0,3,3,,"1F | 2F,3F,4F | B1",13,16,0
+JP-75BBF179,JP,京都大学医学部附属医院,Kyoto University Hospital,16,16,1,4,4,0,0,0,0,0,0,8,8,0,0,3,3,"1F,2F | 3F | 3F,4F | B2","1F | 2F,3F,4F | B1",15,16,0
 JP-345B8C8F,JP,大阪大学医学部附属医院,Osaka University Hospital,8,8,1,0,0,0,0,0,0,0,0,1,1,1,1,5,5,,1F | 2F | 3F | B1,24,9,0
 JP-20224D8B,JP,庆应义塾大学医院,Keio University Hospital,9,9,1,0,0,0,0,0,0,0,0,1,1,0,0,7,7,,1F | 2F | 3F | 4F | 5F | B1,16,85,0
 JP-69044A7E,JP,名古屋大学医学部附属医院,Nagoya University Hospital,9,9,1,0,0,0,0,0,0,0,0,3,3,0,0,6,6,,1F | 2F | 3F,5,4,0
 JP-62DAE46D,JP,九州大学医院福冈院区,"Kyushu University Hospital, Fukuoka Campus",3,3,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,"B1,1F,2F,3F,4F,5F",6,33,0
-JP-5313D312,JP,北海道大学医院,Hokkaido University Hospital,7,7,1,0,0,0,0,0,0,0,0,1,1,1,1,4,4,,1F | 2F | 3F | B1,10,2,0
-JP-B4348FFE,JP,东北大学医院,Tohoku University Hospital,7,7,0,0,0,0,0,0,0,0,0,0,0,1,1,6,6,,1F | 2F | 3F | 4F | 5F | B1,12,0,0
+JP-5313D312,JP,北海道大学医院,Hokkaido University Hospital,11,11,1,4,4,0,0,0,0,0,0,1,1,1,1,4,4,1F | B1,1F | 2F | 3F | B1,10,2,0
+JP-B4348FFE,JP,东北大学医院,Tohoku University Hospital,18,18,0,11,11,0,0,0,0,0,0,0,0,1,1,6,6,1F | 3F | B1,1F | 2F | 3F | 4F | 5F | B1,12,0,0
 SG-51D7D6E1,SG,新加坡中央医院,Singapore General Hospital,6,6,1,0,0,0,0,0,0,0,0,5,5,0,0,1,1,,,2,5,0
 SG-947E4070,SG,新加坡国立大学医院肯特岗院区,"National University Hospital, Kent Ridge",2,2,1,0,0,0,0,0,0,0,0,1,1,0,0,1,1,,,6,1,0
 US-FF24D583,US,克利夫兰诊所主院区,Cleveland Clinic Main Campus,3,3,1,0,0,0,0,0,0,0,0,2,2,0,0,1,1,,,1,0,0
@@ -289,3 +289,6 @@ PK-46CBB5FF,PK,伊斯兰堡巴基斯坦医学科学研究院医院妇幼医疗�
 LI-0135C06A,LI,列支敦士登国家医院新院方案,"Liechtensteinisches Landesspital – Neubau, Wille-Areal",17,14,0,10,10,2,2,2,2,2,2,0,0,1,1,0,0,"1F | 1F,2F | 2F | 3F | B1 | B1,B2 | G | 屋面 | 顶层",,1,0,0
 CZ-71D68242,CZ,纳霍德地区医院二期 D 楼,"Oblastní nemocnice Náchod – II. etapa, pavilon D",2,2,0,2,2,0,0,0,0,0,0,0,0,0,0,0,0,2F | 8F,,0,0,0
 LK-73E7EDF3,LK,汉班托塔地区综合医院旧院区隔离中心改造,Hambantota District General Hospital – Old Hospital Isolation Centre,3,3,0,2,2,0,0,0,0,0,0,0,0,1,1,0,0,"1F,2F,3F | 3F",,0,0,0
+GD-A3ABC95B,GD,圣乔治综合医院旧 CID 楼隔离病房改造,St. George’s General Hospital – Former CID Building Isolation Ward Retrofit,4,4,0,1,1,0,0,0,0,0,0,3,3,0,0,0,0,,,0,0,0
+SZ-5D5687F5,SZ,姆巴巴内政府医院一站式服务中心,Mbabane Government Hospital – One Stop Centre,3,1,0,1,1,0,0,1,1,1,1,0,0,0,0,0,0,G,,0,5,0
+CL-ACDA7144,CL,安托法加斯塔地区医院阿根廷大道老院区,"Hospital Regional Dr. Leonardo Guzmán de Antofagasta – Antigua sede, Avenida Argentina",8,8,0,7,7,0,0,0,0,0,0,1,1,0,0,0,0,"1F | 2F | 3F,4F | 5F | 6F | 7F | B1",,0,0,0

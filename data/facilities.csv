@@ -1223,3 +1223,64 @@ FM-49961D11,incubators,2,台,2008-09,美国内政部监察长办公室实地调�
 FM-49961D11,ct_scanners,0,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
 FM-49961D11,mri_scanners,0,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
 LI-0135C06A,planned_operating_rooms,2,间,2023,新院方案复核文本所讨论的设计规模。,https://www.regierung.li/files/attachments/schlussbericht-fachlich-technische-ueberpruefung-komplett.pdf?t=638368150185252041#page=79
+AO-AAA2A46D,daily_patient_capacity,800,人次/日,2015,罗安达总医院改扩建重新启用时的设计日接诊能力，实际工作量另记。,https://www.verangola.net/va/pt/062015/Saude/1350/
+TD-457041E5,beds,240,床,2018,医院 2018 年科室招聘简章中所载全院床位规模。,https://hopitalrenaissance-tchad.com/offre.php?id=6
+ML-9DCFA74C,beds,127,床,2020,马里 2020 年 SIH 年鉴表 XII，统计口径为当年报表所列住院床位。,https://sante.gov.ml/index.php?article=286&option=com_doctrust&slot=1&task=download.attachment#page=20
+SO-071D8536,new_dialysis_machines,5,台,2020-04-07,土耳其卫生部院方公告，新启用 5 台后共计 35 台。2021 年论文所述透析中心台数另列，不能相加。,https://somaliturkishhospital.saglik.gov.tr/TR%2C223184/hastanemizde-5-yeni-diyaliz--cihazi.html?_Dil=2
+SO-071D8536,dialysis_machines,35,台,2020-04-07,土耳其卫生部院方公告，新启用 5 台后共计 35 台。2021 年论文所述透析中心台数另列，不能相加。,https://somaliturkishhospital.saglik.gov.tr/TR%2C223184/hastanemizde-5-yeni-diyaliz--cihazi.html?_Dil=2
+SO-071D8536,beds,250,床,2023,土耳其卫生部年度报告第 1.3.2.4 节，摩加迪沙医院当年服务规模。,https://khgmickontrol.saglik.gov.tr/Home/ViewFileDuyuru/c0be471f-fe44-4b42-a557-a43b229d0cac#page=162
+ZM-0302A93A,new_build_beds,690,床,2020,中国驻赞比亚使馆经商处公布整合方案，区分新建楼与既有妇儿中心改造。全院 826 床、14 间手术室与这些分项不可相加。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,converted_mch_beds,136,床,2020,中国驻赞比亚使馆经商处公布整合方案，区分新建楼与既有妇儿中心改造。全院 826 床、14 间手术室与这些分项不可相加。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,new_build_operating_rooms,10,间,2020,中国驻赞比亚使馆经商处公布整合方案，区分新建楼与既有妇儿中心改造。全院 826 床、14 间手术室与这些分项不可相加。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,retained_mch_operating_rooms,4,间,2020,中国驻赞比亚使馆经商处公布整合方案，区分新建楼与既有妇儿中心改造。全院 826 床、14 间手术室与这些分项不可相加。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,functional_ventilators,14,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 9 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=19
+ZM-0302A93A,functional_resuscitation_devices,0,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 11 的 Levy Mwanawasa UTH 行。零为表中明确记载可用数量，未推断无设备。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=21
+ZM-0302A93A,functional_pulse_oximeters,5,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 12 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=23
+ZM-0302A93A,functional_patient_monitors,12,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 13 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=24
+ZM-0302A93A,functional_oxygen_concentrators,0,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 14 的 Levy Mwanawasa UTH 行。零为表中明确记载可用数量，未推断无设备。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=26
+ZM-0302A93A,psa_oxygen_capacity_m3_h,120,m³/h,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 17 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=27
+ZM-0302A93A,oxygen_equipped_ambulances,2,辆,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 7 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=17
+ZM-0302A93A,generators,2,台,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 6 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=16
+ZM-0302A93A,beds,730,床,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 3 的 Levy Mwanawasa UTH 行。采用表列调查床位，另见方法页所述容量 850 床和院区设计 826 床。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=13
+ZM-0302A93A,icu_beds,12,床,2020-06至08,PATH 与赞比亚卫生部医疗设备现场调查，表 3 的 Levy Mwanawasa UTH 行。按调查时点记录，区别于规划或后续捐赠。,https://media.path.org/documents/Biomedical_Equipment_for_COVID-19_Zambia_facility_assessment_final_4-20-2021.pdf#page=13
+SS-23EB097D,oxygen_plants,1,座,2021-08,朱巴教学医院院内新设制氧站，供院内及周边医疗机构使用。属于一期启用后配套，不能视为一期交付清单。,https://eyeradio.org/new-oxygen-plant-to-supply-all-hospitals/
+GM-B35D2B76,donated_oxygen_storage_systems,1,套,,Diamedica 项目回顾逐项列举捐赠，班桑医院收到一套储氧系统。院级记录，未说明是否安装于急诊楼。,https://diamedica.ams3.digitaloceanspaces.com/diamedica-celebrating-20-years-compressed.pdf#page=9
+MM-60662E4D,hemodialysis_machines,15,台,,医院血透科设备清单列明 15 台，另提到 5008S 机型，未说明该型号占比。,https://aryuhospital.com/hemodialysis-department/
+LK-9120780B,ceiling_mounted_digital_xray_units,2,台,2021-07,卫生部 2021 年绩效报告第 91 页，新院主放射科实际安装数。原计划设备及急诊未安装设备均未计入。,https://www.health.gov.lk/wp-content/uploads/2022/10/Annual-Performance-Report-2021-English-1.pdf#page=91
+TM-DBBA19BC,multifiltrate_units,2,台,2018,土库曼国家通讯社开院报道，综合医院毒理科设备，不含血液透析科。,https://tdh.gov.tm/index.php/en/post/13830/largest-in-central-asia-multiprofile-medical-centre-starts-operating-in-turkmenabat
+TM-DBBA19BC,anesthesia_resuscitation_capacity,24,人,2018,主楼麻醉复苏科同时可收治人数。,https://tdh.gov.tm/index.php/en/post/13830/largest-in-central-asia-multiprofile-medical-centre-starts-operating-in-turkmenabat
+TM-DBBA19BC,surgical_departments,3,个,2018,综合医院外科部门，每个设独立手术室，此外另有小手术室。,https://tdh.gov.tm/index.php/en/post/13830/largest-in-central-asia-multiprofile-medical-centre-starts-operating-in-turkmenabat
+JP-75BBF179,ips_center_floor_3_beds,15,床,2020,京都大学院内新一代医疗与 iPS 细胞治疗研究中心病房平面，各设七间单人间及两间四人间。,https://www.kyoto-u.ac.jp/sites/default/files/embed/jaaboutevents_newsdepartmenthospitalnews2020documents03.pdf#page=7
+JP-75BBF179,ips_center_floor_4_beds,15,床,2020,京都大学院内新一代医疗与 iPS 细胞治疗研究中心病房平面，各设七间单人间及两间四人间。,https://www.kyoto-u.ac.jp/sites/default/files/embed/jaaboutevents_newsdepartmenthospitalnews2020documents03.pdf#page=7
+MY-749F51DF,licensed_beds,186,床,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,dialysis_chairs,11,张,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,recliner_chairs,5,张,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,licensed_cots,4,张,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,licensed_cot_beds,4,张,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,phototherapy_cots,4,张,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+MY-749F51DF,bassinets,16,个,2025-02-20–2027-01-04,运营方招股书附录 B 第 15 项，许可有效期内的核准容量，按原文分类，不能与建成床位相加。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=733
+SG-9BABDE27,acute_beds,600,床,2020,新加坡医学期刊论文在线发表时的盛港综合医院在用数量，不含文中另列的满负荷设计规模。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9584080/
+SG-9BABDE27,operating_rooms,13,间,2020,新加坡医学期刊论文在线发表时的盛港综合医院在用数量，不含文中另列的满负荷设计规模。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9584080/
+SG-9BABDE27,icu_beds,15,床,2020,新加坡医学期刊论文在线发表时的盛港综合医院在用数量，不含文中另列的满负荷设计规模。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9584080/
+SG-9BABDE27,hdu_beds,25,床,2020,新加坡医学期刊论文在线发表时的盛港综合医院在用数量，不含文中另列的满负荷设计规模。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9584080/
+BZ-5564E20B,covid_isolation_capacity,23,人,2021-01-25,院方新冠隔离单元最多可收治 23 人，报道明确每个位置均配有床、呼吸机和监护设备。,https://archive.channel5belize.com/archives/214342
+GD-42376FB2,donated_vascular_surgical_sets,2,套,2022-11-10,圣乔治大学报道由 Scanlan International 向综合医院捐赠，院区口径，未指定为一期楼专用。,https://www.sgu.edu/news-and-events/vascular-surgeon-facilitates-significant-donation-to-grenada-general-hospital-helps-establish-dialysis-program/
+GT-616F4D82,planned_recovery_beds,144,张,2017-12-01,IGSS 转载的启用前设备配置方案，不代替竣工清单。,https://www.igssgt.org/noticias/2017/12/01/nuestro-diario-mejoran-atencion-para-afiliados-en-quetzaltenango/
+GT-616F4D82,planned_critical_care_beds,100,张,2017-12-01,IGSS 转载的启用前设备配置方案，不代替竣工清单。,https://www.igssgt.org/noticias/2017/12/01/nuestro-diario-mejoran-atencion-para-afiliados-en-quetzaltenango/
+HN-5D1113CE,ct_scanners,3,台,2025-02-27,医院新引入一台 160 层 CT 后的全院设备数，未按医外科楼拆分。,https://mntv.hn/hospital-escuela-revoluciona-la-atencion-con-el-tomografo-mas-avanzado-del-pais.html
+JM-CA311D20,dialysis_machines,18,台,2008-04-04,Scotiabank Jamaica Foundation 血透中心扩建公告。原 12 台，扩建后 18 台，历史配置。,https://www.scotiabank.com/images/jm/en/files_AboutScotiabank/4082.pdf#page=1
+JM-CA311D20,donated_dialysis_machines,6,台,2008-04-04,Scotiabank Jamaica Foundation 血透中心扩建公告。原 12 台，扩建后 18 台，历史配置。,https://www.scotiabank.com/images/jm/en/files_AboutScotiabank/4082.pdf#page=1
+JM-CA311D20,donated_dialysis_machines,4,台,2026-04-16,牙买加《拾穗报》4 月 20 日报道加州牙买加协会捐赠的设备，非当前总量。,https://web5.jamaica-gleaner.com/article/news/20260420/jaac-donates-four-new-dialysis-machines-crh
+BO-6F273693,specialties,33,个,2026-11-10,院方四周年服务报告，门诊诊间从开业初期 6 间增至 24 间。,https://eldeber.com.bo/santa-cruz/hospital-montero-cumple-cuatro-anos-proyecta-superar-1-2-millones-atenciones-acumuladas_1794343550
+BO-6F273693,consultation_rooms,24,间,2026-11-10,院方四周年服务报告，门诊诊间从开业初期 6 间增至 24 间。,https://eldeber.com.bo/santa-cruz/hospital-montero-cumple-cuatro-anos-proyecta-superar-1-2-millones-atenciones-acumuladas_1794343550
+SR-A273B94F,temporary_tent_capacity,100,人,2020-08-13,院区内已搭设的一座临时救治帐篷收治能力，排除计划扩容部分，不与医院固定床位合并。,https://unitednews.sr/regering-zet-tenten-in-om-coronapatienten-op-te-vangen/
+BA-57C1A1DD,cardiac_modular_theatres,4,间,2026,南翼心外科专科数据，按院方科室页面更新时间记录。不可与全院或中央楼数字相加。,https://www.kc-bl.com/Lat/?page_id=25783
+BA-57C1A1DD,cardiac_icu_stepdown_beds,10,床,2026,南翼心外科专科数据，按院方科室页面更新时间记录。不可与全院或中央楼数字相加。,https://www.kc-bl.com/Lat/?page_id=25783
+BA-57C1A1DD,general_cardiac_surgery_beds,15,床,2026,南翼心外科专科数据，按院方科室页面更新时间记录。不可与全院或中央楼数字相加。,https://www.kc-bl.com/Lat/?page_id=25783
+WS-CA9FAD3E,operating_rooms,4,间,2025,麻醉科指南所列该院手术区及相邻监护区的实际配置。,https://anaesthesia.nz/wp-content/uploads/2026/01/Samoa-Guide_2025.pdf#page=2
+WS-CA9FAD3E,pacu_bed_spaces,4,床,2025,麻醉科指南所列该院手术区及相邻监护区的实际配置。,https://anaesthesia.nz/wp-content/uploads/2026/01/Samoa-Guide_2025.pdf#page=2
+WS-CA9FAD3E,icu_beds,6,床,2025,麻醉科指南所列该院手术区及相邻监护区的实际配置。,https://anaesthesia.nz/wp-content/uploads/2026/01/Samoa-Guide_2025.pdf#page=2
+WS-CA9FAD3E,pre_admission_bays,2,位,2025,麻醉科指南所列该院手术区及相邻监护区的实际配置。,https://anaesthesia.nz/wp-content/uploads/2026/01/Samoa-Guide_2025.pdf#page=2
+SZ-C7999841,planned_oxygen_terminal_units,45,个,2024-03,院方供氧改造招标范围，计需新增的终端。属于医院级工程，未确认验收数量或原扩建楼内的分布。,https://www.righttocare.org/wp-content/uploads/2024/03/Mbabane-Oxygen-Reticulation-Tender-Document-15-March-2024-FINAL.pdf#page=9
+SZ-C7999841,existing_gas_control_stations,3,座,2024-03,招标列出的既有设备维护范围，分布于门诊、主楼及急诊。不能按本次新装数量统计。,https://www.righttocare.org/wp-content/uploads/2024/03/Mbabane-Oxygen-Reticulation-Tender-Document-15-March-2024-FINAL.pdf#page=3
+SZ-C7999841,planned_maternity_pressure_reducers,2,件,2024-03,妇产配套氧气供应改造列明的管路减压阀。采购需求，未核实施工验收。,https://www.righttocare.org/wp-content/uploads/2024/03/Mbabane-Oxygen-Reticulation-Tender-Document-15-March-2024-FINAL.pdf#page=9

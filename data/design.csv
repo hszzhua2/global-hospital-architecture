@@ -391,3 +391,12 @@ DO-173AC24B,project_investment_dop,3207000000,DOP,2025-09,"总统府公布的新
 BA-57C1A1DD,site_area_m2,282000,m²,2026,巴尼亚卢卡大学论文转引规划资料，医院整体约 28.20 公顷。,https://fedora.unibl.org/fedora/get/o%3A3853/bdef%3AContent/download#page=23
 CZ-D675A0C3,nachod_j_storeys,8,层,2021,SUDOP Praha 所刊一期楼层功能说明，包含技术层。,https://www.sudop.cz/files/srv/www/sudop.movisio.com/releases/39/www/filesRevue%3ARevueItems/file/11/sudop-revue-2021-02-a987133d4d2d0001.pdf#page=20
 CZ-D675A0C3,nachod_k_storeys,9,层,2021,SUDOP Praha 所刊一期楼层功能说明，包含技术层。,https://www.sudop.cz/files/srv/www/sudop.movisio.com/releases/39/www/filesRevue%3ARevueItems/file/11/sudop-revue-2021-02-a987133d4d2d0001.pdf#page=20
+KE-AA2999C4,component_floor_area_m2,2975,m²,2021-06,院方拟建肿瘤翼楼图纸 A.02，修订 R02。该楼面积与分层面积按原图签记录。,https://kutrrh.go.ke/wp-content/uploads/2021/06/Proposed-Extension-of-Cancer-Centre-Drawings.pdf#page=2
+KE-AA2999C4,component_ground_floor_m2,760,m²,2021-06,院方拟建肿瘤翼楼图纸 A.02，修订 R02。该楼面积与分层面积按原图签记录。,https://kutrrh.go.ke/wp-content/uploads/2021/06/Proposed-Extension-of-Cancer-Centre-Drawings.pdf#page=2
+KE-AA2999C4,component_first_floor_m2,730,m²,2021-06,院方拟建肿瘤翼楼图纸 A.02，修订 R02。该楼面积与分层面积按原图签记录。,https://kutrrh.go.ke/wp-content/uploads/2021/06/Proposed-Extension-of-Cancer-Centre-Drawings.pdf#page=2
+KE-AA2999C4,component_second_floor_m2,725,m²,2021-06,院方拟建肿瘤翼楼图纸 A.02，修订 R02。该楼面积与分层面积按原图签记录。,https://kutrrh.go.ke/wp-content/uploads/2021/06/Proposed-Extension-of-Cancer-Centre-Drawings.pdf#page=2
+KE-AA2999C4,component_third_floor_m2,760,m²,2021-06,院方拟建肿瘤翼楼图纸 A.02，修订 R02。该楼面积与分层面积按原图签记录。,https://kutrrh.go.ke/wp-content/uploads/2021/06/Proposed-Extension-of-Cancer-Centre-Drawings.pdf#page=2
+ZM-0302A93A,new_build_area_m2,35000,m²,2020,原有建筑改为妇儿专科中心。新建、改建两项合计为项目建筑面积。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+ZM-0302A93A,renovated_area_m2,7471,m²,2020,原有建筑改为妇儿专科中心。新建、改建两项合计为项目建筑面积。,https://zm.mofcom.gov.cn/zzhz/hzjj/art/2020/art_487fa226669644a4908d740a4fc63316.html
+CL-ACDA7144,original_project_architects,"Alfredo Celedón, Hernán Aubert, Francisco Fones",,1957–1967,智利北部医疗建筑研究档案标注的建筑师及项目时间范围，针对阿根廷大道老院区。,https://cgaleno.wixsite.com/arqsalud-nortechile/copia-de-unidad-sanitaria-y-jefatura
+NE-BE792EB9,published_first_floor_blocks,急诊、门诊、医技楼、病房楼,,,建筑项目图集提供四个单体的一层图题，用于交叉核对 ArchDaily 同图。,https://www.gooood.cn/the-genaral-hospital-of-niger-niamey-by-cadi.htm
