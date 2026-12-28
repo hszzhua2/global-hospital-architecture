@@ -437,6 +437,7 @@ for(const p of projects){
   const a=info(p);
   const ix=[p.project_id,p.project_name_zh,p.project_name,p.hospital_name_zh,p.component_zh,p.country_zh,p.country_en,p.city,p.iso2,p.architect_firm,p.design_tags,p.year,
     p.design_summary_zh,p.notes_zh,p.continent,regions[p.continent],...tags(p).map(tagName)];
+  ix.push(db.reviews[p.project_id]?.review_note_zh);
   for(const k of keys)for(const row of a[k])ix.push(row.field&&label(row.field),row.field,row.value,row.notes_zh,row.domain,row.media_type&&mediaLabel(row.media_type),row.label,row.floor,row.credit,row.license);
   for(const row of a.equipment_schedule)ix.push(row.item_code,row.equipment);
   searchIndex.set(p.project_id,clean(ix.join(' ')));
@@ -531,6 +532,45 @@ function entry(dl,key,value,cls=''){
   dd.append(value??'—');
   dl.append(el('dt','',key),dd);
 }
+function projectResources(meta,p,a){
+  const group=el('div','tagline');
+  for(const [type,title] of Object.entries({plan:'平面',elevation:'立面',section:'剖面',render:'效果图',photo:'实景'})){
+    const rows=a.media.filter(r=>r.media_type===type);
+    if(!rows.length)continue;
+    const button=el('button','tag',title+' '+count(rows.length));
+    button.dataset.kind=type;
+    button.title='查看'+count(rows.length)+' 条'+title+'索引，含原站链接';
+    button.addEventListener('click',()=>{
+      mediaType=type;
+      if(!rows.some(r=>levels.get(r).includes(mediaFloor)))mediaFloor='';
+      $('tabs').querySelector('[data-table="media"]').click();
+      $('detail').scrollTop=$('intro').offsetHeight;
+    });
+    group.append(button);
+  }
+  if(group.childNodes.length)entry(meta,'图像索引',group);
+  const review=db.reviews[p.project_id];
+  if(review){
+    const note=el('span','',review.review_note_zh+' ');
+    note.append(link(review.review_url,review.review_version+' 核查来源'));
+    entry(meta,'图纸核查',note,'notes');
+  }
+  const related=el('div','tagline');
+  for(const other of projects){
+    if(!p.hospital_name_zh||p===other||p.hospital_name_zh!==other.hospital_name_zh||
+       p.iso2!==other.iso2||p.city!==other.city)continue;
+    const button=el('button','tag',other.component_zh||other.project_name_zh);
+    button.dataset.related=other.project_id;
+    button.title=other.project_name_zh;
+    button.addEventListener('click',()=>{
+      $('filters').reset();updateCountries();
+      $('search').value=other.project_id;
+      switchPane('detail');apply();
+    });
+    related.append(button);
+  }
+  if(related.childNodes.length)entry(meta,'同院工程',related);
+}
 function display(){
   const p=selected;
   $('document').hidden=!p;$('empty').hidden=!!p;
@@ -570,6 +610,7 @@ function display(){
   links.append(link(p.source_url,'项目来源'));
   if(p.secondary_url)links.append(link(p.secondary_url,'补充资料'));
   const a=info(p);
+  projectResources(meta,p,a);
   const archived=a.media.find(row=>archiveLink(row));
   if(archived)links.append(localLink(archiveLink(archived,true),'医院资料索引 ↗'));
   entry(meta,'原始资料',links,'notes');
@@ -692,7 +733,9 @@ function mediaRecords(rows,panel){
     actions.append(b);
   }
   panel.append(actions);
-  for(const row of layer)if(mediaMatches(row,mediaType))panel.append(mediaRecord(row));
+  const visible=layer.filter(row=>mediaMatches(row,mediaType));
+  if(localEdition)visible.sort((a,b)=>Number(!!archiveLink(b))-Number(!!archiveLink(a)));
+  for(const row of visible)panel.append(mediaRecord(row));
   panel.append(el('p','hint',localEdition
     ?'楼层按原图标记。院方导览用于寻路。已归档文件可离线打开，访问原站需联网。使用原图前请核对授权。'
     :'楼层按原图标记。院方导览用于寻路。打开原站资料需联网。开放照片按各自许可使用，其他图像请向权利人核实授权。'));

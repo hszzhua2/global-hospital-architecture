@@ -170,6 +170,29 @@ def export_floors(projects, media):
         writer.writerows(sorted(rows,key=order))
 
 
+def plan_reviews(projects):
+    """Join the latest dated plan review for each project without merging phases."""
+    reviews = {}
+    files = []
+    for path in (BASE / 'docs').glob('v*-*.csv'):
+        match = re.fullmatch(r'v(\d+(?:\.\d+)+)-\d+\.csv', path.name)
+        if match:
+            files.append((tuple(map(int, match[1].split('.'))), path))
+    for version, path in sorted(files):
+        with path.open(encoding='utf-8-sig', newline='') as stream:
+            for row in csv.DictReader(stream):
+                if not row.get('核查结果与缺项'):
+                    continue
+                pid = row['项目编号']
+                assert pid in projects, (path, pid)
+                reviews[pid] = dict(
+                    review_version='v' + '.'.join(map(str, version)),
+                    review_note_zh=row['核查结果与缺项'],
+                    review_url=row['核查来源'],
+                )
+    return reviews
+
+
 def export(db):
     OUT.mkdir(exist_ok=True)
     by_id={r['project_id']:dict(r,**{n:[] for n in NAMES[1:]}) for r in db['projects']}
@@ -183,7 +206,8 @@ def export(db):
     export_floors(db['projects'],db['media'])
     template=(BASE/'tools'/'atlas.html').read_text(encoding='utf8')
     assert template.count('__ATLAS_DATA__')==1
-    data=json.dumps({**db,'labels':labels,'packs':open_packages(db['media'])},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    reviews = plan_reviews(by_id)
+    data=json.dumps({**db,'labels':labels,'packs':open_packages(db['media']),'reviews':reviews},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     (OUT/'atlas.html').write_text(template.replace('__ATLAS_DATA__',data),encoding='utf8',newline='\n')
     metrics={n:dict(rows=len(rows),projects=len({r['project_id'] for r in rows})) for n,rows in db.items()}
     metrics['codes']=len({r['iso2'] for r in db['projects']})
@@ -217,6 +241,8 @@ def export(db):
             row[t+'_levels']=' | '.join(sorted({r['floor'] for r in ms if r['media_type']==t and r['floor'] and r['sha256']}))
         for t in ('facilities','operations','equipment_schedule'):
             row[t+'_rows']=sum(r['project_id']==pid for r in db[t])
+        row.update(review_version='', review_note_zh='', review_url='')
+        row.update(reviews.get(pid, {}))
         comparison.append(row)
     with (OUT/'project_coverage.csv').open('w', encoding='utf-8-sig',newline='') as stream:
         writer=csv.DictWriter(stream,fieldnames=list(comparison[0]),lineterminator='\n')
