@@ -801,3 +801,246 @@ FR-986042DF,hospital_services,77,个,,巴黎第十三区院区，33公顷换算�
 FR-986042DF,service_clusters,10,个,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
 CH-BF13C131,planned_operating_rooms,23,间,规划2031,仅指在建的 MITTE1 与 MITTE2，计划值。,https://www.usz.ch/standorte/usz-campus/campusmitte/
 CH-BF13C131,planned_beds_lower_bound,>300,床,规划2031,仅指在建的 MITTE1 与 MITTE2，计划值。,https://www.usz.ch/standorte/usz-campus/campusmitte/
+CD-F5410E7B,beds,120,床,2024-01,上加丹加省政府正式开放时公布的配置。与此前建设资料的100床、4间手术室时间口径不同。,https://gouvhautkatanga.org/lubumbashi-lhopital-general-de-reference-du-haut-katanga-desormais-ouvert/
+CD-F5410E7B,operating_rooms,3,间,2024-01,上加丹加省政府正式开放时公布的配置。与此前建设资料的100床、4间手术室时间口径不同。,https://gouvhautkatanga.org/lubumbashi-lhopital-general-de-reference-du-haut-katanga-desormais-ouvert/
+ER-5D8D21E9,beds,189,床,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+SZ-C7999841,beds,500,床,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,wards,18,个,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+ET-9A277A4D,clinical_departments,8,个,,院方主页概况，未注统计日期及楼栋。,https://icmc.com.et/
+ET-9A277A4D,laboratories,2,个,,院方主页概况，未注统计日期及楼栋。,https://icmc.com.et/
+MU-F3BDF7FD,beds,694,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,wards,40,个,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,icu_beds,17,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,pediatric_beds,60,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,male_ward_beds,250,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,female_ward_beds,266,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,mixed_ward_beds,101,床,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MA-1D409299,operating_rooms,11,间,,基金会的全院介绍。手术及治疗用房合计包含手术室，建设阶段另列8间手术室。设备为大于5000件的下限表述。,https://fm6ss.ma/fr/soin-sante
+MA-1D409299,treatment_and_operating_rooms,19,间,,基金会的全院介绍。手术及治疗用房合计包含手术室，建设阶段另列8间手术室。设备为大于5000件的下限表述。,https://fm6ss.ma/fr/soin-sante
+MA-1D409299,consultation_rooms,28,间,,基金会的全院介绍。手术及治疗用房合计包含手术室，建设阶段另列8间手术室。设备为大于5000件的下限表述。,https://fm6ss.ma/fr/soin-sante
+MA-1D409299,equipment_lower_bound,>5000,件,,基金会的全院介绍。手术及治疗用房合计包含手术室，建设阶段另列8间手术室。设备为大于5000件的下限表述。,https://fm6ss.ma/fr/soin-sante
+SC-9D2CCFD7,standby_beds,20,床,2023,卫生部年报标明20床为备用设施，当年未用于住院服务，不计入实际开放床位。,https://www.health.gov.sc/wp-content/uploads/Annual-Health-Sector-Performance-Report-2023.pdf#page=49
+SO-071D8536,dialysis_machines,30,台,2021上半年,院方临床研究所述血液透析中心的设备及服务人数，人数不等同于全年透析次数。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8605903/
+SS-23EB097D,beds,537,床,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SS-23EB097D,wards,17,个,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SD-C02635A6,beds,150,床,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+ST-7AE410B1,emergency_beds,19,床,2024,卫生统计年鉴表29，急诊病区住院统计，非全院急诊总人次。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=43
+UG-565EC00B,beds,100,床,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+ZM-0302A93A,operating_rooms,9,间,2024-10,院方麻醉日活动简报所述运行口径，非建设规划手术室总量。,https://www.lmuth.gov.zm/levy-mwanawasa-university-teaching-hospital-commemorates-world-anaesthesia-day
+TD-457041E5,oxygen_plants,1,座,2025-03,世卫组织报道新制氧站生产能力，以每瓶150 bar为准。年产能为设备可达能力。,https://www.afro.who.int/fr/countries/chad/news/tchad-le-centre-hospitalier-universitaire-la-renaissance-autonome-en-oxygene-medical?country=25&name=Chad
+TD-457041E5,oxygen_daily_cylinder_capacity,60,瓶,2025-03,世卫组织报道新制氧站生产能力，以每瓶150 bar为准。年产能为设备可达能力。,https://www.afro.who.int/fr/countries/chad/news/tchad-le-centre-hospitalier-universitaire-la-renaissance-autonome-en-oxygene-medical?country=25&name=Chad
+TD-457041E5,oxygen_annual_cylinder_capacity,21900,瓶,2025-03,世卫组织报道新制氧站生产能力，以每瓶150 bar为准。年产能为设备可达能力。,https://www.afro.who.int/fr/countries/chad/news/tchad-le-centre-hospitalier-universitaire-la-renaissance-autonome-en-oxygene-medical?country=25&name=Chad
+KM-1C004909,operating_blocks,3,个,2017-05,开院公告所述当时配置，blocs opératoires按手术单元记录。,https://www.habarizacomores.com/2017/05/anjouan-inauguration-jeudi-de-lhopital.html
+KM-1C004909,waste_incinerators,1,台,2017-05,开院公告所述当时配置，blocs opératoires按手术单元记录。,https://www.habarizacomores.com/2017/05/anjouan-inauguration-jeudi-de-lhopital.html
+CG-5E113B66,beds,95,床,2013-04,开院报道，95床是该报道的当期口径，有别于项目规模。,https://lasemaineafricaine.info/wp-content/uploads/2024/03/3282.pdf#page=3
+CG-5E113B66,ct_scanners,1,台,2013-04,开院报道，95床是该报道的当期口径，有别于项目规模。,https://lasemaineafricaine.info/wp-content/uploads/2024/03/3282.pdf#page=3
+CG-5E113B66,operating_blocks,1,个,2013-04,开院报道，95床是该报道的当期口径，有别于项目规模。,https://lasemaineafricaine.info/wp-content/uploads/2024/03/3282.pdf#page=3
+CG-5E113B66,catchment_population,220000,人,2013-04,开院报道，95床是该报道的当期口径，有别于项目规模。,https://lasemaineafricaine.info/wp-content/uploads/2024/03/3282.pdf#page=3
+EG-84BA3F3C,cath_labs,2,间,,院方纳斯尔城医院主楼简介。,https://daralfouadnasrcity.alameda-hc.com/ar/our-board-of-trustees/
+GM-B35D2B76,temporary_icu_beds,3,床,2024/25,班桑医院援助组织年度报告，门诊区临时ICU配置，非拟建永久ICU。,https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18697766&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=3941696&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=3
+LR-DF8866EA,ventilators,6,台,,院方项目介绍幻灯片第15页列6台呼吸机，原统计时间不详。,https://www.slideserve.com/gabe/jackson-f-doe-memorial-regional-referral-hospital
+MW-9D29ABE7,xray_rooms,2,间,2024-08,马拉维卫生部放射科改造文件，既有立位和卧位检查室各1间。,https://documents1.worldbank.org/curated/en/099091124083585188/pdf/P17380618909b30f81b4541843a8603eabd.pdf#page=12
+MW-9D29ABE7,catchment_population,250000,人,2024-08,卫生部改造文件所称计划服务人口，并非门诊量。,https://documents1.worldbank.org/curated/en/099091124083585188/pdf/P17380618909b30f81b4541843a8603eabd.pdf#page=24
+MW-9D29ABE7,planned_beds,300,床,2012,欧佩克基金追加贷款项目设计目标，后来马拉维卫生部材料登记250床。,https://opecfund.org/where-we-work/list/construction-of-nkhata-bay-district-hospital-supplementary-loan
+MW-9D29ABE7,planned_staff_houses,60,套,2012,欧佩克基金追加贷款项目设计目标，后来马拉维卫生部材料登记250床。,https://opecfund.org/where-we-work/list/construction-of-nkhata-bay-district-hospital-supplementary-loan
+SL-85D84E36,ultrasound_units,1,台,2024-04报道,援助医生当期采访所述。ICU呼吸机缺配套管路，记录实物数量，不能视作可用数量。,https://m.voc.com.cn/xhn/news/202404/19829627.html
+SL-85D84E36,xray_units,1,台,2024-04报道,援助医生当期采访所述。ICU呼吸机缺配套管路，记录实物数量，不能视作可用数量。,https://m.voc.com.cn/xhn/news/202404/19829627.html
+SL-85D84E36,ventilators,2,台,2024-04报道,援助医生当期采访所述。ICU呼吸机缺配套管路，记录实物数量，不能视作可用数量。,https://m.voc.com.cn/xhn/news/202404/19829627.html
+BH-38F846EF,emergency_beds,45,床,,巴林皇家医疗服务部门现行介绍，含成人及儿童急诊床位。与设计资料的42床口径有差异。,https://rms.bh/en/hospital-details/king-hamad-university-hospital/
+KH-B8B44AD3,consultation_rooms,18,间,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,ward_beds,366,床,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,observation_beds,34,床,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,functional_test_rooms,9,间,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,mri_scanners,1,台,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,ct_scanners,1,台,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,dr_units,1,台,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,gi_fluoroscopy_units,1,台,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+KH-B8B44AD3,dsa_units,1,台,2022-05,考斯玛中柬友谊医院扩建启用报道。影像中心设备为逐台列举的交付配置。,https://v.ccdi.gov.cn/2022/05/20/VIDEmz86M7DIjN1QjccCM04L220520.shtml
+IN-CA125B46,reported_beds,900,床,2025/26,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/PG_SMCW_Prospectus_2025-26.pdf#page=21
+IN-CA125B46,icu_beds,107,床,2025/26,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/PG_SMCW_Prospectus_2025-26.pdf#page=21
+IN-CA125B46,modular_operating_rooms,20,间,2025/26,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/PG_SMCW_Prospectus_2025-26.pdf#page=21
+IN-CA125B46,reported_beds,900,床,2026/27,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/academics/PG_SMCW_Prospectus_2026-27_09122026.pdf#page=21
+IN-CA125B46,icu_beds,46,床,2026/27,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/academics/PG_SMCW_Prospectus_2026-27_09122026.pdf#page=21
+IN-CA125B46,modular_operating_rooms,20,间,2026/27,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/academics/PG_SMCW_Prospectus_2026-27_09122026.pdf#page=21
+IQ-03CB1196,reported_beds,492,床,2024,Estithmar Holding 2024年年报，Al Nasiriya Teaching Hospital 运营项目口径，与建筑项目早期公布的600床区分。,https://estithmarholding.com/shared/assets/pdf/IHG/AnnualReports/2024v4.pdf#page=28
+IQ-03CB1196,specialties,19,个,2024,Estithmar Holding 2024年年报，Al Nasiriya Teaching Hospital 运营项目口径，与建筑项目早期公布的600床区分。,https://estithmarholding.com/shared/assets/pdf/IHG/AnnualReports/2024v4.pdf#page=28
+IQ-03CB1196,mri_units_delivered,1,台,2024-03,当地媒体引述省卫生部门通报，GE磁共振设备为当次到院量，未核实全院在用总数。,https://nasiriyah.org/ar/post/22832/%D8%B5%D8%AD%D8%A9-%D8%B0%D9%8A-%D9%82%D8%A7%D8%B1-%D9%88%D8%B5%D9%88%D9%84-%D8%AC%D9%87%D8%A7%D8%B2-%D8%B1%D9%86%D9%8A%D9%86-%D9%85%D8%BA%D9%86%D8%A7%D8%B7%D9%8A%D8%B3%D9%8A-%D9%84%D9%85%D8%B3%D8%AA/
+MM-60662E4D,exam_rooms,27,间,2025-05,RAM 股东会议文件中的仰光医院披露。另一份 THG 年报为37间，两者口径可能不同。,https://investor.ram-hosp.co.th/storage/downloads/shareholders-meeting/egm2025/20250521-ram-egm012025-enc02-en.pdf#page=19
+MM-60662E4D,exam_rooms,37,间,2025,THG 2025年年报披露。另一份 RAM 股东会议文件为27间，两者口径可能不同。,https://thg.listedcompany.com/misc/ar/thg-one-report2025-en.pdf#page=25
+OM-84479D79,general_medicine_beds,59,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,nephrology_beds,8,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,general_surgery_beds,30,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,burn_beds,6,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,orthopedic_beds,21,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,ophthalmology_beds,11,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,ent_beds,28,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,pediatric_surgery_beds,15,床,2024-12-31,阿曼卫生部表3-15，尼兹瓦医院内科与外科系统分科床位，儿外科独立计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=106
+OM-84479D79,pediatric_beds,26,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,special_care_nursery_beds,36,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,picu_beds,4,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,obgyn_beds,78,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,icu_beds,10,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,ccu_beds,18,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,vip_private_beds,9,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,isolation_beds,9,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,reported_beds,368,床,2024-12-31,阿曼卫生部表3-15续表。合计不含透析和日间床。儿科重症与其他重症分别统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=107
+OM-84479D79,day_beds,20,床,2024,年报日间床位，未并入住院床位总计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,reported_beds,330,床,2023-12-31,阿曼卫生部年报，扩建后全院口径。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,day_beds,14,床,2023,年报日间床位，未并入住院床位总计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,dialysis_beds,19,床,2024-12-31,阿曼卫生部表7-21，透析床不计入常规住院床位。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=242
+TH-646BFC99,consultation_rooms,37,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,operating_rooms,3,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,delivery_rooms,4,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,endoscopy_rooms,2,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,nursery_rooms,5,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,respiratory_clinic_rooms,2,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,negative_pressure_exam_rooms,1,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,icu_rooms,12,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,cohort_ward_rooms,84,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TH-646BFC99,ward_rooms,97,间,2022,RPH 佛历2565年年报原表单位为房间。病区间数不等于床位数。,https://investor.rph.co.th/storage/document/shareholder-meetings/agm2023/rph-agm2023-enc01-th.pdf#page=32
+TL-E7223764,configured_icu_beds,6,床,2026-03,院长介绍重症区尚待启用，配置的床位并非实际开放量。,https://tatoli.tl/2026/03/23/sala-icu-horex-baukau-sei-funsiona-iha-finde-marsu/
+TM-DBBA19BC,infectious_centre_capacity,160,人,2018-07,三层传染病防治中心的接收容量，与五层主楼的676床分开。,https://turkmenistan.gov.tm/ru/post/31693/v-turkmenabate-torzhestvenno-otkryt-meditsinskii-gorodok
+AG-FF18B447,beds,158,床,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+BZ-5564E20B,dialysis_machines,5,台,2015-05,肾科合作机构当期公报，仅计伯利兹城卡尔·休斯纳纪念医院透析部。,https://bridgeoflifeinternational.org/wp-content/uploads/2019/01/05-13-2015-BOL-Mission_Update_Release-FINAL.pdf#page=1
+BZ-5564E20B,dialysis_machines,8,台,2026-09,院庆31周年透析单元扩建报道。另预留7台的空间，不计入已配置数。,https://www.velvetclassic.net/karl-heusner-memorial-hospital-marks-31-years-of-service-with-expanded-units/?noamp=mobile
+CU-FEE971C9,beds,900,床,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+CU-FEE971C9,operating_rooms,12,间,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+CU-FEE971C9,specialties,52,个,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+DO-173AC24B,hemodialysis_cubicles,48,个,,总统府另列透析隔间，不同于原有透析椅与开放治疗位字段，不能混作透析机数量。,https://presidencia.gob.do/noticias/mived-realiza-encuentro-con-amigos-que-suman-en-el-hospital-clinico-quirurgico-dr-jose
+GD-42376FB2,new_dialysis_machines,5,台,,肾脏替代治疗单元启动前已就位的新增透析设备。报道未确认全部投入使用。,https://thegrenadianvoice.com/dialysis-services-to-commence-in-march/
+GT-616F4D82,specialty_clinics,59,个,2023-10,危地马拉社保机构刊物医院介绍，原文关于高复杂度手术室的表述与早期开业总量分列。,https://www.igssgt.org/wp-content/uploads/sites/2/2023/10/Revista-SOMOS-IGSS-Octubre-2023.pdf#page=15
+GT-616F4D82,high_complexity_operating_rooms,11,间,2023-10,危地马拉社保机构刊物医院介绍，原文关于高复杂度手术室的表述与早期开业总量分列。,https://www.igssgt.org/wp-content/uploads/sites/2/2023/10/Revista-SOMOS-IGSS-Octubre-2023.pdf#page=15
+HN-5D1113CE,operating_rooms,29,间,2026-05,卫生部门规划文件当前状态统计，教学医院全院口径。停用间数属于总量。,https://www.salud.gob.hn/uploads/unidades/1790290966525_POE_INSTITUCIONAL_SESAL_2026-2027.pdf#page=13
+HN-5D1113CE,inactive_operating_rooms,11,间,2026-05,卫生部门规划文件当前状态统计，教学医院全院口径。停用间数属于总量。,https://www.salud.gob.hn/uploads/unidades/1790290966525_POE_INSTITUCIONAL_SESAL_2026-2027.pdf#page=13
+US-22944FD0,parking_spaces,1100,个,2015年文献,科罗拉多州工程行业刊物所列新院设计要求，复合手术室包含于总数。,https://www.ccdmag.com/pdf-issues/2015-agc-annual-web.pdf#page=60
+US-22944FD0,operating_rooms,21,间,2015年文献,科罗拉多州工程行业刊物所列新院设计要求，复合手术室包含于总数。,https://www.ccdmag.com/pdf-issues/2015-agc-annual-web.pdf#page=60
+US-22944FD0,hybrid_operating_rooms,2,间,2015年文献,科罗拉多州工程行业刊物所列新院设计要求，复合手术室包含于总数。,https://www.ccdmag.com/pdf-issues/2015-agc-annual-web.pdf#page=60
+US-22944FD0,emergency_department_rooms,40,间,2015年文献,科罗拉多州工程行业刊物所列新院设计要求，复合手术室包含于总数。,https://www.ccdmag.com/pdf-issues/2015-agc-annual-web.pdf#page=60
+US-22944FD0,icu_beds,30,床,,院方介绍的综合与心脏重症单元合计。,https://www.intermountainhealth.org/locations/intermountain-health-saint-joseph-hospital/critical-care-icu
+FM-49961D11,beds,90,床,2013-08,院方驻院医务人员在大学通讯中的全院历史记录，早于新内科楼建设，人员数量不能相加。,https://www.uoeh-u.ac.jp/english/facility/ic/info/news/tid34.html
+WS-CA9FAD3E,donated_bipolar_turp_system,1,套,2026-04,萨摩亚政府公报，4月13日医院新增设备移交，非院内保有总数。,https://mpmc.gov.ws/wp-content/uploads/2026/04/SAVALI-NEWSPAPER-Issue-14-Friday-17th-April-2026.pdf#page=15
+WS-CA9FAD3E,genexpert_units,2,台,2020年评估,世界银行萨摩亚项目评估，计阿皮亚主转诊院当时分配的设备，不含萨瓦伊岛医院。,https://www.health.gov.ws/wp-content/uploads/2022/07/6PAD_Samoa-COVID19-IPF-P173920.pdf#page=16
+SR-A273B94F,operating_rooms,4,间,2022-01,首次手术报道所列医院手术室配置。,https://www.waterkant.net/suriname/2022/01/22/eerste-operatie-uitgevoerd-in-regionaal-ziekenhuis-wanica/
+SR-A273B94F,catchment_population,165000,人,2024-11,报道援引院长给出的服务区域人口概数，不是实际就诊人数。,https://www.srherald.com/suriname/2024/11/18/regionaal-ziekenhuis-wanica-biedt-breder-zorgpakket-dan-alleen-covid-behandeling/
+HN-5D1113CE,functioning_operating_rooms,18,间,2026-05,洪都拉斯卫生部26家公立医院手术室调查表2，教学医院全院口径。已列入手术室总量。,https://www.salud.gob.hn/uploads/unidades/1790290966525_POE_INSTITUCIONAL_SESAL_2026-2027.pdf#page=13
+JM-CA311D20,planned_additional_operating_rooms,11,间,2025-06规划,牙买加卫生部长2025年6月公布康沃尔区域医院改扩建拟新增手术室，不等同于现有总量。,https://jis.gov.jm/27-new-operating-theatres-for-hospitals-over-two-years/
+US-A4FA78B4,birthing_recovery_suites,11,间,,梅奥诊所护理招聘说明中艾森伯格楼家庭生育中心产房区配置，限EI33单元。,https://jobs.mayoclinic.org/job/rochester/registered-nurse-family-birth-center-labor-delivery-rn/33647/101321277104
+US-A4FA78B4,surgical_delivery_rooms,3,间,,梅奥诊所护理招聘说明中艾森伯格楼家庭生育中心产房区配置，限EI33单元。,https://jobs.mayoclinic.org/job/rochester/registered-nurse-family-birth-center-labor-delivery-rn/33647/101321277104
+US-A4FA78B4,neonatal_resuscitation_rooms,1,间,,梅奥诊所护理招聘说明中艾森伯格楼家庭生育中心产房区配置，限EI33单元。,https://jobs.mayoclinic.org/job/rochester/registered-nurse-family-birth-center-labor-delivery-rn/33647/101321277104
+CL-EA339560,new_transcutaneous_bilirubinometers,1,台,2025年第1季度院报,医院院报介绍新生儿科新增经皮胆红素检测设备，限报道所指本次新增。,https://www.hospitalprovincialdelhuasco.cl/web/wp-content/uploads/2025/04/Boletin-HPH-ENE-FEB-MARZ-2025.pdf#page=1
+EC-18EE18C7,reactivated_ct_scanners,1,台,2026-08,厄瓜多尔社保机构公告，仅计本次恢复使用设备。月受益人数为预估下限，非实际检查量。,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/con-el-respaldo-del-gobierno-nacional-el-hospital-general-machala-pone-en-funcionamiento-su-tomografo-de-alta-tecnologia/10174?redirect=https%3A%2F%2Fwww.iess.gob.ec%2Fes%2Fnoticias%3Fp_p_id%3D101_INSTANCE_4DHq%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_pos%3D1%26p_p_col_count%3D2%26_101_INSTANCE_4DHq_advancedSearch%3Dfalse%26_101_INSTANCE_4DHq_keywords%3D%26_101_INSTANCE_4DHq_delta%3D6%26_101_INSTANCE_4DHq_cur%3D10%26_101_INSTANCE_4DHq_andOperator%3Dtrue%3FmostrarNoticia%3D1
+TL-D033B589,planned_operating_lights,6,套,2024,表2-19，PDF第55页，第1项。手术区，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=55
+TL-D033B589,planned_operating_tables,6,台,2024,表2-19，PDF第55页，第2项。手术区，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=55
+TL-D033B589,planned_anesthesia_machines,6,台,2024,表2-19，PDF第55页，第3项。手术区，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=55
+TL-D033B589,planned_electrosurgical_units,4,台,2024,表2-19，PDF第55页，第4项。手术区，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=55
+TL-D033B589,planned_patient_monitors,35,台,2024,表2-19，PDF第56页，第6项。手术区和妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_transport_incubators,1,台,2024,表2-19，PDF第56页，第7项。手术区，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_autoclaves,2,台,2024,表2-19，PDF第56页，第8项。消毒供应中心，表2-18列为A级项目采购计划。双门蒸汽灭菌器，每台容量至少1200升。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_delivery_tables,12,台,2024,表2-19，PDF第56页，第9项。妇产科，表2-18列为A级项目采购计划。电液升降分娩台，独立设备，不计入住院床位。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_gynecology_exam_tables,2,台,2024,表2-19，PDF第56页，第10项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_examination_tables,14,台,2024,表2-18，PDF第54页，第11项。妇产科和门诊，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=54
+TL-D033B589,planned_infant_warmers,4,台,2024,表2-19，PDF第56页，第12项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_ultrasound_units,3,台,2024,表2-19，PDF第56页，第13项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_ctg_monitors,11,台,2024,表2-19，PDF第56页，第14项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=56
+TL-D033B589,planned_suction,8,台,2024,表2-18，PDF第54页，第15项。手术区和妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=54
+TL-D033B589,planned_delivery_lights,12,套,2024,表2-18，PDF第54页，第16项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=54
+TL-D033B589,planned_fetal_dopplers,10,台,2024,表2-18，PDF第54页，第17项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=54
+TL-D033B589,planned_vacuum_extractors,2,台,2024,表2-18，PDF第54页，第18项。妇产科，表2-18列为A级项目采购计划。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=54
+PK-46CBB5FF,planned_mobile_xray_units,1,台,2019,表2-7，PDF第68页，第1项。日方计划采购，新生儿重症监护室1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_infant_warmers,10,台,2019,表2-7，PDF第68页，第2项。日方计划采购，高依赖病区10台（A）。摘要表2-2列于新生儿重症监护室，详表及表2-11均列于高依赖病区。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_infant_scales,3,台,2019,表2-7，PDF第68页，第3-4项。日方计划采购，急诊1台（A）、病房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_patient_warming_systems,4,套,2019,表2-7，PDF第68页，第5项。日方计划采购，手术区4套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_jaundice_meters,2,台,2019,表2-7，PDF第68页，第6项。日方计划采购，新生儿重症监护室2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_vacuum_extractors,2,台,2019,表2-7，PDF第68页，第7项。日方计划采购，产房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_phototherapy_units,5,台,2019,表2-7，PDF第68页，第8项。日方计划采购，新生儿重症监护室5台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_portable_blood_gas_analyzers,1,台,2019,表2-7，PDF第68页，第9项。日方计划采购，新生儿重症监护室1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_bilirubin_blankets,5,套,2019,表2-7，PDF第68页，第10项。日方计划采购，新生儿重症监护室5套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_obstetric_exam_tables,5,台,2019,表2-7，PDF第68页，第11-12项。日方计划采购，急诊3台（A）、病房2台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_fetal_dopplers,8,台,2019,表2-7，PDF第68页，第13-15项。日方计划采购，产房2台（A）、急诊1台（A）、病房5台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_infant_incubators,11,台,2019,表2-7，PDF第68页，第16-17项。日方计划采购，新生儿重症监护室10台（A）、高依赖病区1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_transport_incubators,2,台,2019,表2-7，PDF第68页，第18-19项。日方计划采购，新生儿重症监护室1台（A）、高依赖病区1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_ctg_monitors,2,台,2019,表2-7，PDF第68页，第20项。日方计划采购，产房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_delivery_tables,2,台,2019,表2-7，PDF第68页，第21项。日方计划采购，产房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_patient_monitors,49,台,2019,表2-7，PDF第68页，第22-27项。日方计划采购，新生儿重症监护室20台（A）、母胎重症监护室6台（A）、高依赖病区10台（A）、手术区6台（A）、急诊5台（A）、病房2台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_defibrillators,4,台,2019,表2-7，PDF第68页，第28-31项。日方计划采购，母胎重症监护室1台（A）、手术区1台（A）、急诊1台（A）、病房1台（A）。预检表2-11另列高依赖病区1台，此处仅计采购详表内数量。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_ecg_machines,3,台,2019,表2-7，PDF第68页，第32-34项。日方计划采购，新生儿重症监护室1台（A）、母胎重症监护室1台（A）、急诊1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_vital_sign_monitors,4,台,2019,表2-7，PDF第68页，第35项。日方计划采购，复苏室4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_ventilators,12,台,2019,表2-7，PDF第68页，第36-37项。日方计划采购，既有儿童医院围术期儿科重症监护室6台（A）、母胎重症监护室6台（A）。含既有儿童医院6台，规划新楼内仅6台。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_syringe_pumps,30,台,2019,表2-7，PDF第68页，第38-40项。日方计划采购，新生儿重症监护室20台（A）、母胎重症监护室6台（A）、手术区4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_infusion_pumps,16,台,2019,表2-7，PDF第68页，第41-43项。日方计划采购，新生儿重症监护室10台（A）、母胎重症监护室2台（A）、手术区4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_ultrasound_units,3,台,2019,表2-7，PDF第68页，第44-46项。日方计划采购，母胎重症监护室1台（A）、产房1台（A）、急诊1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_nebulizers,17,台,2019,表2-7，PDF第68页，第47-51项。日方计划采购，新生儿重症监护室5台（A）、母胎重症监护室2台（A）、高依赖病区3台（A）、急诊3台（A）、病房4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_laparoscopy_systems,1,套,2019,表2-7，PDF第68页，第52项。日方计划采购，手术区1套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=68
+PK-46CBB5FF,planned_bp_pressure_bags,8,套,2019,表2-7，PDF第69页，第53项。日方计划采购，手术区8套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_or_blood_gas_analyzers,1,台,2019,表2-7，PDF第69页，第54项。日方计划采购，手术区1台（A）。摘要表2-2同为1台，预检表2-11另列4台，未混计。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_stand_operating_lights,2,套,2019,表2-7，PDF第69页，第55项。日方计划采购，产房2套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_vein_finders,3,台,2019,表2-7，PDF第69页，第56项。日方计划采购，新生儿重症监护室3台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_electrosurgical_units,4,台,2019,表2-7，PDF第69页，第57项。日方计划采购，手术区4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_operating_tables,4,台,2019,表2-7，PDF第69页，第58项。日方计划采购，手术区4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_bubble_cpap_units,5,台,2019,表2-7，PDF第69页，第59项。日方计划采购，新生儿重症监护室5台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_anesthesia_machines,4,台,2019,表2-7，PDF第69页，第60项。日方计划采购，手术区4台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_autoclaves,2,台,2019,表2-7，PDF第69页，第61项。日方计划采购，消毒供应中心2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_washer_disinfectors,1,台,2019,表2-7，PDF第69页，第62项。日方计划采购，消毒供应中心1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_sterilization_pouch_sealers,2,台,2019,表2-7，PDF第69页，第63项。日方计划采购，消毒供应中心2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_water_softeners,2,台,2019,表2-7，PDF第69页，第64项。日方计划采购，消毒供应中心2台（A）。摘要表2-2列1台，本条按采购详表2台。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_low_temperature_sterilizers,1,台,2019,表2-7，PDF第69页，第65项。日方计划采购，消毒供应中心1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_tube_dryers,1,台,2019,表2-7，PDF第69页，第66项。日方计划采购，消毒供应中心1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_system_dryers,1,台,2019,表2-7，PDF第69页，第67项。日方计划采购，消毒供应中心1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_ultrasonic_washers,1,台,2019,表2-7，PDF第69页，第68项。日方计划采购，消毒供应中心1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_suction,17,台,2019,表2-7，PDF第69页，第69-72项。日方计划采购，新生儿重症监护室3台（A）、手术区9台（A）、产房2台（A）、急诊3台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_ophthalmoscopes,1,台,2019,表2-7，PDF第69页，第74项。日方计划采购，新生儿重症监护室1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_fiberoptic_laryngoscopes,8,台,2019,表2-7，PDF第69页，第75-78项。日方计划采购，母胎重症监护室1台（BB）、手术区4台（A）、急诊2台（BB）、病房1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_xray_viewers,7,台,2019,表2-7，PDF第69页，第79-81项。日方计划采购，新生儿重症监护室1台（A）、手术区4台（A）、病房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_infant_laryngoscopes,3,台,2019,表2-7，PDF第69页，第82-84项。日方计划采购，新生儿重症监护室1台（A）、急诊1台（BB）、病房1台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_mobile_examination_lights,5,台,2019,表2-7，PDF第69页，第85项。日方计划采购，急诊5台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_adult_scales,4,台,2019,表2-7，PDF第69页，第86-87项。日方计划采购，急诊2台（A）、病房2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_digital_baby_scales,2,台,2019,表2-7，PDF第69页，第88项。日方计划采购，新生儿重症监护室2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_laboratory_incubators,1,台,2019,表2-7，PDF第69页，第89项。日方计划采购，实验室1台（A）。实验室培养箱，非新生儿培养箱。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_centrifuges,2,台,2019,表2-7，PDF第69页，第90项。日方计划采购，实验室2台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_water_distillers,1,台,2019,表2-7，PDF第69页，第91项。日方计划采购，实验室1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_esr_sets,1,套,2019,表2-7，PDF第69页，第92项。日方计划采购，实验室1套（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_micropipettes,10,支,2019,表2-7，PDF第69页，第93项。日方计划采购，实验室10支（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_stretchers,7,副,2019,表2-7，PDF第69页，第94-97项。日方计划采购，母胎重症监护室1副（A）、手术区2副（A）、急诊2副（A）、病房2副（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_infant_exam_tables,4,台,2019,表2-7，PDF第69页，第108-109项。日方计划采购，急诊2台（BB）、病房2台（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_medication_refrigerators,9,台,2019,表2-7，PDF第69–70页，第110-115项。日方计划采购，新生儿重症监护室1台（A）、母胎重症监护室1台（A）、高依赖病区1台（A）、实验室1台（BB）、急诊2台（A）、病房3台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=69
+PK-46CBB5FF,planned_blood_bank_refrigerators,2,台,2019,表2-7，PDF第70页，第116-117项。日方计划采购，手术区1台（A）、实验室1台（A）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=70
+PK-46CBB5FF,planned_oxygen_humidifiers,77,个,2019,表2-7，PDF第70页，第118-125项。日方计划采购，新生儿重症监护室14个（BB）、母胎重症监护室6个（BB）、高依赖病区24个（BB）、手术区5个（BB）、产房2个（BB）、急诊10个（BB）、病房12个（BB）、复苏室4个（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=70
+PK-46CBB5FF,planned_wall_suction_units,58,套,2019,表2-7，PDF第70页，第126-133项。日方计划采购，新生儿重症监护室14套（BB）、母胎重症监护室6套（BB）、高依赖病区22套（BB）、手术区4套（BB）、产房2套（BB）、急诊2套（BB）、病房6套（BB）、复苏室2套（BB）。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=70
+DJ-ABA68937,beds,600,床,2012,调查报告历史值。,https://openjicareport.jica.go.jp/pdf/1000002516.pdf#page=15
+DJ-ABA68937,planned_echo_systems,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_dental_units,3,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_dental_xray,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_coagulation_analyzers,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_hematology_analyzers,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_immunology_analyzers,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_microscopes,2,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_nebulizers,5,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_pediatric_monitors,5,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_portable_suction,5,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_dr_systems,1,套,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_laser_imagers,1,台,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+DJ-ABA68937,planned_maintenance_kits,1,套,2023,设备项目准备报告表0-4，PL系列为拟配置总量，未确认到货。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=9
+KI-548A04DC,beds,132,床,2007-11-22,历史调查，设备可用性勾选表未换算为设备数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+BA-57C1A1DD,north_wing_icu_beds,44,床,2018,北翼重症监护床位，医师协会期刊口径。另有不同统计范围的资料，不能相加。,https://komoradoktorars.org/kod/KOD%2047.pdf#page=27
+BA-57C1A1DD,central_block_beds,680,床,2018,中央医疗楼配置。,https://komoradoktorars.org/kod/KOD%2047.pdf#page=27
+RU-E0697819,davinci_xi_systems,2,套,,中心总体配置，含后续扩建。原清单文字已保留，本行作数量检索，不可重复加总。,https://mmccdzm.ru/paid-services/meditsinskiy-turizm/
+RU-E0697819,angiography_units,4,套,,中心总体配置，含后续扩建。原清单文字已保留，本行作数量检索，不可重复加总。,https://mmccdzm.ru/paid-services/meditsinskiy-turizm/
+RU-E0697819,video_endoscopy_workstations,44,套,,中心总体配置，含后续扩建。原清单文字已保留，本行作数量检索，不可重复加总。,https://mmccdzm.ru/paid-services/meditsinskiy-turizm/
+TL-D033B589,planned_consultation_rooms,14,间,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_operating_rooms,6,间,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_recovery_beds,6,床,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_labour_rooms,12,间,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_delivery_beds,12,床,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_postpartum_recovery_beds,10,床,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+TL-D033B589,planned_obgyn_beds,49,床,2024,新楼规划，床位口径含术后复苏、分娩与恢复床。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+PK-46CBB5FF,planned_operating_rooms,4,间,2019,新围产医疗楼手术与重症区规划。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
+ID-AFFC3DE2,vvip_beds,3,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,vip_beds,49,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,class_i_beds,36,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,class_ii_beds,9,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,class_iii_beds,15,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,isolation_beds,3,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,perinatology_beds,10,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,ventilated_icu_beds,7,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,ventilated_nicu_beds,2,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,ventilated_picu_beds,1,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018

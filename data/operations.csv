@@ -1028,3 +1028,327 @@ ZA-786BEEEF,physicians,102,人,1938,医院开院时统计。,https://www.ortho.c
 HK-385C9084,staff_count,5340,人,,港岛西联网临床服务规划第28页的历史统计，职工为约数，未作为目前配置。,https://www3.ha.org.hk/qmh/redevelopment/publications/csPlan/Docs/HKWC_CSPlan.pdf#page=28
 TW-A461150C,staff_lower_bound,>7500,人,,医院简介的总院概况，均为严格下限。,https://www.ntuh.gov.tw/ntuh/Fpage.action?fid=2954
 TW-A461150C,outpatient_daily_lower_bound,>9000,人次,,医院简介的总院概况，均为严格下限。,https://www.ntuh.gov.tw/ntuh/Fpage.action?fid=2954
+ER-5D8D21E9,annual_outpatient_visits,34000,人次,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,annual_emergency_visits,12000,人次,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,annual_inpatients,3000,人次,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,medical_average_stay_days,12.3,天,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,surgical_average_stay_days,12.5,天,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,medical_occupancy_pct,80.2,%,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,surgical_occupancy_pct,73.8,%,2009,JICA 2011年调研所载2009年基准，不含妇产科与儿科，年门诊和住院量为约数。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,avg_consultation_wait_minutes,150,分钟,2010-03,JICA 表3-1-1，挂号至就诊两次各抽样28人。检验申请至取得结果分别抽样28人、30人，原表时分换算为分钟。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,avg_test_turnaround_minutes,69,分钟,2010-03,JICA 表3-1-1，挂号至就诊两次各抽样28人。检验申请至取得结果分别抽样28人、30人，原表时分换算为分钟。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,avg_consultation_wait_minutes,151,分钟,2011-01,JICA 表3-1-1，挂号至就诊两次各抽样28人。检验申请至取得结果分别抽样28人、30人，原表时分换算为分钟。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+ER-5D8D21E9,avg_test_turnaround_minutes,234,分钟,2011-01,JICA 表3-1-1，挂号至就诊两次各抽样28人。检验申请至取得结果分别抽样28人、30人，原表时分换算为分钟。,https://openjicareport.jica.go.jp/pdf/12037222_01.pdf#page=49
+SZ-C7999841,occupancy_pct,110,%,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,staff_count,611,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,staff_nurses,163,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,orderlies,132,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,nurse_assistants,66,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,nursing_sisters,36,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,medical_officers,20,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+SZ-C7999841,laundry_staff,16,人,2002–2003,医疗废物管理试点报告第1.4节原院规模，早于2016年扩建，封面和编制日期分别为2002年和2003年。护理人员按原报告职级分列。,https://eea.org.sz/wp-content/uploads/2020/08/hcw-hospital-devplan.pdf#page=5
+ET-9A277A4D,physicians,55,人,,院方主页概况，未注统计日期及楼栋。,https://icmc.com.et/
+MG-C9A82660,annual_referral_consultations,4486,人次,2024,马达加斯加卫生统计年鉴表165，大学医院的转诊门诊统计。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=162
+MG-C9A82660,incoming_referrals,3156,人次,2024,年鉴表166，转诊门诊新病例。下级转入与转至上级不等同于院内会诊。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=163
+MG-C9A82660,outgoing_referrals,358,人次,2024,年鉴表166，转诊门诊新病例。下级转入与转至上级不等同于院内会诊。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=163
+MG-C9A82660,prescriptions_issued,4250,张,2024,年鉴表166，转诊门诊新病例。下级转入与转至上级不等同于院内会诊。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=163
+MG-C9A82660,prescriptions_filled,3962,张,2024,年鉴表166，转诊门诊新病例。下级转入与转至上级不等同于院内会诊。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=163
+MG-C9A82660,annual_emergency_visits,3260,人次,2024,年鉴表167，急诊新病例及住院去向。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=164
+MG-C9A82660,emergency_admissions,1940,人次,2024,年鉴表167，急诊新病例及住院去向。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=164
+MG-C9A82660,emergency_nonadmitted,1320,人次,2024,年鉴表167，急诊新病例及住院去向。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=164
+MG-C9A82660,annual_surgeries,964,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,annual_emergency_surgeries,214,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,annual_scheduled_operations,750,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,general_anaesthetics,593,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,regional_anaesthetics,152,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,local_anaesthetics,219,例,2024,年鉴表169手术部数据。分急诊和计划手术；另按麻醉方式划分。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=165
+MG-C9A82660,annual_diagnostic_imaging_exams,4417,次,2024,年鉴表181，各类医学影像检查合计。CT在该汇总表为645次，在表185为646次，分项另取表185数值。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=177
+MG-C9A82660,annual_plain_radiography_exams,2606,次,2024,年鉴表181，各类医学影像检查合计。CT在该汇总表为645次，在表185为646次，分项另取表185数值。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=177
+MG-C9A82660,annual_ultrasound_exams,1166,次,2024,年鉴表181，各类医学影像检查合计。CT在该汇总表为645次，在表185为646次，分项另取表185数值。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=177
+MG-C9A82660,annual_ct_exams,646,次,2024,年鉴表185，CT检查量，与年鉴表181汇总中的645次存在一单差异，不作合计。,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf#page=181
+ML-9DCFA74C,period_consultations,46430,人次,2026上半年,医院管理委员会公布的上半年业务量。,https://www.info-matin.ml/actualite/hopital-du-mali-1-509-interventions-chirurgicales-en-six-mois/
+ML-9DCFA74C,period_inpatients,5595,人次,2026上半年,医院管理委员会公布的上半年业务量。,https://www.info-matin.ml/actualite/hopital-du-mali-1-509-interventions-chirurgicales-en-six-mois/
+ML-9DCFA74C,period_surgeries,1509,例,2026上半年,医院管理委员会公布的上半年业务量。,https://www.info-matin.ml/actualite/hopital-du-mali-1-509-interventions-chirurgicales-en-six-mois/
+MR-EE65F51B,daily_outpatient_visits,30–40,人次,2019-12,毛里塔尼亚新闻社 2019 年 12 月 5 日报道，按当日转载原文保留每日 30 至 40 人次区间。,https://www.chezvlane.com/Le-Premier-ministre-visite-le-Centre-hospitalier-de-la-ville-de-Nema_a16875.html
+MU-F3BDF7FD,annual_admissions,32694,人次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,occupancy_pct,69.9,%,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,average_stay_days,5.5,天,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,turnover_interval_days,2.4,天,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_surgeries,8745,例,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,surgical_sessions,6028,场,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_deliveries,1885,例,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,caesarean_sections,1217,例,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_births,1922,人,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_pathology_tests,6325129,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_radiology_tests,214419,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_ct_exams,10263,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_ecg_exams,46321,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_endoscopies,1882,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,annual_chemotherapy_sessions,13122,次,2024,毛里求斯卫生部医院汇总表。为维多利亚医院全院口径，非扩建楼单栋。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,dialysis_sessions,42417,次,2024,维多利亚医院汇总表，含公共及私立服务，不可直接视为院内透析次数。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,public_dialysis_sessions,27830,次,2024,维多利亚医院汇总表，含公共及私立服务，不可直接视为院内透析次数。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+MU-F3BDF7FD,private_dialysis_sessions,14587,次,2024,维多利亚医院汇总表，含公共及私立服务，不可直接视为院内透析次数。,https://health.govmu.org/health/wp-content/uploads/2025/12/FINAL_REPORT.pdf#page=95
+SO-071D8536,dialysis_patients_reported,300,人,2021上半年,院方临床研究所述血液透析中心的设备及服务人数，人数不等同于全年透析次数。,https://pmc.ncbi.nlm.nih.gov/articles/PMC8605903/
+SS-23EB097D,physicians,18,人,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SS-23EB097D,nursing_staff_with_trainees,400,人,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SS-23EB097D,annual_inpatients,15854,人次,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SS-23EB097D,daily_outpatient_visits,75–150,人次,,JICA历史调查第5.2-88表，2000年代原院资料，早于本次一期建设。400名护理人员中包括240名在校生，说明见第25页。,https://openjicareport.jica.go.jp/pdf/11850286_05.pdf#page=26
+SD-C02635A6,staff_count,429,人,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_outpatient_visits,115320,人次,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_deliveries,1313,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_surgeries,4590,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_neurosurgeries,412,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_pediatric_surgeries,337,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_general_surgeries,867,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_thoracic_surgeries,282,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_eye_surgeries,131,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_obgyn_surgeries,1338,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_ent_surgeries,255,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_orthopedic_surgeries,864,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+SD-C02635A6,annual_urology_surgeries,104,例,2022,土耳其卫生部年度报告第1.3.2.6节及表41，手术分项计入合计，分娩量另列。,https://www.sp.gov.tr/wp-content/uploads/2026/09/2j1qi2022-faaliyet-raporupdf_saglik_b_.pdf#page=151
+ST-7AE410B1,emergency_ward_admissions,3846,人次,2024,卫生统计年鉴表29，急诊病区住院统计，非全院急诊总人次。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=43
+ST-7AE410B1,emergency_ward_discharges,3840,人次,2024,卫生统计年鉴表29，急诊病区住院统计，非全院急诊总人次。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=43
+ST-7AE410B1,emergency_ward_stay_days,1.8,天,2024,卫生统计年鉴表29，急诊病区住院统计，非全院急诊总人次。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=43
+ST-7AE410B1,emergency_ward_occupancy_pct,127.5,%,2024,卫生统计年鉴表29，急诊病区住院统计，非全院急诊总人次。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=43
+ST-7AE410B1,ophthalmology_attendances,8665,人次,2024,卫生统计年鉴表32，眼科接诊，合计包括看诊、验光和急诊。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=44
+ST-7AE410B1,ophthalmology_consultations,1487,人次,2024,卫生统计年鉴表32，眼科接诊，合计包括看诊、验光和急诊。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=44
+ST-7AE410B1,refraction_visits,3428,人次,2024,卫生统计年鉴表32，眼科接诊，合计包括看诊、验光和急诊。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=44
+ST-7AE410B1,ophthalmology_emergency_visits,3750,人次,2024,卫生统计年鉴表32，眼科接诊，合计包括看诊、验光和急诊。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=44
+ST-7AE410B1,stomatology_attendances,247,人次,2024,卫生统计年鉴表36，口腔科接诊。,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=45
+UG-565EC00B,annual_admissions,23831,人次,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,annual_outpatient_visits,216798,人次,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,annual_deliveries,8789,例,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,live_births,8525,人,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,inpatient_days,52513,床日,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,occupancy_pct,144,%,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,average_stay_days,2,天,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,drg_categories_reported,102,组,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+UG-565EC00B,drg_cases_produced,25155,例,2025/26,乌干达卫生部年报表94，按中乌友好医院（Naguru）列。床位使用率超过100%，依来源保留。,https://health.go.ug/download/annual-health-sub-programme-performance-report-financial-year-2025-26?download=1#page=149
+ZM-0302A93A,period_surgeries,4724,例,2024-01至10月报道时,院方10月17日简报，截至活动报道的当年累计手术量，非全年。,https://www.lmuth.gov.zm/levy-mwanawasa-university-teaching-hospital-commemorates-world-anaesthesia-day
+IN-CA125B46,daily_outpatient_range,1350–1700,人次/日,2025/26,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/PG_SMCW_Prospectus_2025-26.pdf#page=21
+IN-CA125B46,bed_occupancy_lower_bound,>80,%,2025/26,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/PG_SMCW_Prospectus_2025-26.pdf#page=21
+IN-CA125B46,daily_outpatient_range,1500–1700,人次/日,2026/27,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/academics/PG_SMCW_Prospectus_2026-27_09122026.pdf#page=21
+IN-CA125B46,bed_occupancy_lower_bound,>80,%,2026/27,医学院招生简章，拉瓦莱校区教学医院整体口径，非单体设计规模。两版简章对ICU床位的披露存在差异，未据此推算增减。,https://smcw.edu.in/assets/uploads/pdf/academics/PG_SMCW_Prospectus_2026-27_09122026.pdf#page=21
+IQ-03CB1196,monthly_surgeries,711,例,2024-02,伊拉克济加尔省公布的当月手术量，含择期和急诊。分级保留当地分类，四项合计711例。,https://thiqar.gov.iq/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D9%85%D9%91%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-711-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B4%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A
+IQ-03CB1196,monthly_special_surgeries,14,例,2024-02,伊拉克济加尔省公布的当月手术量，含择期和急诊。分级保留当地分类，四项合计711例。,https://thiqar.gov.iq/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D9%85%D9%91%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-711-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B4%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A
+IQ-03CB1196,monthly_supermajor_surgeries,129,例,2024-02,伊拉克济加尔省公布的当月手术量，含择期和急诊。分级保留当地分类，四项合计711例。,https://thiqar.gov.iq/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D9%85%D9%91%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-711-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B4%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A
+IQ-03CB1196,monthly_major_surgeries,160,例,2024-02,伊拉克济加尔省公布的当月手术量，含择期和急诊。分级保留当地分类，四项合计711例。,https://thiqar.gov.iq/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D9%85%D9%91%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-711-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B4%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A
+IQ-03CB1196,monthly_minor_medium_surgeries,408,例,2024-02,伊拉克济加尔省公布的当月手术量，含择期和急诊。分级保留当地分类，四项合计711例。,https://thiqar.gov.iq/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B9%D8%A7%D9%85%D9%91%D8%A9/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D8%A7%D9%84%D9%86%D8%A7%D8%B5%D8%B1%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A-%D9%8A%D8%AC%D8%B1%D9%8A-711-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AC%D8%B1%D8%A7%D8%AD%D9%8A%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D8%B4%D9%87%D8%B1-%D8%B4%D8%A8%D8%A7%D8%B7-%D8%A7%D9%84%D9%85%D8%A7%D8%B6%D9%8A
+OM-84479D79,staff_count,1829,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,physicians,333,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,consultant_physicians,42,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,specialist_physicians,186,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,general_practitioners,105,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,pharmacists,38,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,nurses,953,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,health_assistants,31,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,physiotherapists,31,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,radiographers,35,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,laboratory_technicians,57,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,pharmacy_assistants,23,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,medical_orderlies,111,人,2024-12-31,阿曼卫生部表4-11，医师分项合计333人，已包含于全员总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=144
+OM-84479D79,annual_outpatient_emergency_visits,241518,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,annual_gp_emergency_visits,77686,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,general_medicine_visits,32002,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,nephrology_visits,5098,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,psychiatry_visits,1081,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,general_surgery_visits,23056,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,orthopedic_visits,32263,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,ophthalmology_visits,18436,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,ent_visits,14736,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,obgyn_visits,6790,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,antenatal_postnatal_visits,14502,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,child_health_visits,15868,人次,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,daily_opd_emergency_visits,662,人次/日,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,weekday_opd_emergency_visits,873,人次/日,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,holiday_opd_emergency_visits,219,人次/日,2024,阿曼卫生部表7-17中尼兹瓦医院，门诊统计含全科与急诊。下列分科项计入总数，工作日和节假日为各自日均值。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=235
+OM-84479D79,annual_outpatient_emergency_visits,223904,人次,2023,阿曼卫生部表7-17，门诊统计含全科与急诊。工作日与节假日为各自日均值。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=241
+OM-84479D79,annual_gp_emergency_visits,67973,人次,2023,阿曼卫生部表7-17，门诊统计含全科与急诊。工作日与节假日为各自日均值。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=241
+OM-84479D79,daily_opd_emergency_visits,613,人次/日,2023,阿曼卫生部表7-17，门诊统计含全科与急诊。工作日与节假日为各自日均值。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=241
+OM-84479D79,weekday_opd_emergency_visits,807,人次/日,2023,阿曼卫生部表7-17，门诊统计含全科与急诊。工作日与节假日为各自日均值。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=241
+OM-84479D79,holiday_opd_emergency_visits,209,人次/日,2023,阿曼卫生部表7-17，门诊统计含全科与急诊。工作日与节假日为各自日均值。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=241
+OM-84479D79,annual_day_patients,2413,人次,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,bed_turnover,64,次/床,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,turnover_interval_days,2.1,天,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,average_stay_days,3.0,天,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,inpatient_days,71862,床日,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,occupancy_pct,62.9,%,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,daily_inpatients,231,人/日,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,annual_discharges,23591,人次,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,female_discharges,14174,人次,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,male_discharges,9417,人次,2024,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=252
+OM-84479D79,annual_day_patients,2221,人次,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,bed_turnover,70,次/床,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,turnover_interval_days,1.9,天,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,average_stay_days,2.8,天,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,inpatient_days,65283,床日,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,occupancy_pct,64.1,%,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,daily_inpatients,212,人/日,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,annual_discharges,22986,人次,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,female_discharges,14133,人次,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,male_discharges,8853,人次,2023,阿曼卫生部年报，出院含死亡病例。平均住院日、病床周转和使用率沿用原统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=257
+OM-84479D79,annual_dialysis,16327,次,2024,阿曼卫生部表7-21，血液透析服务量。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=242
+OM-84479D79,peritoneal_dialysis_patients,71,人,2024,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。新患者数不与分型人数相加。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=246
+OM-84479D79,apd_patients,58,人,2024,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。新患者数不与分型人数相加。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=246
+OM-84479D79,capd_patients,13,人,2024,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。新患者数不与分型人数相加。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=246
+OM-84479D79,new_pd_patients,17,人,2024,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。新患者数不与分型人数相加。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=246
+OM-84479D79,peritoneal_dialysis_patients,69,人,2023,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=251
+OM-84479D79,apd_patients,59,人,2023,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=251
+OM-84479D79,capd_patients,10,人,2023,阿曼卫生部表7-23，腹膜透析患者按登记机构统计。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=251
+OM-84479D79,annual_deliveries,5055,例,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,caesarean_deliveries,1638,例,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,caesarean_rate,32.40,%,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,assisted_deliveries,202,例,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,spontaneous_deliveries,3215,例,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,multiple_deliveries,88,例,2024,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf#page=261
+OM-84479D79,annual_deliveries,5386,例,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+OM-84479D79,caesarean_deliveries,1718,例,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+OM-84479D79,caesarean_rate,31.90,%,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+OM-84479D79,assisted_deliveries,167,例,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+OM-84479D79,spontaneous_deliveries,3501,例,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+OM-84479D79,multiple_deliveries,78,例,2023,卫生部产科分娩表。多胎分娩已包含于分娩总数。,https://www.moh.gov.om/media/v3xfdvmd/annual-health-report-2023.pdf#page=267
+QA-46BAB7C8,monthly_deliveries,92,例,2013-01,HMC 2013/14年报，急诊服务量限成人。,https://www.hamad.qa/EN/Our-Publications/Annual-Reports/Annual%20Report%202016/en/pdf/HMC_Download_Full_Report_13.pdf#page=44
+QA-46BAB7C8,adult_emergency_monthly_visits,3289,人次,2013-01,HMC 2013/14年报，急诊服务量限成人。,https://www.hamad.qa/EN/Our-Publications/Annual-Reports/Annual%20Report%202016/en/pdf/HMC_Download_Full_Report_13.pdf#page=44
+SA-38B6749E,physicians_lower_bound,>230,人,2019,医疗集团年报的胡拜尔医院开业专题。大于号沿用原文，患者量及检查量为年报所述三个季度累计。,https://argaamplus.s3.amazonaws.com/275529d4-c985-46a7-ba42-1d45a9b157d2.pdf#page=22
+SA-38B6749E,nurses,440,人,2019,医疗集团年报的胡拜尔医院开业专题。大于号沿用原文，患者量及检查量为年报所述三个季度累计。,https://argaamplus.s3.amazonaws.com/275529d4-c985-46a7-ba42-1d45a9b157d2.pdf#page=22
+SA-38B6749E,patients_treated_lower_bound,>100000,人,2019,医疗集团年报的胡拜尔医院开业专题。大于号沿用原文，患者量及检查量为年报所述三个季度累计。,https://argaamplus.s3.amazonaws.com/275529d4-c985-46a7-ba42-1d45a9b157d2.pdf#page=22
+SA-38B6749E,lab_imaging_tests_lower_bound,>300000,次,2019,医疗集团年报的胡拜尔医院开业专题。大于号沿用原文，患者量及检查量为年报所述三个季度累计。,https://argaamplus.s3.amazonaws.com/275529d4-c985-46a7-ba42-1d45a9b157d2.pdf#page=22
+TL-E7223764,icu_staff_recruited,10,人,2026-03,院方为重症区筹备启用而增招并派驻的医生和护士合计。,https://tatoli.tl/2026/03/23/sala-icu-horex-baukau-sei-funsiona-iha-finde-marsu/
+AG-FF18B447,cumulative_emergency_visits,29449,人次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_clinic_visits,24810,人次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_surgeries,3358,例,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_births,828,人,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,combined_icu_nicu_cases,253,例,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_oncology_visits,2160,人次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_lab_tests,667580,次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_radiology_studies,36892,次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_dialysis,10307,次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_rehabilitation_treatments,5961,次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_admissions,5961,人次,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+AG-FF18B447,cumulative_eye_surgeries,362,例,2025-01至11,医疗中心公布首11个月累计量，当地媒体转引。眼科手术为分项，不能与总手术量相加。,https://antiguantrumpet.com/2026/02/sir-lester-bird-medical-centre-reports-720000-services-29000-emergency-visits-in-2025-snapshot/
+BZ-5564E20B,dialysis_patients,16,人,2015-05,肾科合作机构当期公报，仅计伯利兹城卡尔·休斯纳纪念医院透析部。,https://bridgeoflifeinternational.org/wp-content/uploads/2019/01/05-13-2015-BOL-Mission_Update_Release-FINAL.pdf#page=1
+CR-F675A8A5,annual_deliveries,750,例,2025-04,产科报道所列年均概数，统计起止未注明。,https://crhoy.com/nacionales/mujeres-cabecares-pueden-elegir-posicion-de-parto-en-hospital-de-turrialba/
+CU-FEE971C9,annual_admissions_estimated_range,20000–25000,人次,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+CU-FEE971C9,annual_surgeries,20000,例,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+CU-FEE971C9,daily_outpatient_visits,1500,人次,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+CU-FEE971C9,staff_lower_bound,>4000,人,2007年文献,学术文献对医院的历史描述，住院及手术为当时年估计，床位与当前统计口径不同。手术室只含中央手术部。,https://scielo.isciii.es/scielo.php?lng=es&nrm=isso&pid=S0212-16112007000600005&script=sci_arttext&tlng=es
+GD-42376FB2,hemodialysis_patients,8,人,,卫生专题报道所列综合医院在治人口，不含私营机构血透患者。原文未明确统计时点。,https://weefmgrenada.com/kidney-disease-deaths-in-grenada-reaches-40-or-4-6-of-total-deaths-and-is-among-the-top-ten-causes-of-deaths-in-the-island/
+GD-42376FB2,peritoneal_dialysis_patients,6,人,,卫生专题报道所列综合医院在治人口，不含私营机构血透患者。原文未明确统计时点。,https://weefmgrenada.com/kidney-disease-deaths-in-grenada-reaches-40-or-4-6-of-total-deaths-and-is-among-the-top-ten-causes-of-deaths-in-the-island/
+GT-616F4D82,projected_monthly_ct_patients,2000,人,2019-09,院内CT服务启用时对住院及门诊合计受益人数的预估，非实际检查量。,https://www.igssgt.org/noticias/2019/09/02/inauguran-el-servicio-de-tomografia-en-quetzaltenango/
+HN-5D1113CE,monthly_surgeries,1800,例,,洪都拉斯卫生部门报道的教学医院每月手术量概数，未分栋。,https://sshome.salud.gob.hn/index.php/component/k2/item/1076-ante-saturacion-de-accidentados-autoridades-del-hospital-escuela-llaman-a-conductores-a-manejar-con-prudencia
+NI-3FBC1BBB,daily_patient_contacts,2000,人次,2025-07,当地报道全院每日接待患者约数，非门诊单项。,https://canal2tv.com/departamentales/hospital-avances-calidad-salud/
+US-22944FD0,annual_deliveries_lower_bound,>4000,例,,院方妇产科住培项目说明，分娩量为年度严格下限。,https://www.intermountainhealth.org/residencies-fellowships/saint-joseph-obgyn-residency
+US-22944FD0,surgery_clinicians_lower_bound,>400,人,,院方手术服务资料，包含外科医师与高级执业人员，未按雇佣关系区分。,https://www.intermountainhealth.org/locations/intermountain-health-saint-joseph-hospital/surgical-services
+FM-49961D11,physicians,20,人,2013-08,院方驻院医务人员在大学通讯中的全院历史记录，早于新内科楼建设，人员数量不能相加。,https://www.uoeh-u.ac.jp/english/facility/ic/info/news/tid34.html
+FM-49961D11,nurses,60,人,2013-08,院方驻院医务人员在大学通讯中的全院历史记录，早于新内科楼建设，人员数量不能相加。,https://www.uoeh-u.ac.jp/english/facility/ic/info/news/tid34.html
+FM-49961D11,staff_count,260,人,2013-08,院方驻院医务人员在大学通讯中的全院历史记录，早于新内科楼建设，人员数量不能相加。,https://www.uoeh-u.ac.jp/english/facility/ic/info/news/tid34.html
+FM-49961D11,monthly_outpatient_visits,3000,人次,2013-08,院方驻院医务人员在大学通讯中的全院历史记录，早于新内科楼建设，人员数量不能相加。,https://www.uoeh-u.ac.jp/english/facility/ic/info/news/tid34.html
+BO-6F273693,plasma_exchange_sessions,30,次,截至2026-12-01,当地报道新开展治疗以来累计，非全院所有血液净化项目合计。,https://eldeber.com.bo/santa-cruz/hospital-montero-unico-santa-cruz-equipo-plasmaferesis_1796156560
+BO-6F273693,plasma_exchange_patients,5,人,截至2026-12-01,当地报道新开展治疗以来累计，非全院所有血液净化项目合计。,https://eldeber.com.bo/santa-cruz/hospital-montero-unico-santa-cruz-equipo-plasmaferesis_1796156560
+BR-65C4E7E5,monthly_care_capacity,6000,人次,,医院历史介绍中的月服务能力，以中高复杂度服务为重点。未当作实际月就诊量。,https://hospitaldorocio.com.br/hospital-historia
+US-A4FA78B4,annual_births,2400,名,,梅奥诊所明尼苏达州家庭生育中心年出生婴儿约数，按婴儿人数计，未提供具体统计年份。,https://www.mayoclinic.org/departments-centers/obstetrics-in-minnesota/overview/ovc-20424173?p=1
+CL-EA339560,specialty_opd,50185,人次,2023,医院第42期院报回顾，手术总数包括门诊手术。,https://www.hospitalprovincialdelhuasco.cl/web/wp-content/uploads/2025/04/Boletin-HPH-ENE-FEB-MARZ-2025.pdf#page=1
+CL-EA339560,annual_surgeries,5099,例,2023,医院第42期院报回顾，手术总数包括门诊手术。,https://www.hospitalprovincialdelhuasco.cl/web/wp-content/uploads/2025/04/Boletin-HPH-ENE-FEB-MARZ-2025.pdf#page=1
+CL-EA339560,specialty_opd,52209,人次,2024,医院第42期院报回顾，手术总数包括门诊手术。,https://www.hospitalprovincialdelhuasco.cl/web/wp-content/uploads/2025/04/Boletin-HPH-ENE-FEB-MARZ-2025.pdf#page=1
+CL-EA339560,annual_surgeries,5147,例,2024,医院第42期院报回顾，手术总数包括门诊手术。,https://www.hospitalprovincialdelhuasco.cl/web/wp-content/uploads/2025/04/Boletin-HPH-ENE-FEB-MARZ-2025.pdf#page=1
+EC-18EE18C7,projected_monthly_ct_patients,>220,人,2026-08,厄瓜多尔社保机构公告，仅计本次恢复使用设备。月受益人数为预估下限，非实际检查量。,https://www.iess.gob.ec/es/noticias/-/asset_publisher/4DHq/content/con-el-respaldo-del-gobierno-nacional-el-hospital-general-machala-pone-en-funcionamiento-su-tomografo-de-alta-tecnologia/10174?redirect=https%3A%2F%2Fwww.iess.gob.ec%2Fes%2Fnoticias%3Fp_p_id%3D101_INSTANCE_4DHq%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_pos%3D1%26p_p_col_count%3D2%26_101_INSTANCE_4DHq_advancedSearch%3Dfalse%26_101_INSTANCE_4DHq_keywords%3D%26_101_INSTANCE_4DHq_delta%3D6%26_101_INSTANCE_4DHq_cur%3D10%26_101_INSTANCE_4DHq_andOperator%3Dtrue%3FmostrarNoticia%3D1
+EC-FE600D29,cumulative_reconstructive_surgeries,300,例,2026年初至05-07,厄瓜多尔社保机构年内累计，限重建手术，未按全年计。,https://www.iess.gob.ec/en/noticias/-/asset_publisher/4DHq/content/hospital-general-manta-devuelve-movilidad-a-paciente-con-exitosa-cirugia-reconstructiva/10174?redirect=https%3A%2F%2Fwww.iess.gob.ec%2Fen%2Fnoticias%3Fp_p_id%3D101_INSTANCE_4DHq%26p_p_lifecycle%3D0%26p_p_state%3Dnormal%26p_p_mode%3Dview%26p_p_col_id%3Dcolumn-1%26p_p_col_pos%3D1%26p_p_col_count%3D2%26_101_INSTANCE_4DHq_advancedSearch%3Dfalse%26_101_INSTANCE_4DHq_keywords%3D%26_101_INSTANCE_4DHq_delta%3D6%26_101_INSTANCE_4DHq_cur%3D33%26_101_INSTANCE_4DHq_andOperator%3Dtrue%3FmostrarNoticia%3D1
+PY-0E54C445,monthly_outpatient_visits,>14887,人次,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+PY-0E54C445,monthly_emergency_visits,>8643,人次,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+PY-0E54C445,monthly_lab_patients,>9500,人,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+PY-0E54C445,monthly_lab_tests,>118000,项次,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+PY-0E54C445,monthly_imaging_patients,>7500,人,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+PY-0E54C445,monthly_imaging_exams,>18500,次,2025-11,巴拉圭卫生部月报均以超过所列数字表述。各科患者与诊疗、检验次数分列，不能直接相加。,https://www.mspbs.gov.py/portal/34491/hospital-general-de-coronel-oviedo-registra-mas-de-23000-atenciones-en-noviembre.html
+LI-250E3135,annual_emergency_visits,9628,人次,2023,全院。按 ESI 分诊的急诊处置。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_outpatient_visits,13495,人次,2023,全院。门诊病例合计，专科为其分项。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_discharges,1844,人次,2023,全院。出院数排除18日内再次入院。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,average_stay_days,4.37,天,2023,全院。住院病例口径。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,radiology_outpatients,4131,人次,2023,全院。放射科门诊病例。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,oncology_outpatients,55,人次,2023,全院。肿瘤科门诊病例。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,endoscopy_outpatients,562,人次,2023,全院。内镜门诊病例。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,surgical_discharges,454,人次,2023,全院。住院外科出院量。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,orthopedic_discharges,436,人次,2023,全院。骨科出院量。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_endoscopy_services,957,次,2023,全院。内镜服务量含消化科相关服务。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_ultrasound_exams,2494,次,2023,全院。超声服务次数。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_radiology_exams,15298,次,2023,全院。含磁共振、CT 和常规 X 线检查。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,annual_theatre_procedures,1755,次,2023,全院。一例患者可能对应多项操作。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=22
+LI-250E3135,staff_count,212,人,2023,全院。12月31日在职人数。,https://landesspital.li/wp-content/uploads/2025/05/LLS_Geschaeftsbericht_2024_DEF.pdf#page=23
+LI-250E3135,annual_emergency_visits,10126,人次,2024,全院。按 ESI 分诊的急诊处置。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_outpatient_visits,14372,人次,2024,全院。门诊病例合计，专科为其分项。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_discharges,1830,人次,2024,全院。出院数排除18日内再次入院。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,average_stay_days,4.25,天,2024,全院。住院病例口径。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,radiology_outpatients,4523,人次,2024,全院。放射科门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,oncology_outpatients,77,人次,2024,全院。肿瘤科门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,endoscopy_outpatients,504,人次,2024,全院。内镜门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,surgical_discharges,407,人次,2024,全院。住院外科出院量。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,orthopedic_discharges,466,人次,2024,全院。骨科出院量。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_endoscopy_services,890,次,2024,全院。内镜服务量含消化科相关服务。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_ultrasound_exams,2155,次,2024,全院。超声服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_radiology_exams,15605,次,2024,全院。含磁共振、CT 和常规 X 线检查。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_theatre_procedures,1545,次,2024,全院。一例患者可能对应多项操作。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,staff_count,219,人,2024,全院。12月31日在职人数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=27
+LI-250E3135,annual_emergency_visits,9728,人次,2025,全院。按 ESI 分诊的急诊处置。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_outpatient_visits,14587,人次,2025,全院。门诊病例合计，专科为其分项。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_discharges,1917,人次,2025,全院。出院数排除18日内再次入院。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,average_stay_days,4.39,天,2025,全院。住院病例口径。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,radiology_outpatients,4436,人次,2025,全院。放射科门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,oncology_outpatients,71,人次,2025,全院。肿瘤科门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,endoscopy_outpatients,483,人次,2025,全院。内镜门诊病例。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,surgical_discharges,387,人次,2025,全院。住院外科出院量。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,orthopedic_discharges,579,人次,2025,全院。骨科出院量。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_endoscopy_services,1091,次,2025,全院。内镜服务量含消化科相关服务。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_ultrasound_exams,1974,次,2025,全院。超声服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_radiology_exams,15785,次,2025,全院。含磁共振、CT 和常规 X 线检查。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_theatre_procedures,1678,次,2025,全院。一例患者可能对应多项操作。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,staff_count,229,人,2025,全院。12月31日在职人数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=27
+LI-250E3135,annual_mri_exams,5589,次,2025,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_ct_exams,4864,次,2025,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_conventional_xray_exams,5332,次,2025,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_mri_exams,5612,次,2024,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_ct_exams,4604,次,2024,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+LI-250E3135,annual_conventional_xray_exams,5389,次,2024,全院放射检查分项，单位为服务次数。,https://landesspital.li/wp-content/uploads/2026/06/LLS_Geschaeftsbericht_2025_DEF_web.pdf#page=26
+DJ-ABA68937,daily_outpatient_visits,400,人次,2012,2012 年调查报告所列机构概况，未注明单独统计年度。,https://openjicareport.jica.go.jp/pdf/1000002516.pdf#page=15
+DJ-ABA68937,physicians,49,人,2012,2012 年调查报告所列机构概况，未注明单独统计年度。,https://openjicareport.jica.go.jp/pdf/1000002516.pdf#page=15
+DJ-ABA68937,nurses,107,人,2012,2012 年调查报告所列机构概况，未注明单独统计年度。,https://openjicareport.jica.go.jp/pdf/1000002516.pdf#page=15
+DJ-ABA68937,engineering_other_staff,249,人,2012,2012 年调查报告所列机构概况，未注明单独统计年度。,https://openjicareport.jica.go.jp/pdf/1000002516.pdf#page=15
+DJ-ABA68937,annual_pediatric_cases,7864,人次,2021,佩尔捷儿科门诊及住院合计。表内其他指标为多院合计，未计入。,https://openjicareport.jica.go.jp/pdf/12381190.pdf#page=13
+KI-548A04DC,physicians,20,人,2007-11-22,通加鲁中央医院调查表所列人员数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+KI-548A04DC,nurses,143,人,2007-11-22,通加鲁中央医院调查表所列人员数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+KI-548A04DC,clinical_lab_technicians,18,人,2007-11-22,通加鲁中央医院调查表所列人员数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+KI-548A04DC,radiographers,2,人,2007-11-22,通加鲁中央医院调查表所列人员数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+KI-548A04DC,pharmacists,1,人,2007-11-22,通加鲁中央医院调查表所列人员数量。,https://openjicareport.jica.go.jp/pdf/11882024.pdf#page=104
+SM-059FB0BE,annual_inpatients,5304,人次,2025,圣马力诺 ISS 机构年度统计。住院含日间及普通住院，不能据此推定单栋业务量。,https://news.tribunapoliticaweb.sm/sanita/2026/02/11/la-sanita-sammarinese-accanto-ai-malati-dati-in-crescita-e-persona-al-centro/
+SM-059FB0BE,annual_theatre_procedures,4105,次,2025,圣马力诺 ISS 机构年度统计。住院含日间及普通住院，不能据此推定单栋业务量。,https://news.tribunapoliticaweb.sm/sanita/2026/02/11/la-sanita-sammarinese-accanto-ai-malati-dati-in-crescita-e-persona-al-centro/
+TL-D033B589,annual_surgeries,3727,例,2023,该院前期调查基线，非新楼投入使用后实绩。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=6
+TL-D033B589,high_risk_delivery_pct,9.6,%,2023,该院前期调查基线，非新楼投入使用后实绩。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=6
+PK-46CBB5FF,nicu_annual_patients,947,人,2017,既有妇幼及儿童医院基线，覆盖妇产和儿科。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=12
+PK-46CBB5FF,obgyn_pediatric_surgeries,14410,例,2017,既有妇幼及儿童医院基线，覆盖妇产和儿科。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=12
+PK-46CBB5FF,quarterly_outpatients,437902,人次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_inpatients,18742,人次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_emergency_visits,224028,人次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_major_surgeries,2156,例,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_minor_surgeries,1084,例,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_ct_exams,18089,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_mri_exams,2349,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_xray_exams,85138,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_mammograms,2023,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_ultrasound_exams,30240,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_angiography_exams,967,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_biochemistry_tests,593132,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_haematology_tests,186561,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_histopathology_tests,2110,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+PK-46CBB5FF,quarterly_microbiology_tests,63256,次,2026-07/2026-09,PIMS 整个机构三个月的合计工作量，不是新楼或年度数据。,https://www.pims.gov.pk/patient-workload.php
+ID-AFFC3DE2,general_practitioners,29,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,general_dentists,7,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,internal_medicine_physicians,4,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,obgyn_physicians,8,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,pediatricians,8,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,general_surgeons,3,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,radiologists,5,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,anesthesiologists,6,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,medical_surgical_nurses,85,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,midwives,19,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,pharmacists,29,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,physiotherapists,17,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,radiographers,14,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+ID-AFFC3DE2,laboratory_technicians,19,人,,印尼卫生部医院登记系统，编号3674018。按人员岗位分别登记，更新时间未列，不将其中任何分项作为在院人员总数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018

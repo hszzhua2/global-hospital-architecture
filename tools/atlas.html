@@ -670,7 +670,7 @@ function mediaRecords(rows,panel){
     const packs=unique(rows.filter(r=>r.download_status==='open').map(r=>db.packs[r.public_path]));
     packs.forEach((url,i)=>{
       if(i)hint.append(' · ');
-      hint.append(link(url,'下载 CC 原图包 '+url.split('/').pop().replace('open-media-','').replace('-v1.2.0.zip','').replace('.zip','').replace('oceania','大洋洲补充')));
+      hint.append(link(url,'下载 CC 原图包 '+url.split('/').pop().replace('open-media-','').replace(/-v1\.[23]\.0\.zip$/,'').replace('.zip','').replace('oceania','大洋洲补充').replace('new','本轮新增')));
     });
   }else if(localEdition){
     const archived=rows.find(r=>archiveLink(r));

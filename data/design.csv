@@ -360,3 +360,11 @@ NZ-EB7A140E,new_floor_area_m2,5230,m²,2026,中央动力站及设备隧道工程
 NZ-EB7A140E,utility_tunnel_length,210,m,2026,中央动力站及设备隧道工程，不代表主院楼。,https://jasmax.com/projects/central-plant-and-tunnel
 DK-AC538740,phase_1_gfa,54700,m²,,哥本哈根国家医院北翼。业主顾问仅涉及二期。,https://www.cfmoller.com/p/The-North-Wing-of-Rigshospitalet-Phase-2-Client-Consultancy-i3498.html
 DK-AC538740,phase_2_gfa,8100,m²,,哥本哈根国家医院北翼。业主顾问仅涉及二期。,https://www.cfmoller.com/p/The-North-Wing-of-Rigshospitalet-Phase-2-Client-Consultancy-i3498.html
+KI-548A04DC,design_year,1988,年,1988,通加鲁中央医院新院基本设计图册，日期见第一分册封面。,https://openjicareport.jica.go.jp/pdf/10753929_02.pdf#page=82
+BA-57C1A1DD,refurbished_floor_area_m2,41000,m²,2018,中央医疗楼改造约4.1万平方米，北翼为新建部分。,https://komoradoktorars.org/kod/KOD%2047.pdf#page=26
+BA-57C1A1DD,new_floor_area_m2,17000,m²,2018,中央医疗楼改造约4.1万平方米，北翼为新建部分。,https://komoradoktorars.org/kod/KOD%2047.pdf#page=26
+TL-D033B589,storeys,4,层,2024,新楼为地上四层。,https://openjicareport.jica.go.jp/pdf/12376653.pdf#page=5
+PK-46CBB5FF,emergency_floor_area_m2,660,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
+PK-46CBB5FF,ot_icu_area_m2,2000,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
+PK-46CBB5FF,ward_area_m2,1800,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
+PK-46CBB5FF,other_department_area_m2,1765,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10

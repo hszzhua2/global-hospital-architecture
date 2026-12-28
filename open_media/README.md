@@ -1,10 +1,10 @@
 # 开放影像 / Open photographs
 
-100 张原图覆盖 84 个项目，含 98 张实景照片和 2 张实体模型照片。按项目编号分目录，保留原件字节。查阅[署名、出处和逐件许可](ATTRIBUTION.csv)或按[项目编号与文件路径](PACKAGES.csv)查找所在压缩包。
+108 张原图覆盖 90 个项目，含 106 张实景照片和 2 张实体模型照片。按项目编号分目录，保留原件字节。查阅[署名、出处和逐件许可](ATTRIBUTION.csv)或按[项目编号与文件路径](PACKAGES.csv)查找所在压缩包。
 
 ## 分批下载
 
-已有 v1.1.0 的用户取下面五个新增包即可。每个包都可独立解压。合并时请保留各医院的相对路径，并使用本目录内的完整署名表。各分包中的同名署名表只列出该包所含原件。
+首次下载可取 [v1.2.0 合集，100 张](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.2.0/open-media-all-v1.2.0.zip)及下表最后一个包。已有 v1.2.0 合集的用户只需新增 8 张。每个包都可独立解压。合并时请保留各医院的相对路径，并使用本目录内的完整署名表。各分包中的同名署名表只列出该包所含原件。
 
 | 影像包 | 收录项目举例 | 原图数 | 下载大小 |
 |---|---|---:|---:|
@@ -14,6 +14,7 @@
 | [open-media-C-v1.2.0.zip](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.2.0/open-media-C-v1.2.0.zip) | 东京大学医院、圣托马斯医院、北里大学医院 | 13 | 24.2 MB |
 | [open-media-D-v1.2.0.zip](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.2.0/open-media-D-v1.2.0.zip) | 斯坦福新医院、瑙鲁共和国医院、迈普埃尔卡门医院 | 5 | 32.6 MB |
 | [open-media-oceania-v1.2.0.zip](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.2.0/open-media-oceania-v1.2.0.zip) | 墨尔本帕克维尔院区与奥克兰市医院补充照片 | 3 | 15.4 MB |
+| [open-media-new-v1.3.0.zip](https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.3.0/open-media-new-v1.3.0.zip) | 帝力、列支敦士登、莫斯科、圣马力诺等 | 8 | 34.3 MB |
 
 ## 按项目下载与校验
 
@@ -27,4 +28,4 @@ python tools/fetch_open_media.py collection --verify-only
 
 每件作品独立授权。再利用时请保留作品名、作者、来源与许可链接，注明改动并遵守适用的相同方式共享要求。项目数据库 CC BY 4.0 的许可不覆盖第三方照片。照片可能反映早期状态或同院区的其他楼栋。
 
-The six independent archives above contain 100 images in total. The first is the original v1.1.0 collection. The other five add 40 images. For attribution use the [full credits table](ATTRIBUTION.csv) when merging folders. Files are unmodified and renamed for indexing. Respect the license for each individual file, indicate changes and comply with applicable ShareAlike terms. Use Python 3.10+ to download a project or verify all archived originals offline.
+The seven archives in the table contain 108 images in total. The last archive adds eight photographs to the v1.2.0 collection. For attribution use the [full credits table](ATTRIBUTION.csv) when merging folders. Files are unmodified and renamed for indexing. Respect the license for each individual file, indicate changes and comply with applicable ShareAlike terms. Use Python 3.10+ to download a project or verify all archived originals offline.
