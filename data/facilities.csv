@@ -1044,3 +1044,182 @@ ID-AFFC3DE2,perinatology_beds,10,床,,印尼卫生部医院登记系统，编号
 ID-AFFC3DE2,ventilated_icu_beds,7,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
 ID-AFFC3DE2,ventilated_nicu_beds,2,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
 ID-AFFC3DE2,ventilated_picu_beds,1,床,,印尼卫生部医院登记系统，编号3674018。页面未列更新时间。配呼吸机的 ICU 统计单位为床位，不能直接换算为全院设备台数。,https://sirs.kemkes.go.id/fo/home/profile_rs/3674018
+EG-84BA3F3C,consultation_rooms,200,间,,院方介绍的医疗塔楼诊室数。建设资料为220间，统计时点和口径不同。,https://daralfouadnasrcity.alameda-hc.com/our-board-of-trustees/
+EG-84BA3F3C,nursing_units_per_floor,2,个,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+EG-84BA3F3C,beds_per_nursing_unit,24,床,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+EG-84BA3F3C,suites_per_nursing_unit,3,间,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+EG-84BA3F3C,double_rooms_per_nursing_unit,6,间,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+EG-84BA3F3C,single_rooms_per_nursing_unit,7,间,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+EG-84BA3F3C,isolation_rooms_per_nursing_unit,2,间,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=138
+ER-5D8D21E9,emergency_beds,18,床,2020,2020 年 9 月 14 日至 10 月 13 日，奥罗塔医院成人急诊连续入组的就诊记录。表 1、2 的检查量按次计。,https://pmc.ncbi.nlm.nih.gov/articles/PMC9059985/
+SL-85D84E36,temporary_beds,40,床,2014,BMJ Military Health 论文，朱伊医院临时收治中心。仅为当年改造病区床位，不作为全院常规床位。,https://pmc.ncbi.nlm.nih.gov/articles/PMC4893094/
+SL-85D84E36,surge_capacity_beds,78,床,2014,BMJ Military Health 论文，朱伊医院临时收治中心。仅为当年改造病区床位，不作为全院常规床位。最大扩容规模。,https://pmc.ncbi.nlm.nih.gov/articles/PMC4893094/
+TD-457041E5,mri_scanners,1,台,,2026 年 medRxiv 预印本，医院调研时一台翻新 0.35T 磁共振，非实时清查。,https://www.medrxiv.org/content/10.64898/2026.09.10.26362077v1.full.pdf#page=5
+SZ-C7999841,planned_ent_microscopes,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为耳鼻喉科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_ent_chairs,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为耳鼻喉科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_rigid_esophagoscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为耳鼻喉科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_audiometers,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为耳鼻喉科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_gi_fiberscopes,2,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为内镜门诊。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_colon_fiberscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为内镜门诊。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_fiberscope_washers,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为内镜门诊。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_resectoscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为泌尿科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_cystourethroscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为泌尿科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_dental_units,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为牙科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_panoramic_dental_xray,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第二期设备配置，科室为牙科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_lab_binocular_microscopes,2,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为检验科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=51
+SZ-C7999841,planned_blood_cell_counters,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为检验科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_chemical_analyzers,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为检验科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_tomographic_xray_machines,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_fluoroscopy_units,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_mobile_xray_units,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_film_processors,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_ct_scanners,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第二期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_sanders,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为骨科工场。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_leather_skivers,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为骨科工场。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_finishing_machines,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为骨科工场。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_anesthesia_ventilators,2,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_orthopedic_tables,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_or_ecg_monitors,2,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_bronchoscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=52
+SZ-C7999841,planned_gastrectomy_sets,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_cholecystotomy_sets,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_caesarean_sets,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_cataract_sets,2,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_arthroscopes,1,套,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为手术部。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_autoclaves_with_boiler,2,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为消毒供应中心。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_ward_ecg_monitors,4,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为住院病区。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_four_wheel_ambulances,1,辆,1997,JICA 1997 年基本设计，姆巴巴内政府医院第一期设备配置，科室为急诊科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_ct_cameras,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第二期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+SZ-C7999841,planned_ct_film_processors,1,台,1997,JICA 1997 年基本设计，姆巴巴内政府医院第二期设备配置，科室为放射科。历史计划量，非现有在用数量。,https://openjicareport.jica.go.jp/pdf/11375441_01.pdf#page=53
+GM-B35D2B76,planned_icu_beds,6,床,2025,Bansang Hospital Appeal 年报第3页，新重症病房的配套床位计划，替代三床临时设施。,https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18697766&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=3941696&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized#page=3
+ZM-0302A93A,donated_oxygen_concentrators,6,台,2022-02,CIDRZ 2022 年 2 月公布的捐赠批次，实际捐赠数量不等于全院保有量。,https://www.cidrz.org/2022/02/18/cidrz-equips-levy-mwanawasa-medical-university-teaching-hospital/
+ZM-0302A93A,donated_oxygen_flowmeter_gauges,3,台,2022-02,CIDRZ 2022 年 2 月公布的捐赠批次，实际捐赠数量不等于全院保有量。,https://www.cidrz.org/2022/02/18/cidrz-equips-levy-mwanawasa-medical-university-teaching-hospital/
+ZM-0302A93A,donated_wall_oxygen_flowmeters,3,台,2022-02,CIDRZ 2022 年 2 月公布的捐赠批次，实际捐赠数量不等于全院保有量。,https://www.cidrz.org/2022/02/18/cidrz-equips-levy-mwanawasa-medical-university-teaching-hospital/
+ZM-0302A93A,donated_suction_units,32,台,2022-02,CIDRZ 2022 年 2 月公布的捐赠批次，实际捐赠数量不等于全院保有量。,https://www.cidrz.org/2022/02/18/cidrz-equips-levy-mwanawasa-medical-university-teaching-hospital/
+SS-23EB097D,ct_scanners,1,台,2026-09,医院确认全院仅有的一台 CT 经维修后恢复使用。,https://www.radiotamazuj.org/en/news/article/chinese-experts-revive-juba-hospital-ct-scanner-after-10-months
+SS-23EB097D,donated_ultrasound_units,1,台,2022-12,MTN 南苏丹 2022 年 12 月 13 日捐赠给医院 ICU，按单批次统计。,https://www.mtn.com.ss/newsfoundation/donation-of-medical-equipment-to-juba-teaching-hospital/
+SS-23EB097D,donated_ecg_monitors,2,台,2022-12,MTN 南苏丹 2022 年 12 月 13 日捐赠给医院 ICU，按单批次统计。,https://www.mtn.com.ss/newsfoundation/donation-of-medical-equipment-to-juba-teaching-hospital/
+SS-23EB097D,donated_infusion_pumps,10,台,2022-12,MTN 南苏丹 2022 年 12 月 13 日捐赠给医院 ICU，按单批次统计。,https://www.mtn.com.ss/newsfoundation/donation-of-medical-equipment-to-juba-teaching-hospital/
+SZ-C7999841,beds,346,床,2024-07至09,斯威士兰卫生部 2024/25 年报，表6.1 的 MGH 全院列，按表题保留 2024 年 7–9 月口径，非新楼单独数据。,https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20HEALTH%202025.pdf#page=59
+SZ-C7999841,icu_beds,6,床,2024-07至09,卫生部 2024/25 年报，重症监护单元表6.4。,https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20HEALTH%202025.pdf#page=61
+SZ-C7999841,installed_liquid_oxygen_tanks,1,座,2024/25,卫生部年报，液氧储罐与管道已安装，工程整体进度约95%，未断言已正式投运。,https://parliament.gov.sz/publications/parliament_reports/docs/ANNUAL%20REPORT%20HEALTH%202025.pdf#page=85
+MA-1D409299,planned_underground_parking_spaces,130,个,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。B1。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_accelerators,2,台,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。G。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_operating_rooms,6,间,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_hybrid_operating_rooms,2,间,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F，含于6间手术室。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_icu_beds,20,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_cardiovascular_critical_beds,31,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_surgical_day_beds,16,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_obstetric_beds,24,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。1F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_adult_surgical_beds,51,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。2F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_pediatric_beds,32,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。2F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_internal_medicine_beds,51,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。3F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+MA-1D409299,planned_hematology_apheresis_beds,8,床,,布斯库拉大学医院 HBSK 设计说明第4页，按设计科室层号。方案配置，非建成后实际运营数。3F。,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf#page=4
+KG-317C03CD,inpatient_beds,72,床,2025-12,开业时基金公布的住院床位和项目创造岗位数。岗位不代表实到人数。,https://economist.kg/biznes/2025/12/11/v-bishkiekie-otkryli-sovriemiennyi-liechiebno-diaghnostichieskii-tsientr-stoimostiu-bolieie-130-mln-somov/
+LA-EE02D373,cardiac_equipment_donated,71,件,2017-04,同院区心脏研究所历史捐赠批次。报道总计 74 件，其中 3 件转往另外两家医院，余数 71 件归本院。早于改扩建交付。,https://kpl.gov.la/EN/detail.aspx?id=24107
+LA-EE02D373,supplier_equipment_delivered,>600,件,2026-11,科曼就援建项目披露的本公司供货下限，含监护、手术及麻醉等设备。未按期次拆分，非全院盘点。,https://www.comen.com/zh/news/ce799kt0203gfmqgvmrhk6lj
+LB-2FFA02A2,planned_neonatal_icu_sets,2,套,2024,捷克对黎医院新生儿科捐助计划预算第 3 页。套装和分项另列，未核实交付。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=3
+LB-2FFA02A2,planned_standalone_incubators,1,台,2024,捷克对黎医院新生儿科捐助计划预算第 3 页。套装和分项另列，未核实交付。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=3
+LB-2FFA02A2,planned_standalone_neonatal_cpap,1,台,2024,捷克对黎医院新生儿科捐助计划预算第 3 页。套装和分项另列，未核实交付。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=3
+LB-2FFA02A2,planned_infant_warmers,2,台,2024,捷克对黎医院新生儿科捐助计划预算第 3 页。套装和分项另列，未核实交付。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=3
+LB-2FFA02A2,incubators_per_nicu_set,1,台/套,2024,捷克开发合作申请书第 2 页，每套新生儿重症设备的配置，另列的独立设备另计。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=2
+LB-2FFA02A2,neonatal_cpap_per_nicu_set,1,台/套,2024,捷克开发合作申请书第 2 页，每套新生儿重症设备的配置，另列的独立设备另计。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=2
+LB-2FFA02A2,patient_monitors_per_nicu_set,1,台/套,2024,捷克开发合作申请书第 2 页，每套新生儿重症设备的配置，另列的独立设备另计。,https://publiccontent.sinpro.cz/PublicFiles/2024/04/15/Karantina%20Gov.%20Hospital%202024_final%20signed%20%281%29-125102708.pdf#page=2
+MY-749F51DF,built_beds,190,床,2026-08-31,运营方招股说明书，按最后实际可行日期披露的实体床位、医生及会诊专家。床位与设计总规模口径不同。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=230
+MY-749F51DF,planned_additional_beds,46,床,2032,运营方扩建计划，目标年指标，非现状。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=230
+MY-749F51DF,planned_beds,236,床,2032,运营方扩建计划，目标年指标，非现状。,https://www.sc.com.my/api/documentms/download.ashx?id=05bb3b0e-47e3-4948-aae1-c3b068d2f026#page=230
+MM-60662E4D,operating_rooms,8,间,2019-05,泰国通布里医疗集团公布的仰光阿育国际医院运营初期设施和接诊数据，医生为约数。,https://ir.thg.co.th/en/newsroom/press-releases/174/thg-highlights-ar-yu-intl-hospitals-capacity-aims-for-leadership-among-intl-hospitals-in-myanmar-develops-model-for-asean-expansion
+MM-60662E4D,inpatient_rooms,142,间,2019-05,泰国通布里医疗集团公布的仰光阿育国际医院运营初期设施和接诊数据，医生为约数。,https://ir.thg.co.th/en/newsroom/press-releases/174/thg-highlights-ar-yu-intl-hospitals-capacity-aims-for-leadership-among-intl-hospitals-in-myanmar-develops-model-for-asean-expansion
+MM-60662E4D,reported_beds,200,床,2019-05,泰国通布里医疗集团公布的仰光阿育国际医院运营初期设施和接诊数据，医生为约数。,https://ir.thg.co.th/en/newsroom/press-releases/174/thg-highlights-ar-yu-intl-hospitals-capacity-aims-for-leadership-among-intl-hospitals-in-myanmar-develops-model-for-asean-expansion
+QA-46BAB7C8,inpatient_beds,326,床,2019-06,HMC 医院医疗总监所述。204、87 床归属住院床位，观察和日间病床另计。,https://www.hamad.qa/EN/news/2019/June/Pages/Al-Wakra-Hospital-Commissions-New-Facilities-as-Part-of-Ongoing-Expansion-Program.aspx
+QA-46BAB7C8,general_acute_beds,204,床,2019-06,HMC 医院医疗总监所述。204、87 床归属住院床位，观察和日间病床另计。,https://www.hamad.qa/EN/news/2019/June/Pages/Al-Wakra-Hospital-Commissions-New-Facilities-as-Part-of-Ongoing-Expansion-Program.aspx
+QA-46BAB7C8,critical_hdu_burn_beds,87,床,2019-06,HMC 医院医疗总监所述。204、87 床归属住院床位，观察和日间病床另计。,https://www.hamad.qa/EN/news/2019/June/Pages/Al-Wakra-Hospital-Commissions-New-Facilities-as-Part-of-Ongoing-Expansion-Program.aspx
+QA-46BAB7C8,observation_day_beds,77,床,2019-06,HMC 医院医疗总监所述。204、87 床归属住院床位，观察和日间病床另计。,https://www.hamad.qa/EN/news/2019/June/Pages/Al-Wakra-Hospital-Commissions-New-Facilities-as-Part-of-Ongoing-Expansion-Program.aspx
+SA-38B6749E,critical_care_beds,71,床,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,premature_neonatal_beds,66,床,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,emergency_beds,62,床,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,isolation_rooms,4,间,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,vaginal_delivery_rooms,17,间,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,caesarean_rooms,2,间,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,smart_neonatal_incubators,45,台,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,cardiac_catheterization_rooms,4,间,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,dialysis_rooms,20,间,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+SA-38B6749E,integrated_information_systems,100,套,2019-10,沙特 Sabq 转述集团开业发布，科室床位和房间可能重叠。智能培养箱为设备台数，透析室为房间数。,https://sabq.org/article/MpqHQx7
+LK-9120780B,reported_beds,885,床,2024,斯里兰卡卫生部全院统计，第 32 行。与设计床位数存在口径差异。,https://www.health.gov.lk/wp-content/uploads/2022/08/Hospital-bed-data-31.12.2024-compressed.pdf#page=6
+LK-9120780B,icu_beds,14,床,2024,斯里兰卡卫生部全院统计，第 32 行。,https://www.health.gov.lk/wp-content/uploads/2022/08/Hospital-bed-data-31.12.2024-compressed.pdf#page=10
+LK-9120780B,hdu_beds,12,床,2024,斯里兰卡卫生部全院统计，第 32 行。,https://www.health.gov.lk/wp-content/uploads/2022/08/Hospital-bed-data-31.12.2024-compressed.pdf#page=10
+LK-9120780B,planned_hdu_units,6,个,2021-06,旧院区隔离中心改造设计，不是十层新楼数据。,https://www.health.gov.lk/wp-content/uploads/2022/08/FinalIzed-_07.06.2021_ESSR_ESMP.pdf#page=11
+LK-9120780B,planned_isolation_rooms,18,间,2021-06,旧院区隔离中心改造设计，不是十层新楼数据。,https://www.health.gov.lk/wp-content/uploads/2022/08/FinalIzed-_07.06.2021_ESSR_ESMP.pdf#page=11
+LK-9120780B,planned_isolation_wards,4,个,2021-06,旧院区隔离中心改造设计，不是十层新楼数据。,https://www.health.gov.lk/wp-content/uploads/2022/08/FinalIzed-_07.06.2021_ESSR_ESMP.pdf#page=11
+LK-9120780B,planned_bed_lifts,1,台,2021-06,旧院区隔离中心改造设计，病床电梯，非十层新主楼。,https://www.health.gov.lk/wp-content/uploads/2022/08/FinalIzed-_07.06.2021_ESSR_ESMP.pdf#page=12
+TM-DBBA19BC,main_block_beds,676,床,2018-07,土库曼斯坦政府报道，五层综合医院主楼容量，另设传染病中心。,https://turkmenistan.gov.tm/ru/post/31693/v-turkmenabate-torzhestvenno-otkryt-meditsinskii-gorodok
+VN-D1FB31BE,reported_beds,>600,床,,VinUni 2020 届培养材料引述的院区设施，未列独立统计年度。,https://policy.vinuni.edu.vn/wp-content/uploads/2023/11/20.07.11_Surgery-Residency_Curricumlum-Framework-Cohort-2020-onward.pdf#page=58
+VN-D1FB31BE,consultation_rooms,116,间,,VinUni 2020 届培养材料引述的院区设施，未列独立统计年度。,https://policy.vinuni.edu.vn/wp-content/uploads/2023/11/20.07.11_Surgery-Residency_Curricumlum-Framework-Cohort-2020-onward.pdf#page=58
+VN-D1FB31BE,operating_rooms,10,间,,VinUni 2020 届培养材料引述的院区设施，未列独立统计年度。,https://policy.vinuni.edu.vn/wp-content/uploads/2023/11/20.07.11_Surgery-Residency_Curricumlum-Framework-Cohort-2020-onward.pdf#page=58
+VN-D1FB31BE,vascular_intervention_rooms,2,间,,VinUni 2020 届培养材料引述的院区设施，未列独立统计年度。,https://policy.vinuni.edu.vn/wp-content/uploads/2023/11/20.07.11_Surgery-Residency_Curricumlum-Framework-Cohort-2020-onward.pdf#page=58
+VN-D1FB31BE,delivery_rooms,10,间,,VinUni 2020 届培养材料引述的院区设施，未列独立统计年度。,https://policy.vinuni.edu.vn/wp-content/uploads/2023/11/20.07.11_Surgery-Residency_Curricumlum-Framework-Cohort-2020-onward.pdf#page=58
+AG-FF18B447,planned_replacement_ct_scanners,1,台,2026-07,内阁核准替换老化设备的采购资金，不代表已交付或全院在用台数。,https://antigua.news/2026/07/02/cabinet-approves-major-healthcare-investment-to-modernise-sir-lester-bird-medical-centre
+BZ-5564E20B,donated_ventilators,3,台,2020-12-04,泛美卫生组织更新记录的累计捐赠，不代表全院装机总量。,https://www.paho.org/en/news/23-10-2020-pahowho-donates-additional-patient-ventilator-karl-heusner-memorial-hospital
+CU-FEE971C9,emergency_operating_rooms,2,间,1982,《古巴建筑五百年》印刷页 345 对竣工时期的回顾，急诊手术间另于 12 间常规手术间列出，不等同现状。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+CU-FEE971C9,postoperative_beds,22,床,1982,《古巴建筑五百年》印刷页 345 对竣工时期的回顾，急诊手术间另于 12 间常规手术间列出，不等同现状。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+CU-FEE971C9,icu_beds,14,床,1982,《古巴建筑五百年》印刷页 345 对竣工时期的回顾，急诊手术间另于 12 间常规手术间列出，不等同现状。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+CU-FEE971C9,typical_ward_beds,28,床,1982,《古巴建筑五百年》印刷页 345 对竣工时期的回顾，急诊手术间另于 12 间常规手术间列出，不等同现状。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+CU-FEE971C9,wards_per_typical_floor,2,个,1982,《古巴建筑五百年》印刷页 345 对竣工时期的回顾，急诊手术间另于 12 间常规手术间列出，不等同现状。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+HN-5D1113CE,planned_dialysis_machines,17,台,2024-10,洪都拉斯教学医院新透析室开设前公布的配置数。可同时接诊人数另有报道，两者口径不同。,https://www.elheraldo.hn/honduras/hospital-escuela-abrira-sala-hemodialisis-tecnologia-suiza-GA22336725
+HN-5D1113CE,concurrent_dialysis_capacity,14,人,2024-12,院方发言人介绍翻修后透析室的并发服务能力。不能换算为设备数量。,https://proceso.hn/hospital-escuela-inaugura-remodelacion-de-la-sala-de-hemodialisis/
+JM-CA311D20,hdu_operational_ventilators,8,台,2024-06-20,牙买加卫生部设备台账第 1 至 2 页，按 Cornwall Regional Hospital 各单元逐行计数，HDU 为高依赖病房。未将另标 ICU-FPGH 或其他医院设备计入。,https://www.moh.gov.jm/wp-content/uploads/2024/06/Ventilators-in-the-Public-Health-System-20.06.2024-643pm.pdf#page=1
+JM-CA311D20,hdu_nonoperational_ventilators,1,台,2024-06-20,牙买加卫生部设备台账第 1 至 2 页，按 Cornwall Regional Hospital 各单元逐行计数，HDU 为高依赖病房。未将另标 ICU-FPGH 或其他医院设备计入。,https://www.moh.gov.jm/wp-content/uploads/2024/06/Ventilators-in-the-Public-Health-System-20.06.2024-643pm.pdf#page=1
+JM-CA311D20,nursery_operational_ventilators,6,台,2024-06-20,牙买加卫生部设备台账第 1 至 2 页，按 Cornwall Regional Hospital 各单元逐行计数，HDU 为高依赖病房。未将另标 ICU-FPGH 或其他医院设备计入。,https://www.moh.gov.jm/wp-content/uploads/2024/06/Ventilators-in-the-Public-Health-System-20.06.2024-643pm.pdf#page=1
+JM-CA311D20,nursery_nonoperational_ventilators,2,台,2024-06-20,牙买加卫生部设备台账第 1 至 2 页，按 Cornwall Regional Hospital 各单元逐行计数，HDU 为高依赖病房。未将另标 ICU-FPGH 或其他医院设备计入。,https://www.moh.gov.jm/wp-content/uploads/2024/06/Ventilators-in-the-Public-Health-System-20.06.2024-643pm.pdf#page=1
+JM-CA311D20,or_operational_ventilators,2,台,2024-06-20,牙买加卫生部设备台账第 1 至 2 页，按 Cornwall Regional Hospital 各单元逐行计数，HDU 为高依赖病房。未将另标 ICU-FPGH 或其他医院设备计入。,https://www.moh.gov.jm/wp-content/uploads/2024/06/Ventilators-in-the-Public-Health-System-20.06.2024-643pm.pdf#page=1
+JM-CA311D20,donated_nebulisers,20,台,2022-12-22,牙买加政府新闻处报道的捐赠交接，非全院装机数量。,https://jis.gov.jm/20-nebulisers-donated-to-cornwall-regional-hospital/
+NI-3FBC1BBB,dialysis_machines,30,台,2021-10,新院启用前现场报道，透析前与血透区合计。CT 为该次巡访明确提及的一台，非全国数量。,https://www.tn8.tv/nacionales/nuevo-hospital-de-chinandega-modernizacion-salud-nicaragua/
+NI-3FBC1BBB,reported_ct_unit,1,台,2021-10,新院启用前现场报道，透析前与血透区合计。CT 为该次巡访明确提及的一台，非全国数量。,https://www.tn8.tv/nacionales/nuevo-hospital-de-chinandega-modernizacion-salud-nicaragua/
+US-22944FD0,licensed_beds,352,床,,科罗拉多医院协会资料页，许可口径，未列统计时点。,https://cha.com/find-a-hospital/hospital/?id=118
+BO-6F273693,operating_beds,81,床,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+BO-6F273693,icu_beds,12,床,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+BO-6F273693,general_ward_beds,63,床,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+BO-6F273693,emergency_beds,6,床,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+BO-6F273693,dialysis_machines,20,台,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+BO-6F273693,specialties,21,个,2023-11,医院启用一周年时管理人员介绍的可用配置，住院、重症及急诊分项合计 81 床，非设计容量。,https://monteronoticias.com/2023/11/09/destacan-aumento-de-servicios-en-el-primer-ano-de-funcionamiento-del-hospital-de-3er-nivel-de-montero/
+SR-A273B94F,available_beds,130,床,2020,苏里南统计年鉴表 11.5，按机构列出年度可用床位，非早期欧洲团队方案。,https://statistics-suriname.org/wp-content/uploads/2025/01/Statistisch-Jaarboek-Statistical-Yearbook-2020-2021-2022-dec-2023-corr-jan-2025.pdf#page=171
+SR-A273B94F,available_beds,130,床,2021,苏里南统计年鉴表 11.5，按机构列出年度可用床位，非早期欧洲团队方案。,https://statistics-suriname.org/wp-content/uploads/2025/01/Statistisch-Jaarboek-Statistical-Yearbook-2020-2021-2022-dec-2023-corr-jan-2025.pdf#page=171
+DO-173AC24B,second_floor_icu_units,16,个,2025-09,阶段启用报道中的二层配置，仅为该层规划分项，已包含于全院 ICU 及手术间总量。,https://saturno.com.do/salud/2025/hospital-general-clinico-quirurgico-suma-232-nuevas-camas-a-la-ciudad-sanitaria/
+DO-173AC24B,second_floor_operating_rooms,3,间,2025-09,阶段启用报道中的二层配置，仅为该层规划分项，已包含于全院 ICU 及手术间总量。,https://saturno.com.do/salud/2025/hospital-general-clinico-quirurgico-suma-232-nuevas-camas-a-la-ciudad-sanitaria/
+US-A4FA78B4,outpatient_infusion_beds,30,床,2026-07,梅奥诊所 2026 年 7 月 21 日招聘说明 387315，Eisenberg 8G 门诊输液中心，不能视为住院床位。,https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Mayo-US/job/387315
+BY-38E869D5,clinical_departments,12,个,2026-06,格罗德诺州新医院启用报道，504 床新院楼。,https://by.mir24.tv/news/16673280/bolnica-budushego.-aleksandr-lukashenko-otkryl-novuyu-kliniku-v-grodno
+BA-57C1A1DD,boiler_rated_power,4433,kW,2026,论文记录供后勤楼使用的 TPK Zagreb BKG 60a 锅炉，1988 年生产。,https://fedora.unibl.org/fedora/get/o%3A3853/bdef%3AContent/download#page=26
+CZ-D675A0C3,nachod_grouped_beds,466,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,internal_medicine_beds,66,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,surgery_incl_ent_beds,60,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,obgyn_beds,45,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,pediatric_neonatal_beds,45,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,aro_mjip_beds,20,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,orthopedic_beds,25,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,urology_beds,20,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,neurology_beds,38,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,rehabilitation_beds,34,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,nove_mesto_psych_beds,30,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+CZ-D675A0C3,jaromer_ldn_beds,83,床,2024-12-31,2024 年年报仅取 Náchod 栏，按原统计分组。含异地专科，不能视作 J 楼床数。,https://zhk.blob.core.windows.net/cms/media/whj0km4g.h2z/vyrocni-zprava-onn-2024_s-auditem.pdf#page=14
+GR-AA0F5A5C,clinical_departments,40,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+GR-AA0F5A5C,special_units,11,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+GR-AA0F5A5C,laboratories,14,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+GR-AA0F5A5C,outpatient_clinics,114,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+GR-AA0F5A5C,all_day_clinics,96,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+GR-AA0F5A5C,emergency_clinics,21,个,2020,希腊院方年报医疗服务组织统计，诊所按服务类别统计，不等于实体房间。,https://www.pgna.gr/wp-content/uploads/2021/03/%CE%A0%CE%93%CE%9D%CE%91_%CE%91%CF%80%CE%BF%CE%BB%CE%BF%CE%B3%CE%B9%CF%83%CE%BC%CF%8C%CF%82-2020.pdf#page=7
+ME-CD896C30,dialysis_patient_beds,8,床,2022,院长谈设备投资与下一年度计划。报道所称新增设备和透析患者用床，不能当作全院设备总量。,https://barinfo.me/dr-karisik-oko-milion-i-po-eura-za-godinu-i-po-investirano-u-opstu-bolnicu-bar-a-u-2023-u-planu-ulaganje-jos-milion/
+ME-CD896C30,new_ultrasound_units,1,台,2022,院长谈设备投资与下一年度计划。报道所称新增设备和透析患者用床，不能当作全院设备总量。,https://barinfo.me/dr-karisik-oko-milion-i-po-eura-za-godinu-i-po-investirano-u-opstu-bolnicu-bar-a-u-2023-u-planu-ulaganje-jos-milion/
+ME-CD896C30,new_vacuum_extractors,1,台,2022,院长谈设备投资与下一年度计划。报道所称新增设备和透析患者用床，不能当作全院设备总量。,https://barinfo.me/dr-karisik-oko-milion-i-po-eura-za-godinu-i-po-investirano-u-opstu-bolnicu-bar-a-u-2023-u-planu-ulaganje-jos-milion/
+SM-059FB0BE,planned_additional_operating_rooms,2,间,2022-02至2025-05,ISS 任期报告初步改造目标，用于肿瘤及机器人手术，规划新增。,https://www.iss.sm/on-line/home/documento49152806.html#page=80
+SM-059FB0BE,planned_radiotherapy_bunkers,2,间,2022-02至2025-05,放疗科扩建拟建两间屏蔽机房，不能换算为在用放疗设备台数。,https://www.iss.sm/on-line/home/documento49152806.html#page=83
+SM-059FB0BE,observation_rooms,2,间,,院方服务手册，急诊短时强化观察区。,https://www.iss.sm/contents/instance48/files/document/3044475CartaserviziISS-.pdf#page=71
+SM-059FB0BE,observation_beds,3,床,,院方服务手册，急诊短时强化观察区。,https://www.iss.sm/contents/instance48/files/document/3044475CartaserviziISS-.pdf#page=71
+SM-059FB0BE,lab_wait_seats,60,个,,院方服务手册，实验室服务等候空间按两处合计。,https://www.iss.sm/contents/instance48/files/document/3044475CartaserviziISS-.pdf#page=74
+FM-49961D11,xray_units,2,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,dialysis_machines,2,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,dialysis_out_of_order,1,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,dialysis_operational,1,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,incubators,2,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,ct_scanners,0,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+FM-49961D11,mri_scanners,0,台,2008-09,美国内政部监察长办公室实地调查，时间按报告出版月。为全院历史情况，早于 2022 年病房楼。CT、MRI 明确报告没有。,https://www.doioig.gov/sites/default/files/2021-migration/2008-G-0040.pdf#page=15
+LI-0135C06A,planned_operating_rooms,2,间,2023,新院方案复核文本所讨论的设计规模。,https://www.regierung.li/files/attachments/schlussbericht-fachlich-technische-ueberpruefung-komplett.pdf?t=638368150185252041#page=79

@@ -1,0 +1,75 @@
+﻿项目编号,国家或地区,医院或分期,本地建筑平面,平面文件数,已识别层号,立面文件数,剖面文件数,本轮新增设施记录,其中设备台套部件记录,新增运营记录,核查结果与缺项,独立分期编号,建筑平面示例,核查来源
+AO-AAA2A46D,安哥拉,罗安达省总医院改扩建,尚缺,0,,0,0,0,0,0,核查北京城建设计院项目汇编及葡语建筑资料。JICA 同城 Josina Machel 医院图纸对应其他机构。,,,https://www.sohu.com/a/733305456_456060
+BI-93181CE9,布隆迪,姆潘达综合医院,尚缺,0,,0,0,0,0,0,核查法语教学研究及布隆迪卫生资料，取得儿科设备记录的来源，未见建筑图。,,,https://repository.ub.edu.bi/server/api/core/bitstreams/03fb8426-8566-4824-a7f4-9c4851d87ab9/content
+CV-99073D1D,佛得角,圣丽塔维埃拉地区医院,尚缺,0,,0,0,0,0,0,核对葡语地区医院介绍和卫生工程环境管理计划。邻近卫生中心图纸未归此院。,,,https://rssn.cv/index.php/doc/institucionais/send/15-ii-mesa-redonda-da-rssn/64-hospital-santa-rita-vieira-apresentacao#page=2
+CF-9192B445,中非共和国,班吉友谊医院改扩建,尚缺,0,,0,0,0,0,0,核查法语班吉友谊医院改扩建工程及当地卫生报告，未取得对应建筑平面。,,,https://china.aiddata.org/projects/32766
+TD-457041E5,乍得,恩贾梅纳复兴医院,尚缺,0,,0,0,1,1,6,查阅法语医疗设施资料及医院影像能力研究，研究提供设备和工作量，缺建筑平面。,,,https://www.medrxiv.org/content/10.64898/2026.09.10.26362077v1.full.pdf
+KM-1C004909,科摩罗,中科友好医院,尚缺,0,,0,0,0,0,0,核对昂儒昂岛中科友好医院开院与建设报道，未见原始设计图。,,,https://old1.lejournaldemayotte.com/2017/05/27/inauguration-dun-nouvel-hopital-a-anjouan/
+CG-5E113B66,刚果（布）,姆菲卢中刚友好医院,尚缺,0,,0,0,0,0,0,查阅法语姆菲卢医院扩建和设备报道，缺可辨识的建筑图。,,,https://www.adiac-congo.com/content/hopital-de-lamitie-sino-congolaise-demarrage-des-travaux-de-rehabilitation-des-voies-dacces
+CD-F5410E7B,刚果（金）,上加丹加省卢本巴希综合医院,尚缺,0,,0,0,0,0,0,核查设计院援建汇编与法语建设报道，排除卢本巴希其他同城医院。,,,https://www.sohu.com/a/733305456_456060
+DJ-ABA68937,吉布提,佩尔捷综合医院,尚缺,0,,0,0,0,0,0,JICA 附图可核实总图和X线设备布置，均在旧版编目，未充作独立新建筑平面。,,,https://openjicareport.jica.go.jp/pdf/12381190.pdf
+EG-84BA3F3C,埃及,新达尔福阿德医院,多层研究平面,8,B3、B2、B1、G、1F、2F、3F、4F、5F、6F、7F、8F,0,0,7,0,0,艾因夏姆斯大学论文提供地下三层至地上八层图4-6至4-14，含 G 层，仍缺立面剖面。,,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=133,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf
+ER-5D8D21E9,厄立特里亚,奥罗塔转诊医院改扩建,历史急诊局部,1,,0,0,1,0,8,补充材料3提供2006年急诊局部示意平面。仍缺2014年改扩建分层图。,,https://pmc-oa-opendata.s3.amazonaws.com/PMC9719223.1/12873_2022_755_MOESM3_ESM.pdf#page=2,https://pmc.ncbi.nlm.nih.gov/articles/PMC9719223/
+SZ-C7999841,斯威士兰,姆巴巴内政府医院扩建,尚缺,0,,1,1,39,35,16,设计顾问给出一期门诊中心总图、功能剖面与立面意象，未见逐层平面。,,,https://www.ceci.org.tw/Upload/Download/579E6A17-2952-46D3-B5BC-C0321406B058.pdf
+ET-9A277A4D,埃塞俄比亚,亚的斯亚贝巴ICMC综合医院新院楼,尚缺,0,,0,0,0,0,0,核查院方新楼介绍和埃塞俄比亚建筑教学案例，未取得楼层原图。,,,https://www.icmc.com.et/about/infrastructure
+GM-B35D2B76,冈比亚,班桑综合医院急诊楼,尚缺,0,,0,0,1,0,4,查阅英国援助机构年度工程记录与急诊楼报道，载重症病房改造规模，未见逐层图。,,,https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18697766&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=3941696&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized
+LR-DF8866EA,利比里亚,杰克逊·多伊纪念地区转诊医院,尚缺,0,,0,0,0,0,0,核对塔皮塔转诊医院建设和服务资料，未见可核实楼层图。,,,https://okfm.com.lr/jackson-f-doe-referral-hospital-in-nimba-county-calls-for-help/
+MG-C9A82660,马达加斯加,阿努西亚拉大学医院,尚缺,0,,0,0,0,0,18,核查马达加斯加卫生年鉴及法语教学资料，取得早一年业务量，未见建筑图。,,,https://www.instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2023.pdf
+MW-9D29ABE7,马拉维,恩卡塔湾地区医院,尚缺,0,,0,0,0,0,0,世界银行环评图示改造范围，未见可按层定位的建筑平面。,,,https://documents1.worldbank.org/curated/en/099091124083585188/pdf/P17380618909b30f81b4541843a8603eabd.pdf
+ML-9DCFA74C,马里,马里医院,尚缺,0,,0,0,0,0,10,核查法语项目管理研究、医院董事会业务数据，卫星定位图不作为平面。,,,https://bamada.net/hopital-du-mali-les-activites-personnalisees-demarrent-bientot
+MR-EE65F51B,毛里塔尼亚,内马医院,尚缺,0,,0,0,0,0,0,核查内马医院开院与现场访问记录，区分2019新院与较早运营统计。,,,https://www.chezvlane.com/Le-Premier-ministre-visite-le-Centre-hospitalier-de-la-ville-de-Nema_a16875.html
+MU-F3BDF7FD,毛里求斯,维多利亚医院手术及病房楼,尚缺,0,,0,0,0,0,0,查阅坎多斯医院投资、手术楼与病房楼工程报道，未见可核实分层图。,,,https://www.sohu.com/a/733305456_456060
+MA-1D409299,摩洛哥,布斯库拉穆罕默德六世国际大学医院,尚缺,0,,0,0,12,1,0,HBSK 设计说明第4页逐层列临床功能、规划床位和设备，缺对应图形平面。,,,https://www.construction21.org/maroc/data/sources/users/1330/20210323174423-hbsk-note-de-presentation.pdf
+SC-9D2CCFD7,塞舌尔,安塞罗亚尔医院,尚缺,0,,0,0,0,0,1,核查塞舌尔卫生部医疗服务及院舍维修资料，未取得建筑图。,,,https://www.health.gov.sc/a-royale-hospital/
+SL-85D84E36,塞拉利昂,塞拉利昂中塞友好医院,尚缺,0,,0,0,2,0,0,临时改造仅有学术文献中病区轴测示意，未按建筑平面计。,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC4893094/
+SO-071D8536,索马里,摩加迪沙索马里土耳其埃尔多安教学研究医院,尚缺,0,,0,0,0,0,0,查阅土耳其语援建报告与院方项目介绍，尚未核实附图对应本期院楼。,,,https://www.somaliaturkiyehospital.com/our-hospital/
+SS-23EB097D,南苏丹,朱巴教学医院一期改扩建,尚缺,0,,0,0,4,4,0,核查中方援建公告及设备交付明细，二期建设新闻未并作一期图纸。,,,https://www.mtn.com.ss/newsfoundation/donation-of-medical-equipment-to-juba-teaching-hospital/
+SD-C02635A6,苏丹,尼亚拉苏丹土耳其教学研究医院,尚缺,0,,0,0,0,0,0,核查土耳其语TİKA项目与医院沿革，同城其他诊所剖面不归入本院。,,,https://nyalaeah.saglik.gov.tr/TR-791135/tarihcemiz.html
+ST-7AE410B1,圣多美和普林西比,艾雷斯·德梅内泽斯国家医院,尚缺,0,,0,0,0,0,0,核查葡语医院病区改造与卫生统计资料，仅有病区业务量和规模。,,,https://minsaude.st/wp-content/uploads/2026/09/Anuario-Estatistico2024.pdf#page=37
+UG-565EC00B,乌干达,纳古鲁中乌友好医院,尚缺,0,,0,0,0,0,0,核查乌干达卫生部及中乌友好医院扩建资料，未见对应楼层建筑图。,,,https://www.health.go.ug/sites/default/files/NaguruChina_Hospital.pdf#page=1
+ZM-0302A93A,赞比亚,利维·姆瓦纳瓦萨大学教学医院扩建,尚缺,0,,0,0,4,4,0,核对援建工程介绍及当地捐赠方清单。JICA其他卢萨卡医院图纸不归入该院。,,,https://www.cidrz.org/2022/02/18/cidrz-equips-levy-mwanawasa-medical-university-teaching-hospital/
+ZW-50476A0B,津巴布韦,马胡塞夸地区医院一期,尚缺,0,,0,0,0,0,2,核查马胡塞夸医院分期工程及院区现状，工作量含后期新楼。,,,https://www.atnews.co.za/delivering-care/
+BH-38F846EF,巴林,哈马德国王大学医院,病区局部,1,,1,0,0,0,0,室内作品集第 13、14 页有 40 病区局部平面、室内立面。设计资料未注明楼层，缺全院分层平面及外立面。,,https://cdnc.heyzine.com/flip-book/pdf/9414743ab0325e4662cae2645ae6b57c75fa4f26.pdf#page=13,https://cdnc.heyzine.com/flip-book/pdf/9414743ab0325e4662cae2645ae6b57c75fa4f26.pdf#page=13
+KH-B8B44AD3,柬埔寨,金边考斯玛中柬友谊医院医疗大楼,尚缺,0,,0,0,0,0,2,核对考斯玛中柬友谊医疗大楼公开资料。JICA 设计报告中检出的马德望及暹粒省医院建筑图与金边本项目不同。,,,https://paper.people.com.cn/rmrbwap/html/2023-10/12/nw.D110000renmrb_20231012_1-17.htm
+IQ-03CB1196,伊拉克,纳西里耶综合教学医院,尚缺,0,,0,0,0,0,5,查验纳西里耶 400 床教学医院图签。项目图册公开预览为机电设备表，不能用其中的小型定位示意代替病区平面。,,,https://www.scribd.com/document/635128719/NAS-EQUIPMENT-LIST-5-5B
+KZ-2BD5F349,哈萨克斯坦,哈萨克斯坦总统事务管理局医疗中心医院住院综合楼,尚缺,0,,0,0,0,0,0,200 床住院综合楼项目页展示设备及实景，另检出的 450 人次门诊楼项目不能并作住院楼图纸。,,,https://medico-intech.kz/en/cases/staczionarno-lechebnyj-korpus-na-200-koek-bolnicza-mcz-udp-rk-g-astana/
+KG-317C03CD,吉尔吉斯斯坦,比什凯克 Medartis 综合诊疗中心,尚缺,0,,0,0,1,0,1,核查投资方及比什凯克开业报道，已列面积、床位和诊疗设备品类，未见楼层设计图。,,,https://economist.kg/biznes/2025/12/11/v-bishkiekie-otkryli-sovriemiennyi-liechiebno-diaghnostichieskii-tsientr-stoimostiu-bolieie-130-mln-somov/
+LA-EE02D373,老挝,万象玛霍索医院改扩建一期,尚缺,0,,0,0,2,2,1,援建医院公开资料含规划鸟瞰。JICA 文中仅引用玛霍索急诊室尺度的他院图纸未归入本项目。,,,https://mdv-global.midea.com/application/china-aid-mahosot-hospital
+LB-2FFA02A2,黎巴嫩,贝鲁特卡兰蒂纳公立大学医院新楼,尚缺,0,,0,0,7,4,0,儿科设计方资料列出 2020 年儿科工程实景，另查改造捐助项目和新楼设计页，未见可核实的分层平面。,,,https://nsanda.com/project/test-1/
+MY-749F51DF,马来西亚,吉隆坡城中园医疗中心,尚缺,0,,0,0,3,0,1,设计方说明三层裙房、六层病区塔楼和停车楼。另核查运营方上市文件，公开建筑图纸仍缺。,,,https://www.arkitekmaa.com/healthcare
+MM-60662E4D,缅甸,仰光阿育国际医院,尚缺,0,,0,0,3,0,2,设计事务所项目页公开外观表现图，现有档案已收录，未检出独立平面或剖面。,,,https://www.architects110.com/project/ar-yu-internationnal-hospital/
+KP-002A74B0,朝鲜,平壤综合医院,尚缺,0,,0,0,0,0,0,核查医院启用报道和建造影像。施工照片及卫星图不能替代分层建筑平面。,,,https://www.chosun.com/english/north-korea-en/2025/11/05/PNYA2AMVR5CT5FPJYSXFZDM524/
+OM-84479D79,阿曼,尼兹瓦医院,尚缺,0,,0,0,0,0,0,咨询方资料可确认扩建体量图。尼兹瓦、苏哈尔两项目并列，未确认属于尼兹瓦的图纸不纳入。,,,https://www.think-global.it/projects/nizwa-and-sohar-hospitals-extension/
+QA-46BAB7C8,卡塔尔,沃克拉医院,大堂局部,1,G,1,1,4,0,10,作品集第 3、4 页为地面层大堂局部平面、室内立面与饰面剖面，另有院区幕墙详图，仍缺全层设计图。,,https://s3images.coroflot.com/user_files/individual_files/original_pdf_339985_4pjjf0ggilye7kjlo7mkkipop.pdf#page=3,https://s3images.coroflot.com/user_files/individual_files/original_pdf_339985_4pjjf0ggilye7kjlo7mkkipop.pdf#page=4
+SA-38B6749E,沙特阿拉伯,苏莱曼·哈比卜胡拜尔医院,尚缺,0,,0,0,10,2,0,核查胡拜尔院区设备与建筑资料。集团其他城市院区的同名方案未纳入。,,,https://sabq.org/article/MpqHQx7
+LK-9120780B,斯里兰卡,汉班托塔地区综合医院,尚缺,0,,0,0,7,1,3,本次取得旧院区隔离中心改造平面，另立项目，仍缺十层新院平面。,LK-73E7EDF3,,https://www.health.gov.lk/wp-content/uploads/2022/08/FinalIzed-_07.06.2021_ESSR_ESMP.pdf#page=101
+TL-E7223764,东帝汶,包考爱德华多·希梅内斯地区医院,尚缺,0,,0,0,0,0,1,核查包考地区医院工程及运营报道。同城 PMY 宿舍工程结构平面与医院无法对应。,,,https://tatoli.tl/2024/07/19/horex-rejista-pasiente-nain-60-lakon-vida/
+TM-DBBA19BC,土库曼斯坦,列巴普州多科综合医院,尚缺,0,,0,0,1,0,0,核查 676 床楼与传染病中心启用资料，设备方宣传册中的认证材料不归为图纸。,,,https://turkmenistan.gov.tm/ru/post/31693/v-turkmenabate-torzhestvenno-otkryt-meditsinskii-gorodok
+VN-D1FB31BE,越南,河内时代城 Vinmec 国际综合医院,尚缺,0,,0,0,5,0,7,河内时代城三层导视单列。检出的 Vinmec Smart City 建筑图清单属于其他分院。,,,https://toplist.vn/top-list/trung-tam-phuc-hoi-chuc-nang-tot-nhat-o-ha-noi-15975.htm
+YE-5C9EADA6,也门,亚丁综合医院与心脏中心,尚缺,0,,0,0,0,0,6,查验也门卫生部及沙方改造启用报道，缺建筑图签或层号可确认的竣工图。,,,https://www.moh-ye.org/?p=7502
+BY-38E869D5,白俄罗斯,格罗德诺州医院新综合楼,尚缺,0,,0,0,1,0,0,核实 504 床新院开业及科室数量，排除同城大学诊所和肺病中心。,,,https://by.mir24.tv/news/16673280/bolnica-budushego.-aleksandr-lukashenko-otkryl-novuyu-kliniku-v-grodno
+BA-57C1A1DD,波斯尼亚和黑塞哥维那,波黑塞族共和国大学临床中心改扩建,尚缺,0,,0,0,1,0,2,能源研究第 23 页收录院区规划，未取得中央医疗楼各层平面。,,,https://fedora.unibl.org/fedora/get/o%3A3853/bdef%3AContent/download
+CZ-D675A0C3,捷克,纳霍德地区医院J楼与K楼,病室局部底图,1,5F,0,0,12,0,7,一期 K 楼五层病室局部、首层设备布置。J、K 楼分层功能有文字描述，仍缺整层图。另收二期 D 楼分幅。,CZ-71D68242,https://smlouvy.gov.cz/smlouva/soubor/16904244/ZL%20056%20-%20063_redigov%C3%A1no.pdf#page=54,https://smlouvy.gov.cz/smlouva/soubor/16904244/ZL%20056%20-%20063_redigov%C3%A1no.pdf#page=54
+GR-AA0F5A5C,希腊,亚历山德鲁波利斯大学综合医院,尚缺,0,,0,0,6,0,19,第 32 页为室外景观提案，未取得诊疗楼内部平面。,,,https://geotee.gr/wp-content/uploads/2024/11/20241111165955.pdf
+LI-250E3135,列支敦士登,列支敦士登国家医院病房扩建,尚缺,0,,0,0,0,0,0,核查 2004 年病房翼。Wille 地块 INSPIRA 为 2020 年新院设计，另立分期。,LI-0135C06A,,https://espazium.s3.eu-central-1.amazonaws.com/files/2021-06/landesspital-liechtenstein-1-inspira-pla%CC%88ne.pdf
+ME-CD896C30,黑山,巴尔综合医院,尚缺,0,,0,0,3,2,0,仅取得院前场地及雨棚图，未计作医疗楼图纸。,,,https://www.nabavke.com/tdoc-cejn/documents/63549-2023-10-20-14-25-01_A_Bolnica_.pdf
+RU-E0697819,俄罗斯,莫斯科科穆纳尔卡多学科医疗中心一期,尚缺,0,,0,0,0,0,0,英文项目文章列有二层平面与总平面图注，未取得独立图像。,,,https://archi.ru/en/86324/rational-arrangement
+SM-059FB0BE,圣马力诺,圣马力诺国立医院,局部改造,4,3F、4F、半地下层,0,0,5,0,0,三层、四层和半地下层局部。原有布局与拟改造范围同页，不能推断为已竣工。,,https://www.iss.sm/on-line/home/documento49152806.html#page=80,https://www.iss.sm/on-line/home/documento49152806.html
+AG-FF18B447,安提瓜和巴布达,莱斯特·伯德爵士医疗中心,尚缺,0,,0,0,1,1,0,以 Mount St John’s 及现名检索建造记录及设备购置，现有年度运营报道未附分层图。,,,https://antigua.news/2026/07/02/cabinet-approves-major-healthcare-investment-to-modernise-sir-lester-bird-medical-centre
+BZ-5564E20B,伯利兹,卡尔·休斯纳纪念医院,尚缺,0,,0,0,1,1,0,核查 Studio Straface 功能重整项目及其两页 PDF，图册仅含外观照片和卫星图。,,,https://www.studiostraface.it/ospedale_karl_heusner.html
+CR-F675A8A5,哥斯达黎加,图里亚尔瓦威廉·艾伦·泰勒医院,尚缺,0,,0,0,0,0,5,检索 CCSS 与中美洲经济一体化银行环境评价资料，未取得可核实层号的平面图。,,,https://www.bcie.org/fileadmin/bcie/projects/500639/Estudios_de_Impacto_Ambiental/EIA6.pdf#page=40
+CU-FEE971C9,古巴,阿梅赫拉斯兄弟内外科综合医院,尚缺,0,,0,0,5,0,0,核查古巴建筑史印刷页 345 至 346 的住院塔及裙房分层说明和施工照片，未见完整平面。,,,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=349
+DO-173AC24B,多米尼加共和国,何塞·华金·普埃略内外科综合医院,尚缺,0,,0,0,2,0,0,核查总统府及国家卫生服务局的医院启用说明，已区分新六层医院和同园其他楼群。,,,https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
+GD-42376FB2,格林纳达,圣乔治综合医院一期,尚缺,0,,0,0,0,0,2,环境与社会管理计划第 3 至 4 页提供区位图及全景，另有同一招标项目下其他卫生站图纸，不能代用。,,,https://climateresilience.gov.gd/wp-content/uploads/2026/01/ESMP-General-Hospital-Grenada-September-2025.pdf#page=3
+GT-616F4D82,危地马拉,克萨尔特南戈社保综合医院,尚缺,0,,0,0,0,0,0,UNOPS 采购公告 54218 列有门诊围护、内装及屋面图纸压缩包，附件访问受限。Avilés 作品页已核实影像。,,,https://www.ungm.org/Public/Notice/54218
+HN-5D1113CE,洪都拉斯,洪都拉斯教学医院内外科楼,尚缺,0,,0,0,2,1,0,检索大学论文、院方门户和建设计划。现有楼栋功能文字资料不足以还原医外科楼层平面。,,,https://www.bvs.hn/TMSP/pdf/TMSP113/pdf/TMSP113.pdf#page=26
+JM-CA311D20,牙买加,康沃尔地区医院,尚缺,0,,0,0,6,6,0,核查牙买加卫生部医院改造计划及年度报告，已见病房效果图，尚未取得建筑平面。,,,https://www.moh.gov.jm/wp-content/uploads/2025/06/MOH-Report-20242025_4_2-FinCropmarks_compressed.pdf#page=14
+NI-3FBC1BBB,尼加拉瓜,奇南德加毛里西奥·阿卜达拉省医院,多分区建筑底图,13,G、上层,0,0,2,2,0,国立工程大学图册第 153、158 至 170 页含总平面及分区建筑平面底图，带给水专业叠线，尚缺建筑专业立剖面。,,https://ribuni.uni.edu.ni/4927/1/16273.pdf#page=158,https://ribuni.uni.edu.ni/4927/1/16273.pdf#page=164
+US-22944FD0,美国,丹佛圣约瑟夫医院,病区翼部底图,1,,0,0,1,0,31,承建方 2014 年研究报告第 10 页载 L 形病区翼部局部平面，未注明层号。另有医院公共导引图。,,https://www.mortenson.com/content/dam/mortenson/global-assets/archive/files/services/prefab/mortenson-prefab-study.pdf.coredownload.inline.pdf#page=10,https://www.mortenson.com/content/dam/mortenson/global-assets/archive/files/services/prefab/mortenson-prefab-study.pdf.coredownload.inline.pdf#page=10
+US-A4FA78B4,美国,梅奥诊所卫理公会院区艾森伯格楼,尚缺,0,,0,0,1,0,1,已获 1961 年出版的同院历史实验病区平面及后续研究，早于艾森伯格楼，仍缺现楼平面。,,,https://www.usmodernist.org/AJUK/AJUK-1961-05-18.pdf#page=129
+FM-49961D11,密克罗尼西亚,波纳佩州医院内科病房楼,尚缺,0,,0,0,7,7,3,核查基础设施建设季报及新楼交付材料，未见 16 间病房的新楼平面。,,,https://www.tci.gov.fm/documents/pmu/q-reports/fy20-qreports/fsmpmu-final-q3-fy20-report.pdf
+WS-CA9FAD3E,萨摩亚,萨摩亚国家医疗中心一期,尚缺,0,,0,0,0,0,5,核实卫生部年报，排除附近国立大学健康科学学院及其他院区的图纸。,,,https://www.health.gov.ws/wp-content/uploads/2023/01/MOH-AR-20-21_ENGLISH-VERSION.pdf
+BO-6F273693,玻利维亚,蒙特罗医院,尚缺,0,,0,0,6,1,2,PMMT 项目说明记载地面层和上部两层，尚未取得图签和楼层均可核实的平面图。,,,https://www.pmmtarquitectura.es/proyectos/hospital-de-montero
+CL-EA339560,智利,瓦斯科省医院,一层平面,1,1F,1,2,0,0,5,建筑媒体图集查获首层平面、立面及剖面，仍缺其他楼层独立平面。,,https://images.adsttc.com/media/images/55e6/6504/2347/5ddd/1700/070f/large_jpg/captura-de-pantalla-2010-05-02-a-las-12-37-49.jpg?1441162480,https://www.archdaily.cl/cl/02-42153/hospital-provincial-del-huasco-ha
+PY-0E54C445,巴拉圭,科罗内尔奥维耶多综合医院,尚缺,0,,0,0,0,0,7,巴拉圭信息公开平台可检索合同 152/2021 的总图与道路图题，原始 PDF 暂未下载成功。,,,https://informacionpublica.paraguay.gov.py/public/314809-UBICACIONpdf-UBICACION.pdf#page=1
+SR-A273B94F,苏里南,瓦尼卡地区综合医院,尚缺,0,,0,0,2,0,0,荷兰团队图册第 82 页为 2012–2016 年早期方案，与 2020 年实际移交院区区分，未作现状图。,,,https://www.dutchhealtharchitects.nl/wp-content/uploads/2019/01/DHA-chinese.pdf#page=82

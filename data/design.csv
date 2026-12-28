@@ -368,3 +368,26 @@ PK-46CBB5FF,emergency_floor_area_m2,660,m²,2019,表1各功能区规划面积约
 PK-46CBB5FF,ot_icu_area_m2,2000,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
 PK-46CBB5FF,ward_area_m2,1800,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
 PK-46CBB5FF,other_department_area_m2,1765,m²,2019,表1各功能区规划面积约数。,https://openjicareport.jica.go.jp/pdf/12334009.pdf#page=10
+SZ-C7999841,component_floor_area_m2,约8000,m²,2016,中兴工程顾问《中华技术》2016 年 4 月第 110 期，姆巴巴内政府医院门急诊中心改建一期方案，与主表启用的四处设施分开。,https://www.ceci.org.tw/Upload/Download/579E6A17-2952-46D3-B5BC-C0321406B058.pdf#page=12
+SZ-C7999841,floors_above_ground,4,层,2016,中兴工程顾问《中华技术》2016 年 4 月第 110 期，姆巴巴内政府医院门急诊中心改建一期方案，与主表启用的四处设施分开。,https://www.ceci.org.tw/Upload/Download/579E6A17-2952-46D3-B5BC-C0321406B058.pdf#page=12
+SZ-C7999841,floors_below_ground,1,层,2016,中兴工程顾问《中华技术》2016 年 4 月第 110 期，姆巴巴内政府医院门急诊中心改建一期方案，与主表启用的四处设施分开。,https://www.ceci.org.tw/Upload/Download/579E6A17-2952-46D3-B5BC-C0321406B058.pdf#page=12
+EG-84BA3F3C,footprint_m2,7000,m²,2023,研究报告表2，纳斯尔城院区建筑基底面积。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=131
+EG-84BA3F3C,architect_firm,"RBSD, New York",,,纳斯尔城院方简介列出的医院建筑设计机构。,https://daralfouadnasrcity.alameda-hc.com/our-board-of-trustees/
+EG-84BA3F3C,single_room_area_m2,29.2,m²,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=139
+EG-84BA3F3C,double_room_area_m2,30.25,m²,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=140
+EG-84BA3F3C,suite_room_area_m2,48,m²,2023,艾因夏姆斯大学 2023 年研究，纳斯尔城院区四、五层普通住院病区。房型和床位数均指每个护理单元，非全院。,https://publication-cpas-egypt.com/wp-content/uploads/2025/01/Msc.-Thesis-_-Mai-Hassan-Gomaa-Khaleel.pdf#page=140
+CR-F675A8A5,storeys,5,层,2023,新院楼启用报道。用地按原文 10 公顷换算。,https://digital506.com/nuevo-hospital-de-turrialba-abrira-hoy/
+CR-F675A8A5,site_area_m2,100000,m²,2023,新院楼启用报道。用地按原文 10 公顷换算。,https://digital506.com/nuevo-hospital-de-turrialba-abrira-hoy/
+CU-FEE971C9,site_area_m2,35500,m²,1982,《古巴建筑五百年》印刷页 346。设计分期对应建筑史记载，非现状受聘设计方。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=350
+CU-FEE971C9,gross_floor_area_m2,79500,m²,1982,《古巴建筑五百年》印刷页 346。设计分期对应建筑史记载，非现状受聘设计方。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=350
+CU-FEE971C9,architect_person,Natasha de la Torre（一期）,,1982,《古巴建筑五百年》印刷页 346。设计分期对应建筑史记载，非现状受聘设计方。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=350
+CU-FEE971C9,architect_person,Arturo Deprit（二期）,,1982,《古巴建筑五百年》印刷页 346。设计分期对应建筑史记载，非现状受聘设计方。,https://sos-de-fra-1.exo.io/patria-libros/books/1_Sociedad_Cultural_Jose_Marti/500_Anos_de_Construcciones_en_Cuba.pdf#page=350
+GD-42376FB2,campus_total_site_area_m2,22100,m²,2025-09,格林纳达政府环境社会管理计划第 3 页，约数，整个院区。,https://climateresilience.gov.gd/wp-content/uploads/2026/01/ESMP-General-Hospital-Grenada-September-2025.pdf#page=3
+GT-616F4D82,architectural_services,Avilés（BIM、建筑与工程、医疗规划）,,2008–2013,Avilés 项目页的服务期，项目范围含工程与医疗规划。,https://aviles.com.sv/proyectos/hospital-regional-de-occidente-del-igss-quetzaltenango
+NI-3FBC1BBB,design_site_area_m2,55078,m²,2012–2014,IDOM 设计图册中的前期项目设计值，建成面积按后评价另计。,https://www.idom.com/wp-content/uploads/2021/04/210407_SALUD_ENG_A3.pdf#page=41
+NI-3FBC1BBB,design_gross_area_m2,40000,m²,2012–2014,IDOM 设计图册中的前期项目设计值，建成面积按后评价另计。,https://www.idom.com/wp-content/uploads/2021/04/210407_SALUD_ENG_A3.pdf#page=41
+NI-3FBC1BBB,architectural_services,IDOM（前期建筑及工程设计）,,2012–2014,IDOM 设计图册中的前期项目设计值，建成面积按后评价另计。,https://www.idom.com/wp-content/uploads/2021/04/210407_SALUD_ENG_A3.pdf#page=41
+DO-173AC24B,project_investment_dop,3207000000,DOP,2025-09,"总统府公布的新医院投资额，按原文 3,207 百万多米尼加比索记为本币，不代表年度运营预算。",https://presidencia.gob.do/noticias/presidente-abinader-inaugura-hospital-clinico-quirurgico-de-alta-tecnologia-con-seis
+BA-57C1A1DD,site_area_m2,282000,m²,2026,巴尼亚卢卡大学论文转引规划资料，医院整体约 28.20 公顷。,https://fedora.unibl.org/fedora/get/o%3A3853/bdef%3AContent/download#page=23
+CZ-D675A0C3,nachod_j_storeys,8,层,2021,SUDOP Praha 所刊一期楼层功能说明，包含技术层。,https://www.sudop.cz/files/srv/www/sudop.movisio.com/releases/39/www/filesRevue%3ARevueItems/file/11/sudop-revue-2021-02-a987133d4d2d0001.pdf#page=20
+CZ-D675A0C3,nachod_k_storeys,9,层,2021,SUDOP Praha 所刊一期楼层功能说明，包含技术层。,https://www.sudop.cz/files/srv/www/sudop.movisio.com/releases/39/www/filesRevue%3ARevueItems/file/11/sudop-revue-2021-02-a987133d4d2d0001.pdf#page=20

@@ -1,31 +1,31 @@
 {
   "projects": {
-    "rows": 287,
-    "projects": 287
+    "rows": 290,
+    "projects": 290
   },
   "design": {
-    "rows": 369,
-    "projects": 184
+    "rows": 392,
+    "projects": 187
   },
   "governance": {
-    "rows": 472,
-    "projects": 247
+    "rows": 473,
+    "projects": 248
   },
   "facilities": {
-    "rows": 1045,
-    "projects": 228
+    "rows": 1224,
+    "projects": 233
   },
   "operations": {
-    "rows": 1353,
-    "projects": 193
+    "rows": 1546,
+    "projects": 202
   },
   "media": {
-    "rows": 3064,
-    "projects": 287
+    "rows": 3185,
+    "projects": 290
   },
   "sources": {
-    "rows": 1750,
-    "projects": 287
+    "rows": 1937,
+    "projects": 290
   },
   "equipment_schedule": {
     "rows": 262,
@@ -33,20 +33,20 @@
   },
   "codes": 197,
   "media_types": {
-    "photo": 1733,
-    "render": 93,
-    "plan": 316,
-    "elevation": 85,
-    "section": 130,
-    "site_plan": 92,
-    "drawing": 42,
-    "diagram": 124,
+    "photo": 1748,
+    "render": 101,
+    "plan": 362,
+    "elevation": 91,
+    "section": 135,
+    "site_plan": 102,
+    "drawing": 44,
+    "diagram": 130,
     "gallery": 181,
-    "wayfinding": 197,
-    "directory": 13,
-    "detail": 31,
-    "model": 16,
-    "equipment_layout": 11
+    "wayfinding": 200,
+    "directory": 15,
+    "detail": 47,
+    "model": 17,
+    "equipment_layout": 12
   },
   "files": {
     "open": {
@@ -55,51 +55,51 @@
       "unique_files": 108
     },
     "local_only": {
-      "records": 1656,
-      "projects": 270,
-      "unique_files": 1608
+      "records": 1775,
+      "projects": 273,
+      "unique_files": 1719
     },
     "link_only": {
-      "records": 1300,
+      "records": 1302,
       "projects": 116,
       "unique_files": 0
     },
     "all_local": {
-      "records": 1764,
-      "projects": 287,
-      "unique_files": 1716
+      "records": 1883,
+      "projects": 290,
+      "unique_files": 1827
     }
   },
   "files_by_type": {
     "detail": {
-      "records": 18,
-      "projects": 9,
-      "unique_files": 18
+      "records": 34,
+      "projects": 13,
+      "unique_files": 34
     },
     "diagram": {
-      "records": 71,
-      "projects": 28,
-      "unique_files": 70
+      "records": 77,
+      "projects": 33,
+      "unique_files": 76
     },
     "directory": {
-      "records": 10,
-      "projects": 5,
-      "unique_files": 10
+      "records": 12,
+      "projects": 6,
+      "unique_files": 11
     },
     "drawing": {
-      "records": 11,
-      "projects": 8,
-      "unique_files": 11
+      "records": 13,
+      "projects": 9,
+      "unique_files": 13
     },
     "elevation": {
-      "records": 59,
-      "projects": 23,
-      "unique_files": 59
+      "records": 65,
+      "projects": 28,
+      "unique_files": 65
     },
     "equipment_layout": {
-      "records": 11,
-      "projects": 3,
-      "unique_files": 11
+      "records": 12,
+      "projects": 4,
+      "unique_files": 12
     },
     "gallery": {
       "records": 0,
@@ -107,47 +107,47 @@
       "unique_files": 0
     },
     "model": {
-      "records": 14,
-      "projects": 5,
-      "unique_files": 14
+      "records": 15,
+      "projects": 6,
+      "unique_files": 15
     },
     "photo": {
-      "records": 998,
-      "projects": 256,
-      "unique_files": 997
+      "records": 1013,
+      "projects": 257,
+      "unique_files": 1012
     },
     "plan": {
-      "records": 191,
-      "projects": 51,
-      "unique_files": 190
+      "records": 236,
+      "projects": 63,
+      "unique_files": 235
     },
     "render": {
-      "records": 83,
-      "projects": 37,
-      "unique_files": 83
+      "records": 91,
+      "projects": 43,
+      "unique_files": 91
     },
     "section": {
-      "records": 85,
-      "projects": 43,
-      "unique_files": 83
+      "records": 90,
+      "projects": 46,
+      "unique_files": 88
     },
     "site_plan": {
-      "records": 61,
-      "projects": 49,
-      "unique_files": 61
+      "records": 70,
+      "projects": 56,
+      "unique_files": 70
     },
     "wayfinding": {
-      "records": 152,
-      "projects": 49,
-      "unique_files": 152
+      "records": 155,
+      "projects": 52,
+      "unique_files": 155
     }
   },
   "link_checks": {
-    "ok": 1493,
-    "unconfirmed": 129,
+    "ok": 1671,
+    "unconfirmed": 134,
     "http_500": 5,
     "http_429": 8,
-    "http_403": 89,
+    "http_403": 93,
     "review": 5,
     "http_525": 1,
     "http_404": 16,
@@ -157,8 +157,8 @@
     "http_504": 1
   },
   "columns": {
-    "architect_firm": 164,
-    "year": 257,
+    "architect_firm": 166,
+    "year": 260,
     "beds": 194,
     "floor_area_m2": 159
   },
@@ -168,11 +168,11 @@
       "codes": 54
     },
     "Asia": {
-      "projects": 88,
+      "projects": 89,
       "codes": 51
     },
     "Europe": {
-      "projects": 59,
+      "projects": 61,
       "codes": 43
     },
     "North America": {

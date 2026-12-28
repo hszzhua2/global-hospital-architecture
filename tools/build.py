@@ -133,6 +133,43 @@ def to_sqlite(db):
     con.commit()
     con.close()
 
+def floor_keys(value):
+    """Expand storey labels and inclusive numeric F ranges, as in atlas.html."""
+    import unicodedata
+    for part in re.split('[,，、]', value or ''):
+        key=unicodedata.normalize('NFKC',part).strip().upper()
+        key=re.sub(r'^(B\d+)F$',r'\1',key)
+        key=re.sub(r'^(\d+)[楼层]$',r'\1F',key)
+        match=re.fullmatch(r'(\d{1,2})F?[-–—](\d{1,2})F',key)
+        if match and int(match[1])<=int(match[2]):
+            for n in range(int(match[1]),int(match[2])+1):
+                yield str(n)+'F'
+        elif key:
+            yield key
+
+
+def export_floors(projects, media):
+    """One row per media record and storey. Retain the original drawing."""
+    titles={p['project_id']:p['project_name_zh'] for p in projects}
+    columns=['project_id','project_name_zh','level','floor','media_type','label',
+             'period','page','notes_zh','download_status','archive_path','sha256','source_url','media_url']
+    rows=[]
+    for m in media:
+        if m['media_type'] not in ('plan','section','elevation','detail','equipment_layout','drawing','wayfinding','directory'):
+            continue
+        for level in dict.fromkeys(floor_keys(m['floor'])):
+            rows.append(dict(m,level=level,project_name_zh=titles[m['project_id']]))
+    def order(r):
+        v=r['level']
+        n=(-int(v[1:]) if re.fullmatch(r'B\d+',v) else int(v[:-1]) if re.fullmatch(r'\d+F',v)
+           else 0 if v=='G' else 10000)
+        return r['project_id'],n,v,r['media_type'],r['label']
+    with (OUT/'floor_index.csv').open('w',encoding='utf-8-sig',newline='') as stream:
+        writer=csv.DictWriter(stream,fieldnames=columns,extrasaction='ignore',lineterminator='\n')
+        writer.writeheader()
+        writer.writerows(sorted(rows,key=order))
+
+
 def export(db):
     OUT.mkdir(exist_ok=True)
     by_id={r['project_id']:dict(r,**{n:[] for n in NAMES[1:]}) for r in db['projects']}
@@ -143,6 +180,7 @@ def export(db):
         for p in by_id.values():
             f.write(json.dumps(p,ensure_ascii=False,separators=(',',':'))+'\n')
     to_sqlite(db)
+    export_floors(db['projects'],db['media'])
     template=(BASE/'tools'/'atlas.html').read_text(encoding='utf8')
     assert template.count('__ATLAS_DATA__')==1
     data=json.dumps({**db,'labels':labels,'packs':open_packages(db['media'])},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
