@@ -644,3 +644,160 @@ PY-0E54C445,equipment_list,X射线、超声、CT,,2025,依据开院九个月影�
 PE-2099690D,consultation_rooms,46,间,,含基础与专科诊室,https://www.gob.pe/institucion/minsa/noticias/15196-ministerio-de-salud-alista-puesta-en-marcha-del-hospital-de-emergencias-de-villa-el-salvador
 SR-A273B94F,equipment_list,放射科设CT检查室,,2020,技术交接报道,https://www.waterkant.net/suriname/2020/02/07/technische-oplevering-regionaal-streekziekenhuis-wanica/
 UY-8ACA2B56,ct_scanners,1,台,2025-10-21,科洛尼亚省医院新开CT服务，本次安装量,https://www.asse.com.uy/contenido/Instalacion-del-tomografo-en-el-Hospital-de-Colonia-15235
+TZ-FB93358F,beds_baseline,74,床,2019,院方二期启用公告，扩建前全院规模,https://the.akdn/en/news-release/aga-khan-health-services-launches-critical-hospital-expansion-mission-advance-delivery
+BR-65C4E7E5,adult_icu_beds,200,床,,巴拉那州项目页面，医院自报口径，与另一设计来源可能异期,https://www.boaspraticasods.pr.gov.br/usuario/Hospital-do-Rocio
+BR-65C4E7E5,neonatal_pediatric_icu_beds,100,床,,巴拉那州项目页面，医院自报口径，与另一设计来源可能异期,https://www.boaspraticasods.pr.gov.br/usuario/Hospital-do-Rocio
+BR-65C4E7E5,operating_rooms,28,间,,巴拉那州项目页面，医院自报口径，与另一设计来源可能异期,https://www.boaspraticasods.pr.gov.br/usuario/Hospital-do-Rocio
+TR-A7105482,outpatient_clinics,710,个,,土耳其卫生部公布全院门诊诊区数量,https://khgm.saglik.gov.tr/TR-92809/tc-saglik-bakanligi-basaksehir-cam-ve-sakura-sehir-hastanesi.html
+OM-84479D79,reported_beds,368,床,2025-12-31,阿曼卫生部年鉴表3-7医院在册床位，院方简介另有不同口径,https://www.moh.gov.om/media/shrhbyfi/%D8%A7%D9%84%D8%AA%D9%82%D8%B1%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-2025.pdf#page=88
+AO-74210BA1,reported_beds,200,床,2022,安哥拉卫生部，启用时已装配床位,https://minsa.gov.ao/web/noticias/inaugurado-hospital-geral-de-cabinda
+KE-AA2999C4,resuscitation_beds,4,床,,医院急诊科，平均每年接诊及急诊科配置，非全院,https://www.kutrrh.go.ke/service/accident-emergency/
+KE-AA2999C4,observation_beds,8,床,,医院急诊科，平均每年接诊及急诊科配置，非全院,https://www.kutrrh.go.ke/service/accident-emergency/
+KE-AA2999C4,consultation_rooms,8,间,,医院急诊科，平均每年接诊及急诊科配置，非全院,https://www.kutrrh.go.ke/service/accident-emergency/
+YE-5C9EADA6,transformers,5,台,,沙特援也门项目报告第84页，实施期规划配置和年服务受益人数预估,https://sdrpy.gov.sa/sites/default/files/2022-12/annual-report-en.pdf#page=84
+YE-5C9EADA6,backup_generators,5,台,,沙特援也门项目报告第84页，实施期规划配置和年服务受益人数预估,https://sdrpy.gov.sa/sites/default/files/2022-12/annual-report-en.pdf#page=84
+YE-5C9EADA6,annual_beneficiary_capacity,438000,人,,沙特援也门项目报告第84页，实施期规划配置和年服务受益人数预估,https://sdrpy.gov.sa/sites/default/files/2022-12/annual-report-en.pdf#page=84
+CN-03895919,outpatient_departments,33,个,,浙江卫生年鉴，全面运营初期拟开设,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1855/site/attach/0/a00db4c39b984e55b8a43d14a1c29526.pdf#page=197
+CN-03895919,inpatient_departments,23,个,,浙江卫生年鉴，全面运营初期拟开设,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1855/site/attach/0/a00db4c39b984e55b8a43d14a1c29526.pdf#page=197
+CN-03895919,planned_beds,600,床,,浙江卫生年鉴，全面运营初期拟开设,https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web1855/site/attach/0/a00db4c39b984e55b8a43d14a1c29526.pdf#page=197
+CN-9643153B,operating_beds,900,床,,徐汇区政府2024年3月医院简介，既有院区全院口径，非新院区。床位及年门急诊均超过所列数,https://www.xuhui.gov.cn/gzfw-cssh-yl-bp/20200716/269805.html
+CN-9643153B,clinical_specialties,32,个,,徐汇区政府2024年3月医院简介，既有院区全院口径，非新院区。床位及年门急诊均超过所列数,https://www.xuhui.gov.cn/gzfw-cssh-yl-bp/20200716/269805.html
+CN-E3A81504,operating_beds,1780,床,,院方多院区合计，不限于本次改扩建工程,https://www.easthospital.cn/news/content/id/369/pid/286/fid/3918.shtml
+AO-74210BA1,specialist_and_ancillary_services,22,项,2022,安哥拉卫生部启用公告，医生含专科医生及实习医生,https://minsa.gov.ao/web/noticias/inaugurado-hospital-geral-de-cabinda
+SV-33ACF84A,elective_operating_rooms,5,间,2020-04,交付配置，8间手术室按用途拆分,https://elsalvador.un.org/es/41044-unops-hizo-entrega-del-hospital-regional-de-san-miguel-del-isss
+SV-33ACF84A,emergency_operating_rooms,3,间,2020-04,交付配置，8间手术室按用途拆分,https://elsalvador.un.org/es/41044-unops-hizo-entrega-del-hospital-regional-de-san-miguel-del-isss
+GB-CC1CCA94,new_surgical_robots,1,台,2026-03,格拉斯哥院区医院新购双控制台达芬奇Xi，仅本次采购量,https://www.nhsggc.scot/nhsggc-expands-access-to-minimally-invasive-cancer-surgery-with-new-robotic-system/
+GB-02EAFE46,trauma_beds,17,床,,大创伤专科12D病区,https://www.bartshealth.nhs.uk/trauma/
+KE-AA2999C4,icu_beds,24,床,,重症科，隔离床已含在ICU总数内,https://www.kutrrh.go.ke/service/icu-hdu/
+KE-AA2999C4,isolation_icu_beds,3,床,,重症科，隔离床已含在ICU总数内,https://www.kutrrh.go.ke/service/icu-hdu/
+KE-AA2999C4,neonatal_icu_beds,15,床,,重症科，隔离床已含在ICU总数内,https://www.kutrrh.go.ke/service/icu-hdu/
+KE-AA2999C4,hdu_beds,50,床,,重症科，隔离床已含在ICU总数内,https://www.kutrrh.go.ke/service/icu-hdu/
+KE-AA2999C4,new_dialysis_machines,20,台,2023-08,院方10月公告，透析扩容，当月新增,https://www.kutrrh.go.ke/kutrrh-officially-unveils-20-new-advanced-dialysis-machines/
+KE-AA2999C4,daily_dialysis_capacity,200,次,2023-08,院方10月公告，透析扩容，扩容后可超过此数,https://www.kutrrh.go.ke/kutrrh-officially-unveils-20-new-advanced-dialysis-machines/
+MN-EBDC2AD0,inpatient_capacity_beds,91,床,,医院简介，可同时收治上限,https://www.intermed.mn/about-us/?lang=en
+BE-5F929011,reported_beds,1315,床,,医院多院区汇总页面，未注明统计期，勿与2024年报直接合计,https://www.azgroeninge.be/nl/patient/over-az-groeninge/cijfers
+GM-B35D2B76,reported_beds,200,床,,冈比亚卫生部联合年度评审表46，医院整体，不限急诊楼,https://moh.gov.gm/wp-content/uploads/2022/12/FINAL-JAR-REPORT-15-11-22_compressed.pdf#page=94
+JM-CA311D20,operating_beds,300,床,2026-04,牙买加卫生部长通报飓风后恢复期约数,https://jis.gov.jm/cornwall-regional-hospital-bed-capacity-restored-to-pre-hurricane-melissa-levels/
+BH-38F846EF,planned_operating_rooms,6,间,,巴林工程部建设期间原计划，非在用规模，启用时数字可能调整,https://www.works.gov.bh/English/Hidden%20Roads%20Projects/Strategic/English/331.aspx
+BH-38F846EF,planned_icu_beds,12,床,,巴林工程部建设期间原计划，非在用规模，启用时数字可能调整,https://www.works.gov.bh/English/Hidden%20Roads%20Projects/Strategic/English/331.aspx
+BH-38F846EF,planned_emergency_beds,34,床,,巴林工程部建设期间原计划，非在用规模，启用时数字可能调整,https://www.works.gov.bh/English/Hidden%20Roads%20Projects/Strategic/English/331.aspx
+BH-38F846EF,planned_beds,312,床,,巴林工程部建设期间原计划，非在用规模，启用时数字可能调整,https://www.works.gov.bh/English/Hidden%20Roads%20Projects/Strategic/English/331.aspx
+US-AA8435B0,reported_beds,1059,床,2019,美国AHRQ于2019年8月发布的案例，医院整体，非该楼栋和当期许可床位,https://qualityindicators.ahrq.gov/Downloads/Resources/Case_Studies/Johns_Hopkins_Case_Study.pdf#page=2
+JP-66604EFD,operating_rooms,24,间,,院方公布可运作的手术室总数，包括日间手术室。,https://www.h.u-tokyo.ac.jp/patient/depts/shujutsu/
+JP-66604EFD,ct_scanners,7,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,mri_scanners,7,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,angiography_units,6,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,gamma_cameras,3,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,pet_ct_scanners,2,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,linear_accelerators,3,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,brachy_afterloaders,1,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,gamma_knives,1,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-66604EFD,cyclotrons,2,台,2024-04,《新医療》2024 年 4 月号对该院放射线部副部长的访谈，含治疗计划用设备。,https://www.newmed.co.jp/wp-content/uploads/2024/03/n2404_cover.pdf#page=2
+JP-75BBF179,mri_scanners,5,台,2022-02,放射线部 MR 检查部，3T 设备包含在合计中。,https://crs.kuhp.kyoto-u.ac.jp/mr
+JP-75BBF179,mri_3t_scanners,4,台,2022-02,放射线部 MR 检查部，3T 设备包含在合计中。,https://crs.kuhp.kyoto-u.ac.jp/mr
+JP-75BBF179,spect_ct_scanners,4,台,,放射线部中病栋核医学检查中心配置。,https://crs.kuhp.kyoto-u.ac.jp/ri%E6%A4%9C%E6%9F%BB%E9%83%A8%E9%96%80-pre
+JP-75BBF179,pet_ct_scanners,3,台,,放射线部中病栋核医学检查中心配置。,https://crs.kuhp.kyoto-u.ac.jp/ri%E6%A4%9C%E6%9F%BB%E9%83%A8%E9%96%80-pre
+JP-75BBF179,pet_mr_scanners,1,台,,放射线部中病栋核医学检查中心配置。,https://crs.kuhp.kyoto-u.ac.jp/ri%E6%A4%9C%E6%9F%BB%E9%83%A8%E9%96%80-pre
+JP-75BBF179,ct_scanners,5,台,2024,放射线部 CT 部门，80 排 2 台、160 排 1 台、320 排 2 台。,https://crs.kuhp.kyoto-u.ac.jp/xct
+JP-75BBF179,operating_rooms,24,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,negative_pressure_operating_rooms,4,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,hybrid_operating_rooms,1,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,mri_operating_rooms,1,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,day_surgery_rooms,6,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,bioclean_operating_rooms,2,间,2025,手术部合计含 6 间日间手术室。复合手术室与术中磁共振室分列，子项可能重叠。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/kuhpguidance2025.pdf#page=22
+JP-75BBF179,linear_accelerators,5,台,,放疗科公布，5 台均可实施高精度放疗。,https://radiotherapy.kuhp.kyoto-u.ac.jp/clinic/%E6%B2%BB%E7%99%82%E8%A8%AD%E5%82%99%E7%B4%B9%E4%BB%8B.html
+JP-345B8C8F,xray_units,7,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,panoramic_xray_units,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,mammography_units,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,vacuum_biopsy_systems,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,bone_densitometers,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,mobile_xray_units,9,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,fluoroscopy_units,4,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,ct_scanners,4,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,cardiac_angiography_systems,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,cardiac_angiography_ct,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,angiography_units,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,angiography_ct,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,ultrasound_units,5,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,mri_scanners,4,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,mri_3t_scanners,3,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,spect_ct_scanners,2,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,whole_body_scintillation_cameras,2,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,pet_ct_scanners,3,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,linear_accelerators,2,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,cyberknives,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,brachy_afterloaders,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,xray_simulators,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,planning_ct_scanners,1,台,2019,放射线部 2019 年报设备清单，通用 X 线与移动 X 线分列，3T 是 MRI 子项。,https://www.hosp.med.osaka-u.ac.jp/pr/files/annual01/2019_annual_all.pdf#page=141
+JP-345B8C8F,planned_operating_rooms,25,间,2024-10,大阪大学医院院刊 96 号所列扩充计划，22 间位于手术部，另 3 间位于眼科中心，非当期在用数量。,https://www.hosp.med.osaka-u.ac.jp/pr/files/HHN96.pdf#page=1
+JP-20224D8B,operating_rooms,25,间,,院方手术与血管造影中心，造影与介入诊疗室合并统计。,https://www.hosp.keio.ac.jp/shinryo/%E6%89%8B%E8%A1%93%E3%83%BB%E8%A1%80%E7%AE%A1%E9%80%A0%E5%BD%B1%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/
+JP-20224D8B,angiography_ivr_rooms,5,间,,院方手术与血管造影中心，造影与介入诊疗室合并统计。,https://www.hosp.keio.ac.jp/shinryo/%E6%89%8B%E8%A1%93%E3%83%BB%E8%A1%80%E7%AE%A1%E9%80%A0%E5%BD%B1%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC/
+JP-20224D8B,ct_scanners,4,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,spect_ct_scanners,2,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,pet_ct_scanners,4,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,ct_contrast_injectors,4,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,mri_contrast_injectors,5,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,nuclear_contrast_injectors,3,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,bone_densitometers,1,台,2026,按院方 2026 财年主要设备检查计划逐行计数，未覆盖清单外设备。PET-CT 中 2 台拟更新，不另计。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,listed_mri_scanners,5,台,2026,按 2026 财年检查清单逐行计数，3T 为子项。D4 和 D5 标注设备更新且自 2024 年 1 月后未检查，不能按实际在用量解读。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-20224D8B,listed_mri_3t_scanners,4,台,2026,按 2026 财年检查清单逐行计数，3T 为子项。D4 和 D5 标注设备更新且自 2024 年 1 月后未检查，不能按实际在用量解读。,https://www.ctr.hosp.keio.ac.jp/QC-4_2026.pdf#page=1
+JP-69044A7E,mri_scanners,8,台,,放射线部，MRI 合计含术中及放疗计划设备，3T 为子项。,https://www.med.nagoya-u.ac.jp/hospital/departments/c-radiology/
+JP-69044A7E,mri_3t_scanners,4,台,,放射线部，MRI 合计含术中及放疗计划设备，3T 为子项。,https://www.med.nagoya-u.ac.jp/hospital/departments/c-radiology/
+JP-69044A7E,pet_ct_scanners,2,台,,放射线部，MRI 合计含术中及放疗计划设备，3T 为子项。,https://www.med.nagoya-u.ac.jp/hospital/departments/c-radiology/
+JP-69044A7E,high_precision_radiotherapy_units,3,台,,放射线部，MRI 合计含术中及放疗计划设备，3T 为子项。,https://www.med.nagoya-u.ac.jp/hospital/departments/c-radiology/
+JP-69044A7E,operating_rooms,27,间,2018,手术部扩充后的配置规模。,https://www.med.nagoya-u.ac.jp/hospital/departments/surgical-c/
+JP-62DAE46D,operating_rooms,21,间,,南栋 3 层手术部，含无菌、感染、复合及机器人手术室。,https://www.hosp.kyushu-u.ac.jp/info/bumon/chuo_05/
+JP-62DAE46D,mri_scanners,6,台,2025,院方 2025 年资料第 39 页，MRI 为 1 台 1.5T、5 台 3T 之和。未叠加放射科旧版未注明年份的 5 台口径。,https://www.hosp.kyushu-u.ac.jp/uploads/ck/files/info/kohoshi/20250730_150130.pdf#page=39
+JP-62DAE46D,mri_3t_scanners,5,台,2025,院方 2025 年资料第 39 页，MRI 为 1 台 1.5T、5 台 3T 之和。未叠加放射科旧版未注明年份的 5 台口径。,https://www.hosp.kyushu-u.ac.jp/uploads/ck/files/info/kohoshi/20250730_150130.pdf#page=39
+JP-62DAE46D,ct_scanners,5,台,2025,院方 2025 年资料第 39 页，MRI 为 1 台 1.5T、5 台 3T 之和。未叠加放射科旧版未注明年份的 5 台口径。,https://www.hosp.kyushu-u.ac.jp/uploads/ck/files/info/kohoshi/20250730_150130.pdf#page=39
+JP-62DAE46D,cardiac_catheterization_systems,2,台,2025,院方 2025 年资料第 39 页，MRI 为 1 台 1.5T、5 台 3T 之和。未叠加放射科旧版未注明年份的 5 台口径。,https://www.hosp.kyushu-u.ac.jp/uploads/ck/files/info/kohoshi/20250730_150130.pdf#page=39
+JP-62DAE46D,linear_accelerators,3,台,2024,放射线部高精度外照射设备。,https://www.hosp.kyushu-u.ac.jp/uploads/ck/files/info/kohoshi/20240718_100151.pdf#page=5
+JP-5313D312,ct_scanners,3,台,,放射诊断科页面，MRI 为诊断用，3T 为其子项。,https://di.med.hokudai.ac.jp/clinical-services/
+JP-5313D312,mri_scanners,5,台,,放射诊断科页面，MRI 为诊断用，3T 为其子项。,https://di.med.hokudai.ac.jp/clinical-services/
+JP-5313D312,mri_3t_scanners,3,台,,放射诊断科页面，MRI 为诊断用，3T 为其子项。,https://di.med.hokudai.ac.jp/clinical-services/
+JP-5313D312,operating_rooms,17,间,2012-06,扩建新增 3 间后的手术部合计，其中新增复合手术室 1 间。,https://www.huhp.hokudai.ac.jp/center_section/syujutsu/
+JP-5313D312,linear_accelerators,3,台,,放射治疗科公开设备，直线加速器、近距离后装机与质子治疗各自统计。,https://www.huhp.hokudai.ac.jp/department/hoshasenchiryoka/
+JP-5313D312,brachy_afterloaders,1,台,,放射治疗科公开设备，直线加速器、近距离后装机与质子治疗各自统计。,https://www.huhp.hokudai.ac.jp/department/hoshasenchiryoka/
+JP-5313D312,proton_therapy_systems,1,台,,放射治疗科公开设备，直线加速器、近距离后装机与质子治疗各自统计。,https://www.huhp.hokudai.ac.jp/department/hoshasenchiryoka/
+JP-5313D312,gamma_cameras,3,台,,核医学诊疗科公开设备，原文分别列项，未说明各类之间是否重叠。,https://www.huhp.hokudai.ac.jp/department/kakuigakushinryoka/
+JP-5313D312,spect_ct_scanners,1,台,,核医学诊疗科公开设备，原文分别列项，未说明各类之间是否重叠。,https://www.huhp.hokudai.ac.jp/department/kakuigakushinryoka/
+JP-5313D312,pet_cameras,3,台,,核医学诊疗科公开设备，原文分别列项，未说明各类之间是否重叠。,https://www.huhp.hokudai.ac.jp/department/kakuigakushinryoka/
+JP-B4348FFE,ct_scanners,4,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,mri_scanners,6,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,mri_3t_scanners,4,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,pet_ct_scanners,2,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,linear_accelerators,4,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,ivr_systems,4,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,angiography_ct,1,台,,放射线部，CT 含 1 台急救用，3T 为 MRI 子项，介入设备含 1 台 IVR-CT。,https://www.hosp.tohoku.ac.jp/departments/d3103/
+JP-B4348FFE,operating_rooms,22,间,2018,先进医疗楼启用时全手术部合计，其中新楼配置 17 间，机器人手术室为子项。,https://www.hosp.tohoku.ac.jp/pc/pdf/hesso19.pdf#page=4
+JP-B4348FFE,robotic_operating_rooms,2,间,2018,先进医疗楼启用时全手术部合计，其中新楼配置 17 间，机器人手术室为子项。,https://www.hosp.tohoku.ac.jp/pc/pdf/hesso19.pdf#page=4
+JP-66604EFD,general_beds,1157,床,2025,"一般及精神科床位合计 1,197 床，另列 21 张保险适用范围外床位。",https://www.h.u-tokyo.ac.jp/about/houkou/pdf/th_outline_2025-2026_202507.pdf#page=7
+JP-66604EFD,psychiatric_beds,40,床,2025,"一般及精神科床位合计 1,197 床，另列 21 张保险适用范围外床位。",https://www.h.u-tokyo.ac.jp/about/houkou/pdf/th_outline_2025-2026_202507.pdf#page=7
+JP-66604EFD,noncovered_beds,21,床,2025,"一般及精神科床位合计 1,197 床，另列 21 张保险适用范围外床位。",https://www.h.u-tokyo.ac.jp/about/houkou/pdf/th_outline_2025-2026_202507.pdf#page=7
+JP-20224D8B,licensed_beds,946,床,FY2021,各财年末 3 月 31 日核准床位数。,https://www.hosp.keio.ac.jp/about/data/
+JP-20224D8B,licensed_beds,950,床,FY2022,各财年末 3 月 31 日核准床位数。,https://www.hosp.keio.ac.jp/about/data/
+JP-20224D8B,licensed_beds,950,床,FY2023,各财年末 3 月 31 日核准床位数。,https://www.hosp.keio.ac.jp/about/data/
+JP-20224D8B,licensed_beds,950,床,FY2024,各财年末 3 月 31 日核准床位数。,https://www.hosp.keio.ac.jp/about/data/
+JP-20224D8B,licensed_beds,950,床,FY2025,各财年末 3 月 31 日核准床位数。,https://www.hosp.keio.ac.jp/about/data/
+JP-B4348FFE,general_beds,1102,床,2026,2026 年医院介绍所列建筑规模及核准床位构成。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+JP-B4348FFE,psychiatric_beds,40,床,2026,2026 年医院介绍所列建筑规模及核准床位构成。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+JP-B4348FFE,infectious_disease_beds,2,床,2026,2026 年医院介绍所列建筑规模及核准床位构成。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+SG-51D7D6E1,critical_care_cubicles,53,个,2026-10,新急诊楼启用时急诊部配置。,https://www.sgh.com.sg/news/patient-care/from-critical-moments-to-recovery--sgh-emergency-nni-building-st
+SG-51D7D6E1,resuscitation_rooms,12,间,2026-10,新急诊楼启用时急诊部配置。,https://www.sgh.com.sg/news/patient-care/from-critical-moments-to-recovery--sgh-emergency-nni-building-st
+SG-947E4070,wards,44,个,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+SG-947E4070,delivery_rooms,12,间,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+SG-947E4070,operating_rooms,36,间,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+SG-947E4070,specialist_clinics,46,个,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+SG-947E4070,specialist_service_centres,18,个,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+SG-947E4070,offsite_outpatient_facilities,11,个,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+US-FF24D583,operating_rooms_lower_bound,>100,间,,主院区。院方仅给出手术室数量下限。,https://my.clevelandclinic.org/departments/nursing/experts/pengel-shannon
+ZA-786BEEEF,beds,628,床,1938,医院开院时统计。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=18
+ZA-786BEEEF,planned_operating_rooms,24,间,1980年代,新院设计阶段，使用面积与总建筑面积口径不同。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=89
+ZA-786BEEEF,planned_parking_spaces,1100,个,1980年代,新院设计阶段，使用面积与总建筑面积口径不同。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=89
+ZA-786BEEEF,beds,975,床,2016,院史记载的全院床位，非最新值。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=224
+HK-385C9084,available_beds,1698,床,,港岛西联网临床服务规划第28页的历史统计，职工为约数，未作为目前配置。,https://www3.ha.org.hk/qmh/redevelopment/publications/csPlan/Docs/HKWC_CSPlan.pdf#page=28
+TW-A461150C,beds_lower_bound,>2600,床,,医院简介的总院概况，均为严格下限。,https://www.ntuh.gov.tw/ntuh/Fpage.action?fid=2954
+FR-986042DF,hospital_services,77,个,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
+FR-986042DF,service_clusters,10,个,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
+CH-BF13C131,planned_operating_rooms,23,间,规划2031,仅指在建的 MITTE1 与 MITTE2，计划值。,https://www.usz.ch/standorte/usz-campus/campusmitte/
+CH-BF13C131,planned_beds_lower_bound,>300,床,规划2031,仅指在建的 MITTE1 与 MITTE2，计划值。,https://www.usz.ch/standorte/usz-campus/campusmitte/

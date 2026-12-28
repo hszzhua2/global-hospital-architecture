@@ -452,3 +452,21 @@ SR-A273B94F,handover_date,2020-02-07,,2020,,https://en.cidca.gov.cn/2021-12/27/c
 UY-8ACA2B56,operator,Administración de los Servicios de Salud del Estado (ASSE),,,,https://www.gub.uy/presidencia/comunicacion/noticias/hospital-estatal-colonia-comienza-funcionar-nueva-sede-se-proyecta-referente
 UY-8ACA2B56,investment_usd,40000000,USD,2019,卫生部公布投资额,https://www.gub.uy/ministerio-salud-publica/comunicacion/noticias/nuevo-hospital-de-colonia-dispone-de-instalaciones-de-vanguardia-con-52-camas
 VE-93137DC1,opening_date,1956-05-14,,1956,,https://fundaayc.com/2014/11/11/1955-se-inaugura-el-hospital-clinico-de-la-ciudad-universitaria-de-caracas/
+JP-66604EFD,academic_affiliation,东京大学,,,按大学附属或大学医院隶属关系记录。,https://www.h.u-tokyo.ac.jp/patient/shinryoutou/
+JP-75BBF179,academic_affiliation,京都大学,,,按大学附属或大学医院隶属关系记录。,https://www.kuhp.kyoto-u.ac.jp/facilities/outpatient.html
+JP-345B8C8F,academic_affiliation,大阪大学,,,按大学附属或大学医院隶属关系记录。,https://www.hosp.med.osaka-u.ac.jp/outline/building.html
+JP-20224D8B,academic_affiliation,庆应义塾大学,,,按大学附属或大学医院隶属关系记录。,https://www.hosp.keio.ac.jp/shisetsu/14993/
+JP-69044A7E,academic_affiliation,名古屋大学,,,按大学附属或大学医院隶属关系记录。,https://www.med.nagoya-u.ac.jp/hospital/guide/facilities/floor-guide/gairai.html
+JP-62DAE46D,academic_affiliation,九州大学,,,按大学附属或大学医院隶属关系记录。,https://www.hosp.kyushu-u.ac.jp/facility/floor_map/
+JP-5313D312,academic_affiliation,北海道大学,,,按大学附属或大学医院隶属关系记录。,https://www.huhp.hokudai.ac.jp/map/outpatient-building/
+JP-B4348FFE,academic_affiliation,东北大学,,,按大学附属或大学医院隶属关系记录。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+SG-51D7D6E1,affiliation,SingHealth,,,院方简介。,https://www.sgh.com.sg/about-sgh/who-we-are
+SG-51D7D6E1,ownership_type,新加坡政府全资持有,,,院方简介。,https://www.sgh.com.sg/about-sgh/who-we-are
+SG-51D7D6E1,management_model,非营利公共医院,,,院方简介。,https://www.sgh.com.sg/about-sgh/who-we-are
+SG-51D7D6E1,client,Ministry of Health Singapore,,2025,限急诊与国家神经科学楼。,https://isomer-user-content.by.gov.sg/338/a77658df-2a37-4d5b-876c-4a7a8678a092/desa-2025.pdf#page=5
+SG-51D7D6E1,contractor,China Construction (South Pacific) Development Co Pte Ltd,,2025,限急诊与国家神经科学楼。,https://isomer-user-content.by.gov.sg/338/a77658df-2a37-4d5b-876c-4a7a8678a092/desa-2025.pdf#page=5
+SG-947E4070,affiliation,National University Health System (NUHS),,2026-03,国立大学医院官网速览，院外设施单列。员工为自有经费全职当量下限，不含合作服务商。,https://www.nuh.com.sg/about-nuh
+GB-A9D50FF7,affiliation,Guy’s and St Thomas’ NHS Foundation Trust,,,仅为信托隶属关系。,https://www.guysandstthomas.nhs.uk/about-us/our-organisation/st-thomas-hospital
+HK-385C9084,affiliation,"Hospital Authority, Hong Kong West Cluster",,,港岛西联网临床服务规划第28页的历史统计，职工为约数，未作为目前配置。,https://www3.ha.org.hk/qmh/redevelopment/publications/csPlan/Docs/HKWC_CSPlan.pdf#page=28
+FR-986042DF,affiliation,Assistance publique – Hôpitaux de Paris (AP-HP),,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
+DK-AC538740,client_consultant,C.F. Møller Architects,,,哥本哈根国家医院北翼。业主顾问仅涉及二期。,https://www.cfmoller.com/p/The-North-Wing-of-Rigshospitalet-Phase-2-Client-Consultancy-i3498.html

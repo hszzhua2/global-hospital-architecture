@@ -348,8 +348,7 @@ const titles={design:'建筑设计',governance:'归属与交付',facilities:'设
 const roles={primary:'主要来源',secondary:'补充来源',additional:'扩展来源',supplement:'增补来源'};
 const drawings=new Set(['site_plan','plan','section','elevation','drawing','detail','equipment_layout']);
 const localEdition=globalThis.LOCAL_ARCHIVE===true;
-const openPackage='https://github.com/hszzhua2/global-hospital-architecture/releases/download/v1.1.0/open-media-v1.1.0.zip';
-const mediaLabel=k=>({plan:'建筑平面图',wayfinding:'院方导览图',open:'开放授权照片',local:'有本地文件'})[k]||label(k);
+const mediaLabel=k=>({plan:'建筑平面图',wayfinding:'院方导览图',open:'开放授权影像',local:'有本地文件'})[k]||label(k);
 const imageFile=/\.(?:avif|webp|gif|png|jpe?g)$/i;
 function archiveLink(row,index=false){
   if(!localEdition||!row.archive_path||!['local_only','open'].includes(row.download_status))return '';
@@ -369,7 +368,7 @@ function localLink(path,text,klass=''){
   return a;
 }
 function mediaMatches(row,k){
-  if(k==='open')return row.download_status==='open'&&row.media_type==='photo';
+  if(k==='open')return row.download_status==='open';
   if(k==='local')return !!archiveLink(row);
   return !k||row.media_type===k;
 }
@@ -392,7 +391,7 @@ function floorValues(value){
 }
 const floorOrder=new Intl.Collator('zh-CN',{numeric:true});
 function compareFloors(a,b){
-  const rank=k=>/^B\d+$/.test(k)?-Number(k.slice(1)):k==='G'?0:/^\d+F$/.test(k)?parseInt(k,10):Infinity;
+  const rank=k=>/^E(?:[+-]\d+|0)$/.test(k)?Number(k.slice(1)):/^B\d+$/.test(k)?-Number(k.slice(1)):k==='G'?0:/^\d+F$/.test(k)?parseInt(k,10):Infinity;
   return rank(a)-rank(b)||floorOrder.compare(a,b);
 }
 const device=/equipment|medical_devices|scanners|incubators|phototherapy_lamps|warming_lamps|dialysis_machines|dialysis_chairs|planned_(ultrasound|xray|mobile_xray|autoclaves|operating_lights|operating_tables|anesthesia_machines|bedside_monitors)/;
@@ -498,7 +497,7 @@ function item(p){
 }
 function apply(){
   const expr=clean($('search').value.trim()).split(/\s+/).filter(Boolean);
-  const floorToken=expr.findIndex(t=>/^(?:b\d+f?|\d+(?:f|层|楼)|g|标准层|屋面)$/i.test(t));
+  const floorToken=expr.findIndex(t=>/^(?:e(?:[+-]\d+|0)|b\d+f?|\d+(?:f|层|楼)|g|标准层|屋面)$/i.test(t));
   queryFloor=floorToken===-1?'':floorKey(expr.splice(floorToken,1)[0]);
   const mediaFilter=$('mediaFilter').value;
   if(mediaFilter||queryFloor)active='media';
@@ -553,7 +552,9 @@ function display(){
     cell.append(el('dt','',k),dd);metrics.append(cell);
   }
   const meta=el('dl','metadata');
-  entry(meta,'建筑设计',p.architect_firm||'未收录');
+  const components=info(p).design.filter(r=>r.field==='architect_firm'&&r.value);
+  const firms=components.map(r=>r.value+(r.notes_zh?' · '+r.notes_zh:'')).join(' / ');
+  entry(meta,p.architect_firm||!firms?'建筑设计':'分项设计',p.architect_firm||firms||'未收录');
   if(p.component_zh)entry(meta,'建设范围',p.hospital_name_zh+' · '+p.component_zh);
   entry(meta,'设计要点',p.design_summary_zh);
   if(p.notes_zh)entry(meta,'数据口径',p.notes_zh,'notes');
@@ -666,7 +667,11 @@ function mediaRecords(rows,panel){
   const hasOpen=rows.some(r=>r.download_status==='open');
   const hint=el('div','small');
   if(!localEdition&&hasOpen){
-    hint.append(link(openPackage,'下载 CC 原图包'),' · open-media-v1.1.0.zip');
+    const packs=unique(rows.filter(r=>r.download_status==='open').map(r=>db.packs[r.public_path]));
+    packs.forEach((url,i)=>{
+      if(i)hint.append(' · ');
+      hint.append(link(url,'下载 CC 原图包 '+url.split('/').pop().replace('open-media-','').replace('-v1.2.0.zip','').replace('.zip','').replace('oceania','大洋洲补充')));
+    });
   }else if(localEdition){
     const archived=rows.find(r=>archiveLink(r));
     if(archived)hint.append(localLink(archiveLink(archived,true),'打开医院资料索引 ↗'));

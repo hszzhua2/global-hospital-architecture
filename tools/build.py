@@ -35,6 +35,29 @@ def read(name):
                 assert not re.match(r'^[=+@\t\r]',v), (name,i,col,v)
     return rows
 
+def open_packages(media):
+    # Each released original must have matching credits and a downloadable pack.
+    images = {row['public_path']: row for row in media if row['download_status'] == 'open'}
+    assert len(images) == sum(row['download_status'] == 'open' for row in media)
+    def load_index(name):
+        with (BASE / 'open_media' / name).open(encoding='utf-8-sig', newline='') as file:
+            rows = list(csv.DictReader(file))
+        index = {row['public_path']: row for row in rows}
+        assert len(index) == len(rows) and index.keys() == images.keys(), name
+        return index
+    packages = load_index('PACKAGES.csv')
+    credits = load_index('ATTRIBUTION.csv')
+    links = {}
+    for path, row in images.items():
+        assert packages[path]['project_id'] == row['project_id']
+        for field in ('project_id', 'credit', 'license', 'license_url', 'source_url', 'sha256', 'file_size', 'width', 'height'):
+            assert credits[path][field] == str(row[field]), (path, field)
+        url = packages[path]['package_url']
+        assert url.startswith('https://github.com/hszzhua2/global-hospital-architecture/releases/download/') and url.endswith('.zip')
+        links[path] = url
+    return links
+
+
 def validate(db):
     projects=db['projects']
     ids={p['project_id'] for p in projects}
@@ -122,7 +145,7 @@ def export(db):
     to_sqlite(db)
     template=(BASE/'tools'/'atlas.html').read_text(encoding='utf8')
     assert template.count('__ATLAS_DATA__')==1
-    data=json.dumps({**db,'labels':labels},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    data=json.dumps({**db,'labels':labels,'packs':open_packages(db['media'])},ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
     (OUT/'atlas.html').write_text(template.replace('__ATLAS_DATA__',data),encoding='utf8',newline='\n')
     metrics={n:dict(rows=len(rows),projects=len({r['project_id'] for r in rows})) for n,rows in db.items()}
     metrics['codes']=len({r['iso2'] for r in db['projects']})

@@ -297,3 +297,66 @@ UY-8ACA2B56,building_levels,5,层,,,https://www.gub.uy/ministerio-salud-publica/
 VE-93137DC1,architect_person,Carlos Raúl Villanueva,,,,https://www.ccscity450.com/obra/hospital-clinico-universitario/
 VE-93137DC1,design_year,1943–1945,,,,https://fundaayc.com/2014/11/11/1955-se-inaugura-el-hospital-clinico-de-la-ciudad-universitaria-de-caracas/
 VE-93137DC1,engineering_team,"Pardo, Proctor, Freeman & Mueser",,1945,结构及设备工程,https://www.ccscity450.com/obra/hospital-clinico-universitario/
+JP-66604EFD,site_area_m2,113853,m²,2024-10,院校年报中的附属医院全院口径。建筑总面积原文为建築総面積，按占地口径记录。,https://www.m.u-tokyo.ac.jp/AnnualReport/2024/148jp.pdf#page=532
+JP-66604EFD,footprint_m2,45966,m²,2024-10,院校年报中的附属医院全院口径。建筑总面积原文为建築総面積，按占地口径记录。,https://www.m.u-tokyo.ac.jp/AnnualReport/2024/148jp.pdf#page=532
+JP-75BBF179,new_floor_area_m2,31661,m²,,中病栋二期单体，非全院规模。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/redevelopment/outline.pdf#page=1
+JP-75BBF179,storeys,8,层,,中病栋二期单体，非全院规模。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/redevelopment/outline.pdf#page=1
+JP-75BBF179,basement_levels,1,层,,中病栋二期单体，非全院规模。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/redevelopment/outline.pdf#page=1
+JP-75BBF179,height_m,30.97,m,,中病栋二期单体，非全院规模。,https://www.kuhp.kyoto-u.ac.jp/outline/pdf/redevelopment/outline.pdf#page=1
+JP-345B8C8F,planned_floor_area_m2,68570,m²,2024-10,院方统合诊疗楼在建阶段公布面积，非全院规模。,https://www.hosp.med.osaka-u.ac.jp/home/hp-cqm/ingai/prize/pdf/20241025.pdf#page=1
+JP-345B8C8F,footprint_m2,9000,m²,2026,仅统合诊疗楼，建筑基底面积为近似值。,https://www.hosp.med.osaka-u.ac.jp/home/igibu/activity/doc/20260421-kougaku.pdf#page=2
+JP-345B8C8F,storeys,8,层,2026,仅统合诊疗楼，建筑基底面积为近似值。,https://www.hosp.med.osaka-u.ac.jp/home/igibu/activity/doc/20260421-kougaku.pdf#page=2
+JP-345B8C8F,basement_levels,2,层,2026,仅统合诊疗楼，建筑基底面积为近似值。,https://www.hosp.med.osaka-u.ac.jp/home/igibu/activity/doc/20260421-kougaku.pdf#page=2
+JP-69044A7E,campus_total_site_area_m2,88151,m²,2026-04-01,鹤舞校区总表，含大学医学部教学、实验、研究、福利与宿舍设施，不能当作医院单独规模。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,campus_total_footprint_m2,35441,m²,2026-04-01,鹤舞校区总表，含大学医学部教学、实验、研究、福利与宿舍设施，不能当作医院单独规模。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,campus_total_floor_area_m2,217751,m²,2026-04-01,鹤舞校区总表，含大学医学部教学、实验、研究、福利与宿舍设施，不能当作医院单独规模。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,outpatient_building_area_m2,19446,m²,2026-04-01,医院设施表逐栋列值，均包含在校区合计中。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,ward_building_area_m2,42190,m²,2026-04-01,医院设施表逐栋列值，均包含在校区合计中。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,clinical_block_a_area_m2,43582,m²,2026-04-01,医院设施表逐栋列值，均包含在校区合计中。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-69044A7E,clinical_block_b_area_m2,18301,m²,2026-04-01,医院设施表逐栋列值，均包含在校区合计中。,https://www.med.nagoya-u.ac.jp/hospital/outline/file/2026/pdf/profile_hospital_2026_20.pdf#page=1
+JP-5313D312,site_area_m2,90664,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,footprint_m2,22980,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,gross_floor_area_m2,107101,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,administration_area_m2,7357,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,clinical_area_m2,19574,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,ward_area_m2,31431,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,hospital_services_area_m2,11605,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,other_department_area_m2,37134,m²,2023-06-01,医院概要按主院区统计，未计独立护士宿舍地块。各用途部门面积包含在总建筑面积中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2023.pdf#page=15
+JP-5313D312,site_area_m2,89378,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,footprint_m2,22980,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,gross_floor_area_m2,107165,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,administration_area_m2,7388,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,clinical_area_m2,19726,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,ward_area_m2,31374,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,hospital_services_area_m2,11605,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-5313D312,other_department_area_m2,37072,m²,2026-06-01,院方主院区面积，未含独立的护士宿舍地块和司法精神医疗中心。各部门面积包含在合计中。,https://www.huhp.hokudai.ac.jp/assets/pdf/outline2026.pdf#page=15
+JP-B4348FFE,site_area_m2,71692,m²,2024,大学 2024 年 10 月设置计划书所载医学、牙学合并院区，建筑面积原文为建物面積，未注明实测年份。,https://www.med.tohoku.ac.jp/wp-content/uploads/2024/10/tohoku_2410i_kihon.pdf#page=14
+JP-B4348FFE,reported_area_m2,165707,m²,2024,大学 2024 年 10 月设置计划书所载医学、牙学合并院区，建筑面积原文为建物面積，未注明实测年份。,https://www.med.tohoku.ac.jp/wp-content/uploads/2024/10/tohoku_2410i_kihon.pdf#page=14
+JP-B4348FFE,new_floor_area_m2,16044,m²,2018,医院沿革记录的先进医疗楼单体面积。,https://www.hosp.tohoku.ac.jp/outline/003.html
+JP-B4348FFE,storeys,18,层,2026,2026 年医院介绍所列建筑规模及核准床位构成。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+JP-B4348FFE,basement_levels,2,层,2026,2026 年医院介绍所列建筑规模及核准床位构成。,https://www.hosp.tohoku.ac.jp/wp-content/uploads/2026/06/guidance2026.pdf#page=27
+SG-51D7D6E1,architect_firm,RDC Architects Pte Ltd,,2025,限急诊与国家神经科学楼。,https://isomer-user-content.by.gov.sg/338/a77658df-2a37-4d5b-876c-4a7a8678a092/desa-2025.pdf#page=5
+SG-51D7D6E1,construction_method,逆作法及面向制造和装配的设计（DfMA）,,2025,限急诊与国家神经科学楼。,https://isomer-user-content.by.gov.sg/338/a77658df-2a37-4d5b-876c-4a7a8678a092/desa-2025.pdf#page=5
+SG-51D7D6E1,design_collaborator,B+H Architects,,,急诊与国家神经科学楼。,https://www.rdca.sg/2024/
+SG-51D7D6E1,storeys,12,层,,急诊与国家神经科学楼。,https://www.rdca.sg/2024/
+SG-51D7D6E1,basement_levels,4,层,,急诊与国家神经科学楼。,https://www.rdca.sg/2024/
+SG-51D7D6E1,new_floor_area_m2,58000,m²,,急诊与国家神经科学楼，建筑平台登记面积。,https://sleb.sg/Building/BuildingDetail?BuildID=7112
+US-FF24D583,site_area_acres,165,acres,,主院区。院方仅给出手术室数量下限。,https://my.clevelandclinic.org/departments/nursing/experts/pengel-shannon
+ZA-786BEEEF,architect_person,John Stockwin Cleland,,1932,原主楼建筑史资料，奠基年份。,https://artefacts.co.za/main/Buildings/bldgframes_mob.php?bldgid=3386
+ZA-786BEEEF,storeys,6,层,1938,原院主楼，门诊与私立病房楼另计。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=46
+ZA-786BEEEF,usable_area_m2,125000,m²,1980年代,新院设计阶段，使用面积与总建筑面积口径不同。,https://www.ortho.capetown/_files/ugd/87307c_2b4939c8c4a7431b9db8e8c91f566e15.pdf#page=89
+FR-986042DF,site_area_m2,330000,m²,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
+FR-986042DF,building_count,90,栋,,巴黎第十三区院区，33公顷换算为平方米。,https://pitiesalpetriere.aphp.fr/hopital-universitaire-pitie-salpetriere
+ES-ABC1F9E0,architect_person,"Silvia Barbera, Esteve Bonell i Costa, Josep Lluís Canosa Magret, Josep Maria Gil i Guitart, Francesc Rius i Camps",,,建筑师协会档案。,https://www.arquitecturacatalana.cat/es/obras/nou-hospital-de-la-santa-creu-i-sant-pau
+ES-ABC1F9E0,outpatient_building_area_m2,36022,m²,2009,新院，住院为四个住院楼块合计。,https://www.santpau.cat/documents/20195/864248/Porque%CC%81%2Bhacer%2Bla%2Bresidencia%2Ben%2Bel%2BHospital%2BSanta%2BCreu%2Bi%2BSant%2BPau.%2BVisio%CC%81n%2Bde%2Bla%2Bdtora.%2B.pdf/20087e87-c79a-495e-b841-4ee682c03360#page=6
+ES-ABC1F9E0,ward_building_area_m2,46878,m²,2009,新院，住院为四个住院楼块合计。,https://www.santpau.cat/documents/20195/864248/Porque%CC%81%2Bhacer%2Bla%2Bresidencia%2Ben%2Bel%2BHospital%2BSanta%2BCreu%2Bi%2BSant%2BPau.%2BVisio%CC%81n%2Bde%2Bla%2Bdtora.%2B.pdf/20087e87-c79a-495e-b841-4ee682c03360#page=6
+CH-BF13C131,architect_firm,Christ & Gantenbein,,,BIM总协调方披露，限 MITTE1 与 MITTE2 项目范围。,https://amstein-walthert.ch/de/projekte/universitatsspital-zurich-usz-bim-gesamtkoordination/
+CH-BF13C131,planned_floor_area_m2,86561,m²,,BIM总协调方披露，限 MITTE1 与 MITTE2 项目范围。,https://amstein-walthert.ch/de/projekte/universitatsspital-zurich-usz-bim-gesamtkoordination/
+CH-BF13C131,primary_usable_area_m2,27153,m²,,BIM总协调方披露，限 MITTE1 与 MITTE2 项目范围。,https://amstein-walthert.ch/de/projekte/universitatsspital-zurich-usz-bim-gesamtkoordination/
+CH-BF13C131,building_volume_m3,415594,m³,,BIM总协调方披露，限 MITTE1 与 MITTE2 项目范围。,https://amstein-walthert.ch/de/projekte/universitatsspital-zurich-usz-bim-gesamtkoordination/
+NZ-EB7A140E,architect_firm,Jasmax,,2026,中央动力站及设备隧道工程，不代表主院楼。,https://jasmax.com/projects/central-plant-and-tunnel
+NZ-EB7A140E,design_collaborator,"Beca, Aurecon",,2026,中央动力站及设备隧道工程，不代表主院楼。,https://jasmax.com/projects/central-plant-and-tunnel
+NZ-EB7A140E,new_floor_area_m2,5230,m²,2026,中央动力站及设备隧道工程，不代表主院楼。,https://jasmax.com/projects/central-plant-and-tunnel
+NZ-EB7A140E,utility_tunnel_length,210,m,2026,中央动力站及设备隧道工程，不代表主院楼。,https://jasmax.com/projects/central-plant-and-tunnel
+DK-AC538740,phase_1_gfa,54700,m²,,哥本哈根国家医院北翼。业主顾问仅涉及二期。,https://www.cfmoller.com/p/The-North-Wing-of-Rigshospitalet-Phase-2-Client-Consultancy-i3498.html
+DK-AC538740,phase_2_gfa,8100,m²,,哥本哈根国家医院北翼。业主顾问仅涉及二期。,https://www.cfmoller.com/p/The-North-Wing-of-Rigshospitalet-Phase-2-Client-Consultancy-i3498.html
